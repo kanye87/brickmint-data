@@ -2930,8 +2930,8 @@
     "10330": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
-      "buy_score": 32,
-      "current_best_price": 45.98,
+      "buy_score": 26,
+      "current_best_price": 52.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/10330-1.jpg",
       "label": "investering",
@@ -2941,7 +2941,7 @@
       "name": "McLaren MP4/4 & Ayrton Senna",
       "owned_by": 6858,
       "pieces": 693,
-      "price_score": 29,
+      "price_score": 23,
       "rating": 4.1,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -2964,8 +2964,8 @@
           "value": null
         }
       ],
-      "last_brickwatch_alert": "2026-11-23T11:34:22.042606Z",
-      "last_updated": "2026-11-23T11:34:22.042611Z",
+      "last_brickwatch_alert": "2026-11-29T05:04:17.357388Z",
+      "last_updated": "2026-11-29T05:04:17.357391Z",
       "expected_retirement": "2027-12",
       "date_first_available": "2024-02-02",
       "lego_availability": "Retail",
@@ -3124,6 +3124,11 @@
         {
           "date": "2026-11-23",
           "price": 45.98,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 52.9,
           "shop": "Brickwatch"
         }
       ],
@@ -21359,9 +21364,9 @@
     "42172": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 50,
-      "current_best_price": 249.99,
-      "current_best_shop": "Pepper.com",
+      "buy_score": 44,
+      "current_best_price": 279.2,
+      "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42172-1.jpg",
       "label": "investering",
       "lowest_price_ever": 240.75,
@@ -21369,12 +21374,12 @@
       "name": "McLaren P1",
       "owned_by": 2979,
       "pieces": 3893,
-      "price_score": 33,
+      "price_score": 29,
       "purchase_price": 24.95,
       "rating": 4.4,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 2,
       "scarcity_score": 0,
       "score_quality": "full",
       "sell_score": null,
@@ -21505,10 +21510,15 @@
           "date": "2026-11-27",
           "price": 249.99,
           "shop": "Pepper.com"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 279.2,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-11-27T15:04:25.805436Z",
-      "last_updated": "2026-11-27T15:55:21.958878Z",
+      "last_brickwatch_alert": "2026-11-29T05:04:17.357097Z",
+      "last_updated": "2026-11-29T05:04:17.357104Z",
       "minifig_list": [],
       "expected_retirement": "2027-12",
       "date_first_available": "2024-07-11",
@@ -50477,8 +50487,8 @@
     "75389": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 58,
-      "current_best_price": 127.95,
+      "buy_score": 60,
+      "current_best_price": 124.98,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75389-1.jpg",
       "label": "persoonlijk",
@@ -50488,7 +50498,7 @@
       "name": "The Dark Falcon",
       "owned_by": 8173,
       "pieces": 1579,
-      "price_score": 25,
+      "price_score": 27,
       "rating": 4.3,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
@@ -50502,8 +50512,8 @@
       "urgency_score": 20,
       "wanted_by": 3246,
       "year": 2024,
-      "last_brickwatch_alert": "2026-11-27T08:34:17.430992Z",
-      "last_updated": "2026-11-27T08:34:17.431002Z",
+      "last_brickwatch_alert": "2026-11-29T05:04:17.357211Z",
+      "last_updated": "2026-11-29T05:04:17.357214Z",
       "subtheme": "Rebuild the Galaxy",
       "minifig_list": [
         {
@@ -50672,6 +50682,11 @@
         {
           "date": "2026-11-27",
           "price": 127.95,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 124.98,
           "shop": "Brickwatch"
         }
       ],
@@ -53496,7 +53511,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75409-star-wars-jango-fetts-firespray-class-ruimteschip-laagste-prijs-ooit-at-bol-415918",
-      "prev_buy_score": 52,
+      "prev_buy_score": 50,
       "price_checked_at": "2026-11-27T13:05:32Z"
     },
     "75410": {
@@ -76762,8 +76777,8 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017816111",
-      "last_brickwatch_alert": "2026-11-12T05:04:13.791460Z",
-      "last_updated": "2026-11-27T13:05:32Z",
+      "last_brickwatch_alert": "2026-11-29T05:04:17.357277Z",
+      "last_updated": "2026-11-29T05:04:17.357279Z",
       "market_value": 52.55,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-14T12:47:24.716322+00:00",
