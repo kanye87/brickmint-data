@@ -67921,7 +67921,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-marvel-iron-man-mark-3-verzameleditie-76344-428740",
-      "prev_buy_score": 42,
+      "prev_buy_score": 39,
       "price_checked_at": "2026-11-27T13:05:32Z"
     },
     "76346": {
@@ -89486,13 +89486,13 @@
       "name": "Iconic Trainer Moments Poké Ball",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 29,
+      "price_score": 31,
       "roi_score": 4,
       "urgency_score": 3,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 51,
+      "buy_score": 53,
       "sell_score": null,
       "prev_buy_score": 51,
       "theme": "Pokémon",
@@ -89530,10 +89530,10 @@
           "value": 236.44
         }
       ],
-      "current_best_price": 174.99,
+      "current_best_price": 169.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-27T02:04:13.903701Z",
-      "last_updated": "2026-11-27T02:04:13.903710Z",
+      "last_brickwatch_alert": "2026-11-29T12:04:13.620632Z",
+      "last_updated": "2026-11-29T12:04:13.620643Z",
       "price_history": [
         {
           "date": "2026-09-23",
@@ -89633,6 +89633,11 @@
         {
           "date": "2026-11-27",
           "price": 174.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 169.99,
           "shop": "Brickwatch"
         }
       ],
