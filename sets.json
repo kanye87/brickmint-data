@@ -50609,8 +50609,8 @@
     "75389": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 60,
-      "current_best_price": 124.98,
+      "buy_score": 58,
+      "current_best_price": 127.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75389-1.jpg",
       "label": "persoonlijk",
@@ -50620,7 +50620,7 @@
       "name": "The Dark Falcon",
       "owned_by": 8173,
       "pieces": 1579,
-      "price_score": 27,
+      "price_score": 25,
       "rating": 4.3,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
@@ -50634,8 +50634,8 @@
       "urgency_score": 20,
       "wanted_by": 3246,
       "year": 2024,
-      "last_brickwatch_alert": "2026-11-29T05:04:17.357211Z",
-      "last_updated": "2026-11-29T05:04:17.357214Z",
+      "last_brickwatch_alert": "2026-11-29T23:04:17.032582Z",
+      "last_updated": "2026-11-29T23:04:17.032590Z",
       "subtheme": "Rebuild the Galaxy",
       "minifig_list": [
         {
@@ -50808,7 +50808,7 @@
         },
         {
           "date": "2026-11-29",
-          "price": 124.98,
+          "price": 127.95,
           "shop": "Brickwatch"
         }
       ],
