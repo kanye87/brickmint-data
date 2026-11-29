@@ -54225,7 +54225,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 49,
-      "current_best_price": 68.78,
+      "current_best_price": 68.8,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75416-1.jpg",
       "label": "investering",
@@ -54323,14 +54323,19 @@
           "date": "2026-11-28",
           "price": 68.78,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 68.8,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2027-07",
       "date_first_available": "2025-04-16",
       "lego_availability": "Retail",
       "ean": "5702017817651",
-      "last_brickwatch_alert": "2026-11-28T10:04:17.849777Z",
-      "last_updated": "2026-11-28T10:04:17.849787Z",
+      "last_brickwatch_alert": "2026-11-29T08:34:19.517589Z",
+      "last_updated": "2026-11-29T08:34:19.517597Z",
       "market_value": 69.5,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-13T20:43:00.046151+00:00",
@@ -67662,8 +67667,8 @@
     "76344": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 42,
-      "current_best_price": 89.99,
+      "buy_score": 39,
+      "current_best_price": 93.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76344-1.jpg",
       "label": "investering",
@@ -67673,7 +67678,7 @@
       "name": "Iron Man Mark 3 Collectors' Edition",
       "owned_by": 995,
       "pieces": 1297,
-      "price_score": 27,
+      "price_score": 24,
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -67687,8 +67692,8 @@
       "urgency_score": 3,
       "wanted_by": 1665,
       "year": 2026,
-      "last_brickwatch_alert": "2026-11-25T05:04:21.818613Z",
-      "last_updated": "2026-11-27T13:05:32Z",
+      "last_brickwatch_alert": "2026-11-29T08:34:19.517808Z",
+      "last_updated": "2026-11-29T08:34:19.517813Z",
       "subtheme": "Iron Man",
       "price_history": [
         {
@@ -67869,6 +67874,11 @@
         {
           "date": "2026-11-27",
           "price": 89.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-11-29",
+          "price": 93.99,
           "shop": "Brickwatch"
         }
       ],
