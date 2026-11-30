@@ -21667,7 +21667,7 @@
           "value": 312.88
         }
       ],
-      "prev_buy_score": 44,
+      "prev_buy_score": 41,
       "price_checked_at": "2026-11-27T13:05:32Z"
     },
     "42173": {
@@ -35509,9 +35509,9 @@
       "date_first_available": "2026-03-11",
       "lego_availability": "{Not specified}",
       "ean": "5702018067529",
-      "current_best_price": 114.98,
-      "last_brickwatch_alert": "2026-11-23T05:04:22.673569Z",
-      "last_updated": "2026-11-23T05:04:22.673571Z",
+      "current_best_price": 113.9,
+      "last_brickwatch_alert": "2026-11-30T13:34:17.729325Z",
+      "last_updated": "2026-11-30T13:34:17.729333Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -35697,6 +35697,11 @@
         {
           "date": "2026-11-23",
           "price": 114.98,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-11-30",
+          "price": 113.9,
           "shop": "Brickwatch"
         }
       ],
