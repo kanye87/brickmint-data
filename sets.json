@@ -23129,10 +23129,10 @@
       "score_quality": null,
       "buy_score": null,
       "minifig_list": [],
-      "current_best_price": 105.99,
-      "current_best_shop": "Bol.com",
+      "current_best_price": 107.99,
+      "current_best_shop": "Brickwatch",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/flitsdeal-tm-1900-lego-42214-technic-lamborghini-revuelto-supersportwagen-at-bol-429231",
-      "last_updated": "2026-11-26T01:23:36.921543Z",
+      "last_updated": "2026-11-30T05:04:13.377994Z",
       "price_history": [
         {
           "date": "2026-06-23",
@@ -23163,9 +23163,14 @@
           "date": "2026-11-26",
           "price": 105.99,
           "shop": "Bol.com"
+        },
+        {
+          "date": "2026-11-30",
+          "price": 107.99,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-11-24T05:34:19.901303Z",
+      "last_brickwatch_alert": "2026-11-30T05:04:13.377984Z",
       "prev_buy_score": null
     },
     "42215": {
@@ -56266,7 +56271,7 @@
           "value": 151.62
         }
       ],
-      "prev_buy_score": 71,
+      "prev_buy_score": 66,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-11-27T13:05:32Z",
