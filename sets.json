@@ -22937,7 +22937,7 @@
     "42207": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 36,
+      "buy_score": 35,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42207-1.jpg",
       "label": "investering",
@@ -22946,7 +22946,7 @@
       "name": "Ferrari SF-24 F1 Car",
       "owned_by": 2275,
       "pieces": 1361,
-      "price_score": 26,
+      "price_score": 25,
       "rating": 4.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -22966,9 +22966,9 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017816302",
-      "current_best_price": 149.49,
-      "last_brickwatch_alert": "2026-11-29T13:04:16.076271Z",
-      "last_updated": "2026-11-29T13:04:16.076279Z",
+      "current_best_price": 149.99,
+      "last_brickwatch_alert": "2026-12-01T16:34:22.515738Z",
+      "last_updated": "2026-12-01T16:34:22.515747Z",
       "price_history": [
         {
           "date": "2026-05-22",
@@ -23073,6 +23073,11 @@
         {
           "date": "2026-11-29",
           "price": 149.49,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 149.99,
           "shop": "Brickwatch"
         }
       ],
@@ -53897,7 +53902,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75409-star-wars-jango-fetts-firespray-class-ruimteschip-laagste-prijs-ooit-at-bol-415918",
-      "prev_buy_score": 36,
+      "prev_buy_score": 37,
       "price_checked_at": "2026-11-30T14:25:07Z"
     },
     "75410": {
