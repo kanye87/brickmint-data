@@ -4,14 +4,14 @@
   },
   "sets": {
     "6975": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "1998-12",
       "image_url": "https://images.brickset.com/sets/images/6975-1.jpg",
       "lego_availability": "Retail",
       "minifigs": 4,
       "msrp": null,
       "name": "Alien Avenger",
-      "owned_by": 3168,
+      "owned_by": 3169,
       "pieces": 369,
       "rating": 4.3,
       "retirement_date": "1998-12-31",
@@ -30,7 +30,7 @@
           "type": "sell"
         }
       ],
-      "wanted_by": 1439,
+      "wanted_by": 1438,
       "year": 1997,
       "date_first_available": "1997-09-01",
       "minifig_list": [
@@ -6195,7 +6195,7 @@
       "price_checked_at": "2026-11-30T14:25:07Z"
     },
     "11986": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "image_url": "https://images.brickset.com/sets/images/11986-1.jpg",
       "lego_availability": "{Not specified}",
       "msrp": null,
@@ -6220,7 +6220,7 @@
       "prev_buy_score": null
     },
     "12006": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "lego_availability": "{Not specified}",
       "msrp": null,
       "name": "Parts for Brick Like This game",
@@ -6972,20 +6972,20 @@
       "price_checked_at": "2026-11-30T14:25:07Z"
     },
     "21068": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/21068-1.jpg",
       "lego_availability": "Retail",
       "msrp": null,
       "name": "Shanghai",
-      "owned_by": 167,
+      "owned_by": 168,
       "pieces": 597,
       "rating": 0.0,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Architecture",
-      "wanted_by": 423,
+      "wanted_by": 424,
       "year": 2025,
       "date_first_available": "2025-08-01",
       "subtheme": "Skylines",
@@ -9517,7 +9517,7 @@
       "prev_buy_score": null
     },
     "30454": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702016912036",
       "expected_retirement": "2021-12",
       "image_url": "https://images.brickset.com/sets/images/30454-1.jpg",
@@ -9576,7 +9576,7 @@
           "type": "sell"
         }
       ],
-      "wanted_by": 921,
+      "wanted_by": 922,
       "year": 2021,
       "date_first_available": "2021-04-26",
       "subtheme": "Shang-Chi and the Legend of the Ten Rings",
@@ -9593,7 +9593,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30495": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2022-12",
       "image_url": "https://images.brickset.com/sets/images/30495-1.jpg",
       "label": "investering",
@@ -9733,7 +9733,7 @@
       "prev_buy_score": 45
     },
     "30688": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819082",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30688-1.jpg",
@@ -9800,7 +9800,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30689": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819099",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30689-1.jpg",
@@ -9844,7 +9844,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Birthday Party Animals",
-      "owned_by": 1345,
+      "owned_by": 1346,
       "pieces": 60,
       "rating": 3.4,
       "retirement_date": "2025-12-31",
@@ -9867,7 +9867,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30690": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819105",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30690-1.jpg",
@@ -9911,14 +9911,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Easter Egg Chick Painting Fun",
-      "owned_by": 2990,
+      "owned_by": 2992,
       "pieces": 65,
       "rating": 3.1,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Creator",
-      "wanted_by": 176,
+      "wanted_by": 175,
       "year": 2025,
       "date_first_available": "2025-02-01",
       "subtheme": "Seasonal",
@@ -9934,7 +9934,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30691": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819112",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30691-1.jpg",
@@ -10001,16 +10001,16 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30692": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819129",
       "expected_retirement": "2026-12",
       "image_url": "https://images.brickset.com/sets/images/30692-1.jpg",
       "lego_availability": "Retail",
       "msrp": null,
       "name": "Christmas Chimney Fun with Santa",
-      "owned_by": 2322,
+      "owned_by": 2326,
       "pieces": 60,
-      "rating": 3.3,
+      "rating": 3.4,
       "retirement_date": "2026-12-31",
       "retirement_status": "retiring",
       "sell_score": null,
@@ -10031,7 +10031,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30693": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819358",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30693-1.jpg",
@@ -10107,7 +10107,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30694": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017820200",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30694-1.jpg",
@@ -10152,7 +10152,7 @@
       "minifigs": 1,
       "msrp": null,
       "name": "Space Science Mech",
-      "owned_by": 2393,
+      "owned_by": 2394,
       "pieces": 49,
       "rating": 4.1,
       "retirement_date": "2025-12-31",
@@ -10183,7 +10183,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30695": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819419",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30695-1.jpg",
@@ -10259,7 +10259,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30699": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30699-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -10302,7 +10302,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Mini Ninja Combo Mech",
-      "owned_by": 1190,
+      "owned_by": 1191,
       "pieces": 80,
       "rating": 3.5,
       "retirement_date": "2025-12-31",
@@ -10325,7 +10325,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30700": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017818610",
       "expected_retirement": "2026-12",
       "image_url": "https://images.brickset.com/sets/images/30700-1.jpg",
@@ -10333,14 +10333,14 @@
       "minifigs": 2,
       "msrp": null,
       "name": "Arin vs. Dragonian Battle",
-      "owned_by": 1859,
+      "owned_by": 1861,
       "pieces": 48,
       "rating": 3.9,
       "retirement_date": "2026-12-31",
       "retirement_status": "retiring",
       "sell_score": null,
       "theme": "Ninjago",
-      "wanted_by": 351,
+      "wanted_by": 350,
       "year": 2025,
       "date_first_available": "2025-06-01",
       "subtheme": "Dragons Rising Season 3",
@@ -10371,7 +10371,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30702": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819846",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30702-1.jpg",
@@ -10416,7 +10416,7 @@
       "minifigs": 1,
       "msrp": null,
       "name": "Toad (Pit Crew)",
-      "owned_by": 1599,
+      "owned_by": 1600,
       "pieces": 39,
       "rating": 3.6,
       "retirement_date": "2025-12-31",
@@ -10439,7 +10439,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30706": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017820217",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30706-1.jpg",
@@ -10484,14 +10484,14 @@
       "minifigs": 2,
       "msrp": null,
       "name": "Quidditch Lesson",
-      "owned_by": 4448,
+      "owned_by": 4451,
       "pieces": 27,
-      "rating": 3.5,
+      "rating": 3.6,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Harry Potter",
-      "wanted_by": 771,
+      "wanted_by": 772,
       "year": 2025,
       "date_first_available": "2025-02-01",
       "subtheme": "Philosopher's Stone",
@@ -10522,7 +10522,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30707": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819396",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30707-1.jpg",
@@ -10563,7 +10563,7 @@
       "minifigs": 2,
       "msrp": null,
       "name": "Venom's Museum Robbery",
-      "owned_by": 2631,
+      "owned_by": 2632,
       "pieces": 36,
       "rating": 3.7,
       "retirement_date": "2025-12-31",
@@ -10601,7 +10601,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30708": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017819402",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30708-1.jpg",
@@ -10637,7 +10637,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Millennium Falcon",
-      "owned_by": 10949,
+      "owned_by": 10956,
       "pieces": 74,
       "rating": 3.4,
       "retirement_date": "2025-12-31",
@@ -10660,7 +10660,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30709": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017820224",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30709-1.jpg",
@@ -10704,7 +10704,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Ferrari 499P - Hypercar",
-      "owned_by": 4017,
+      "owned_by": 4018,
       "pieces": 62,
       "rating": 3.6,
       "retirement_date": "2025-12-31",
@@ -10727,7 +10727,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30710": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017820231",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30710-1.jpg",
@@ -10767,14 +10767,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Skid-Steer Loader",
-      "owned_by": 2153,
+      "owned_by": 2154,
       "pieces": 52,
       "rating": 4.0,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Technic",
-      "wanted_by": 335,
+      "wanted_by": 336,
       "year": 2025,
       "date_first_available": "2025-01-01",
       "price_score": null,
@@ -10789,7 +10789,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "30711": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017988962",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/30711-1.jpg",
@@ -12351,7 +12351,7 @@
       "label": "persoonlijk",
       "lego_availability": "LEGO exclusive",
       "lowest_price_ever": 6,
-      "market_value": 16.45,
+      "market_value": 17.95,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12376,9 +12376,13 @@
         {
           "date": "2026-10-31",
           "value": 16.45
+        },
+        {
+          "date": "2026-12-01",
+          "value": 17.95
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Lady Liberty",
@@ -12390,9 +12394,9 @@
       "retirement_status": "retired",
       "sell_age_score": 15,
       "sell_liquidity_score": 0,
-      "sell_roi_score": 31,
-      "sell_score": 50,
-      "sell_trend_score": 4,
+      "sell_roi_score": 35,
+      "sell_score": 51,
+      "sell_trend_score": 1,
       "status": "portfolio",
       "theme": "BrickHeadz",
       "transactions": [
@@ -12434,7 +12438,7 @@
       "label": "investering",
       "lego_availability": "Retail - limited",
       "lowest_price_ever": 4,
-      "market_value": 25.89,
+      "market_value": 60.09,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12463,9 +12467,13 @@
         {
           "date": "2026-10-31",
           "value": 25.89
+        },
+        {
+          "date": "2026-12-01",
+          "value": 60.09
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Donald Duck",
@@ -12476,9 +12484,9 @@
       "retirement_date": "2023-12-16",
       "retirement_status": "retired",
       "sell_age_score": 15,
-      "sell_liquidity_score": 1,
-      "sell_roi_score": 49,
-      "sell_score": 65,
+      "sell_liquidity_score": 3,
+      "sell_roi_score": 55,
+      "sell_score": 73,
       "sell_trend_score": 0,
       "status": "portfolio",
       "theme": "BrickHeadz",
@@ -12495,12 +12503,12 @@
       "year": 2020,
       "subtheme": "Disney",
       "price_score": 0,
-      "roi_score": 1,
+      "roi_score": 8,
       "urgency_score": 0,
       "scarcity_score": 0,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 1,
+      "buy_score": 8,
       "price_history": [
         {
           "date": "2026-05-14",
@@ -12530,7 +12538,7 @@
       "label": "investering",
       "lego_availability": "Retail - limited",
       "lowest_price_ever": null,
-      "market_value": 30.03,
+      "market_value": 29.51,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12559,9 +12567,13 @@
         {
           "date": "2026-10-31",
           "value": 30.03
+        },
+        {
+          "date": "2026-12-01",
+          "value": 29.51
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 14.99,
       "name": "Goofy & Pluto",
@@ -12573,8 +12585,8 @@
       "retirement_status": "retired",
       "sell_age_score": 15,
       "sell_liquidity_score": 1,
-      "sell_roi_score": 39,
-      "sell_score": 55,
+      "sell_roi_score": 38,
+      "sell_score": 54,
       "sell_trend_score": 0,
       "status": "portfolio",
       "theme": "BrickHeadz",
@@ -12612,7 +12624,7 @@
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/40422-1.jpg",
       "label": "investering",
-      "market_value": 20.03,
+      "market_value": 19.45,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12641,9 +12653,13 @@
         {
           "date": "2026-10-31",
           "value": 20.03
+        },
+        {
+          "date": "2026-12-01",
+          "value": 19.45
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Frankenstein",
@@ -12679,7 +12695,7 @@
       "image_url": "https://images.brickset.com/sets/images/40425-1.jpg",
       "label": "investering",
       "lowest_price_ever": 7,
-      "market_value": 22.77,
+      "market_value": 20.01,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12708,9 +12724,13 @@
         {
           "date": "2026-10-31",
           "value": 22.77
+        },
+        {
+          "date": "2026-12-01",
+          "value": 20.01
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Nutcracker",
@@ -12751,7 +12771,7 @@
       "brickset_last_enriched": "2026-05-14T08:30:07Z",
       "image_url": "https://images.brickset.com/sets/images/40453-1.jpg",
       "label": "investering",
-      "market_value": 169.58,
+      "market_value": 172.73,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12780,9 +12800,13 @@
         {
           "date": "2026-10-31",
           "value": 169.58
+        },
+        {
+          "date": "2026-12-01",
+          "value": 172.73
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 3,
       "msrp": 14.99,
@@ -12838,7 +12862,7 @@
       "image_url": "https://images.brickset.com/sets/images/40454-1.jpg",
       "label": "investering",
       "lowest_price_ever": 14.99,
-      "market_value": 32.48,
+      "market_value": 27.01,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12867,9 +12891,13 @@
         {
           "date": "2026-10-31",
           "value": 32.48
+        },
+        {
+          "date": "2026-12-01",
+          "value": 27.01
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 4,
       "msrp": 14.99,
@@ -12936,7 +12964,7 @@
       "image_url": "https://images.brickset.com/sets/images/40476-1.jpg",
       "label": "investering",
       "lego_availability": "Retail",
-      "market_value": 19.11,
+      "market_value": 53.97,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -12961,9 +12989,13 @@
         {
           "date": "2026-10-31",
           "value": 19.11
+        },
+        {
+          "date": "2026-12-01",
+          "value": 53.97
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Daisy Duck",
@@ -13025,7 +13057,7 @@
       "label": "investering",
       "lego_availability": "Retail",
       "lowest_price_ever": 8,
-      "market_value": 55.91,
+      "market_value": 42.13,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13054,9 +13086,13 @@
         {
           "date": "2026-10-31",
           "value": 55.91
+        },
+        {
+          "date": "2026-12-01",
+          "value": 42.13
         }
       ],
-      "market_value_last_updated": "2026-10-31T16:37:32.468550+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 24.99,
       "name": "Scrooge McDuck, Huey, Dewey & Louie",
@@ -13106,7 +13142,7 @@
       "image_url": "https://images.brickset.com/sets/images/40486-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 31.45,
+      "market_value": 124.0,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13131,9 +13167,13 @@
         {
           "date": "2026-10-31",
           "value": 31.45
+        },
+        {
+          "date": "2026-12-01",
+          "value": 124.0
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 1,
       "msrp": 12.99,
@@ -13186,7 +13226,7 @@
       "image_url": "https://images.brickset.com/sets/images/40487-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 39.49,
+      "market_value": 32.69,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13211,9 +13251,13 @@
         {
           "date": "2026-10-01",
           "value": 39.49
+        },
+        {
+          "date": "2026-12-01",
+          "value": 32.69
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 2,
       "msrp": 24.99,
@@ -13272,7 +13316,7 @@
       "image_url": "https://images.brickset.com/sets/images/40495-1.jpg",
       "label": "investering",
       "lowest_price_ever": 9.96,
-      "market_value": 39.7,
+      "market_value": 39.45,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13301,9 +13345,13 @@
         {
           "date": "2026-10-31",
           "value": 39.7
+        },
+        {
+          "date": "2026-12-01",
+          "value": 39.45
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 24.99,
       "name": "Harry, Hermione, Ron & Hagrid",
@@ -13344,7 +13392,7 @@
       "image_url": "https://images.brickset.com/sets/images/40496-1.jpg",
       "label": "investering",
       "lowest_price_ever": 7.5,
-      "market_value": 34.92,
+      "market_value": 20.99,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13373,9 +13421,13 @@
         {
           "date": "2026-10-31",
           "value": 34.92
+        },
+        {
+          "date": "2026-12-01",
+          "value": 20.99
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 24.99,
       "name": "Voldemort, Nagini & Bellatrix",
@@ -13411,13 +13463,13 @@
       "prev_buy_score": null
     },
     "40506": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830155",
       "image_url": "https://images.brickset.com/sets/images/40506-1.jpg",
       "lego_availability": "Retail - limited",
       "msrp": null,
       "name": "LEGO Fabuland Tribute",
-      "owned_by": 611,
+      "owned_by": 612,
       "pieces": 1026,
       "rating": 3.0,
       "retirement_status": "active",
@@ -13438,14 +13490,14 @@
       "prev_buy_score": null
     },
     "40512": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017106625",
       "image_url": "https://images.brickset.com/sets/images/40512-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
       "name": "Fun and Funky VIP Add On Pack",
-      "owned_by": 9123,
+      "owned_by": 9124,
       "pieces": 148,
       "rating": 3.3,
       "retirement_status": "active",
@@ -13617,7 +13669,7 @@
       "image_url": "https://images.brickset.com/sets/images/40529-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 18.87,
+      "market_value": 15.0,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13642,9 +13694,13 @@
         {
           "date": "2026-10-31",
           "value": 18.87
+        },
+        {
+          "date": "2026-12-01",
+          "value": 15.0
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 2,
       "msrp": 14.99,
@@ -13697,12 +13753,12 @@
       "prev_buy_score": 64
     },
     "40531": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2022-12",
       "image_url": "https://images.brickset.com/sets/images/40531-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 37.79,
+      "market_value": 47.01,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13731,9 +13787,13 @@
         {
           "date": "2026-10-31",
           "value": 37.79
+        },
+        {
+          "date": "2026-12-01",
+          "value": 47.01
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 1,
       "msrp": null,
@@ -13746,7 +13806,7 @@
       "sell_score": null,
       "subtheme": "Promotional",
       "theme": "Star Wars",
-      "wanted_by": 2270,
+      "wanted_by": 2269,
       "year": 2022,
       "date_first_available": "2022-05-01",
       "price_score": null,
@@ -13777,7 +13837,7 @@
       "image_url": "https://images.brickset.com/sets/images/40539-1.jpg",
       "label": "investering",
       "lego_availability": "Retail",
-      "market_value": 28.91,
+      "market_value": 27.39,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13806,9 +13866,13 @@
         {
           "date": "2026-10-31",
           "value": 28.91
+        },
+        {
+          "date": "2026-12-01",
+          "value": 27.39
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Ahsoka Tano",
@@ -13820,8 +13884,8 @@
       "retirement_status": "retired",
       "sell_age_score": 15,
       "sell_liquidity_score": 1,
-      "sell_roi_score": 54,
-      "sell_score": 70,
+      "sell_roi_score": 51,
+      "sell_score": 67,
       "sell_trend_score": 0,
       "status": "portfolio",
       "theme": "BrickHeadz",
@@ -13957,7 +14021,7 @@
       "image_url": "https://images.brickset.com/sets/images/40547-1.jpg",
       "label": "persoonlijk",
       "lego_availability": "Retail",
-      "market_value": 30.29,
+      "market_value": 29.42,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -13986,9 +14050,13 @@
         {
           "date": "2026-10-31",
           "value": 30.29
+        },
+        {
+          "date": "2026-12-01",
+          "value": 29.42
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 19.99,
       "name": "Obi-Wan Kenobi & Darth Vader",
@@ -14000,8 +14068,8 @@
       "retirement_status": "retired",
       "sell_age_score": 7,
       "sell_liquidity_score": 1,
-      "sell_roi_score": 28,
-      "sell_score": 41,
+      "sell_roi_score": 27,
+      "sell_score": 40,
       "sell_trend_score": 5,
       "status": "portfolio",
       "theme": "BrickHeadz",
@@ -14047,7 +14115,7 @@
       "current_best_price": 19.99,
       "image_url": "https://images.brickset.com/sets/images/40549-1.jpg",
       "label": "investering",
-      "market_value": 46.67,
+      "market_value": 44.95,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14076,9 +14144,13 @@
         {
           "date": "2026-10-31",
           "value": 46.67
+        },
+        {
+          "date": "2026-12-01",
+          "value": 44.95
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 19.99,
       "name": "Demogorgon & Eleven",
@@ -14120,7 +14192,7 @@
       "image_url": "https://images.brickset.com/sets/images/40552-1.jpg",
       "label": "investering",
       "lowest_price_ever": 4,
-      "market_value": 30.95,
+      "market_value": 33.14,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14149,9 +14221,13 @@
         {
           "date": "2026-10-31",
           "value": 30.95
+        },
+        {
+          "date": "2026-12-01",
+          "value": 33.14
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 9.99,
       "name": "Buzz Lightyear",
@@ -14193,7 +14269,7 @@
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/40553-1.jpg",
       "label": "investering",
-      "market_value": 31.45,
+      "market_value": 33.7,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14222,9 +14298,13 @@
         {
           "date": "2026-10-31",
           "value": 31.45
+        },
+        {
+          "date": "2026-12-01",
+          "value": 33.7
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 19.99,
       "name": "Woody and Bo Peep",
@@ -14265,7 +14345,7 @@
       "current_best_price": 14.99,
       "image_url": "https://images.brickset.com/sets/images/40557-1.jpg",
       "label": "investering",
-      "market_value": 45.72,
+      "market_value": 25.1,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14294,9 +14374,13 @@
         {
           "date": "2026-10-31",
           "value": 45.72
+        },
+        {
+          "date": "2026-12-01",
+          "value": 25.1
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 3,
       "msrp": 14.99,
@@ -14358,7 +14442,7 @@
       "current_best_price": 14.99,
       "image_url": "https://images.brickset.com/sets/images/40558-1.jpg",
       "label": "investering",
-      "market_value": 39.94,
+      "market_value": 39.93,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14387,9 +14471,13 @@
         {
           "date": "2026-10-31",
           "value": 39.94
+        },
+        {
+          "date": "2026-12-01",
+          "value": 39.93
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 3,
       "msrp": 14.99,
@@ -14471,7 +14559,7 @@
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/40559-1.jpg",
       "label": "investering",
-      "market_value": 28.95,
+      "market_value": 36.53,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14496,9 +14584,13 @@
         {
           "date": "2026-10-31",
           "value": 28.95
+        },
+        {
+          "date": "2026-12-01",
+          "value": 36.53
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": 19.99,
       "name": "Road Runner & Wile E. Coyote",
@@ -14535,13 +14627,13 @@
       "prev_buy_score": null
     },
     "40580": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017422749",
       "expected_retirement": "2023-12",
       "image_url": "https://images.brickset.com/sets/images/40580-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 42.0,
+      "market_value": 49.55,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14570,14 +14662,18 @@
         {
           "date": "2026-10-31",
           "value": 42.0
+        },
+        {
+          "date": "2026-12-01",
+          "value": 49.55
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 2,
       "msrp": null,
       "name": "Blacktron Cruiser",
-      "owned_by": 11750,
+      "owned_by": 11751,
       "pieces": 356,
       "rating": 4.1,
       "retirement_date": "2023-12-31",
@@ -14626,12 +14722,12 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40581": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2023-12",
       "image_url": "https://images.brickset.com/sets/images/40581-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 29.49,
+      "market_value": 35.12,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14660,13 +14756,17 @@
         {
           "date": "2026-10-31",
           "value": 29.49
+        },
+        {
+          "date": "2026-12-01",
+          "value": 35.12
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "msrp": null,
       "name": "BIONICLE Tahu and Takua",
-      "owned_by": 3823,
+      "owned_by": 3824,
       "pieces": 219,
       "rating": 3.9,
       "retirement_date": "2023-12-31",
@@ -14699,7 +14799,7 @@
       "image_url": "https://images.brickset.com/sets/images/40586-1.jpg",
       "label": "investering",
       "lego_availability": "LEGO exclusive",
-      "market_value": 35.24,
+      "market_value": 37.75,
       "market_value_history": [
         {
           "date": "2026-05-03",
@@ -14728,9 +14828,13 @@
         {
           "date": "2026-10-31",
           "value": 35.24
+        },
+        {
+          "date": "2026-12-01",
+          "value": 37.75
         }
       ],
-      "market_value_last_updated": "2026-10-31T20:50:34.204811+00:00",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
       "market_value_source": "ebay",
       "minifigs": 2,
       "msrp": 24.99,
@@ -16369,7 +16473,7 @@
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "40757": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830179",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40757-1.jpg",
@@ -16410,14 +16514,14 @@
       "minifigs": 2,
       "msrp": null,
       "name": "Corner Kiosk",
-      "owned_by": 4859,
+      "owned_by": 4861,
       "pieces": 205,
       "rating": 3.9,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Icons",
-      "wanted_by": 1652,
+      "wanted_by": 1651,
       "year": 2025,
       "date_first_available": "2025-01-01",
       "subtheme": "Promotional",
@@ -16446,7 +16550,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40758": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830186",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40758-1.jpg",
@@ -16482,7 +16586,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Celebration Series: Ferris Wheel with Fireworks",
-      "owned_by": 3160,
+      "owned_by": 3161,
       "pieces": 230,
       "rating": 3.3,
       "retirement_date": "2025-12-31",
@@ -16505,7 +16609,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40759": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830193",
       "expected_retirement": "2025-07",
       "image_url": "https://images.brickset.com/sets/images/40759-1.jpg",
@@ -16545,7 +16649,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Celebration Series: Valentine's Day Box",
-      "owned_by": 3477,
+      "owned_by": 3478,
       "pieces": 172,
       "rating": 3.6,
       "retirement_date": "2025-07-31",
@@ -16568,7 +16672,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40760": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830209",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40760-1.jpg",
@@ -16615,7 +16719,7 @@
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "BrickHeadz",
-      "wanted_by": 297,
+      "wanted_by": 296,
       "year": 2025,
       "date_first_available": "2025-08-01",
       "subtheme": "Fortnite",
@@ -16631,7 +16735,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40761": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40761-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -16671,14 +16775,14 @@
       "minifigs": 2,
       "msrp": null,
       "name": "The Lord of the Rings: Sméagol & Déagol",
-      "owned_by": 4794,
+      "owned_by": 4795,
       "pieces": 181,
       "rating": 4.0,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Icons",
-      "wanted_by": 1380,
+      "wanted_by": 1381,
       "year": 2025,
       "date_first_available": "2025-04-02",
       "subtheme": "The Lord of the Rings",
@@ -16707,7 +16811,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40763": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830230",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40763-1.jpg",
@@ -16747,14 +16851,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Children's Day Teddy Bear",
-      "owned_by": 1362,
+      "owned_by": 1373,
       "pieces": 238,
       "rating": 3.4,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Creator",
-      "wanted_by": 312,
+      "wanted_by": 314,
       "year": 2025,
       "date_first_available": "2025-04-01",
       "subtheme": "Seasonal",
@@ -16770,7 +16874,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40765": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830254",
       "expected_retirement": "2025-05",
       "image_url": "https://images.brickset.com/sets/images/40765-1.jpg",
@@ -16811,7 +16915,7 @@
       "minifigs": 3,
       "msrp": null,
       "name": "Kamino Training Facility",
-      "owned_by": 9323,
+      "owned_by": 9327,
       "pieces": 190,
       "rating": 3.9,
       "retirement_date": "2025-05-31",
@@ -16841,7 +16945,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40766": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017832081",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40766-1.jpg",
@@ -16882,7 +16986,7 @@
       "minifigs": 1,
       "msrp": null,
       "name": "Tribute to Jane Austen's Books",
-      "owned_by": 3880,
+      "owned_by": 3879,
       "pieces": 361,
       "rating": 4.1,
       "retirement_date": "2025-12-31",
@@ -16912,7 +17016,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40767": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017829777",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40767-1.jpg",
@@ -16952,7 +17056,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Up-Scaled Baby Astronaut",
-      "owned_by": 6387,
+      "owned_by": 6392,
       "pieces": 250,
       "rating": 4.1,
       "retirement_date": "2025-12-31",
@@ -16975,7 +17079,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40768": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017829784",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40768-1.jpg",
@@ -17023,7 +17127,7 @@
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Icons",
-      "wanted_by": 838,
+      "wanted_by": 839,
       "year": 2025,
       "date_first_available": "2025-11-28",
       "subtheme": "Star Trek",
@@ -17046,7 +17150,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40770": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2025-10",
       "image_url": "https://images.brickset.com/sets/images/40770-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -17086,14 +17190,14 @@
       "minifigs": 1,
       "msrp": null,
       "name": "Hogwarts Castle: Room of Requirement",
-      "owned_by": 2711,
+      "owned_by": 2713,
       "pieces": 202,
       "rating": 3.9,
       "retirement_date": "2025-10-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Harry Potter",
-      "wanted_by": 959,
+      "wanted_by": 961,
       "year": 2025,
       "date_first_available": "2025-09-01",
       "subtheme": "Promotional",
@@ -17117,7 +17221,7 @@
     },
     "40771": {
       "availability_score": 10,
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "buy_score": 64,
       "current_best_shop": "Brickwatch",
       "ean": "5702017829814",
@@ -17204,7 +17308,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40772": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017829821",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40772-1.jpg",
@@ -17244,14 +17348,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Celebration Series: Luminous Ghost",
-      "owned_by": 4481,
+      "owned_by": 4483,
       "pieces": 167,
       "rating": 4.0,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Creator",
-      "wanted_by": 284,
+      "wanted_by": 283,
       "year": 2025,
       "date_first_available": "2025-09-28",
       "subtheme": "Seasonal",
@@ -17267,7 +17371,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40773": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40773-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -17314,7 +17418,7 @@
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Ideas",
-      "wanted_by": 599,
+      "wanted_by": 600,
       "year": 2025,
       "date_first_available": "2025-11-01",
       "subtheme": "Promotional",
@@ -17343,7 +17447,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40774": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017831039",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40774-1.jpg",
@@ -17425,7 +17529,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40775": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "image_url": "https://images.brickset.com/sets/images/40775-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -17463,7 +17567,7 @@
       ]
     },
     "40776": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017829845",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40776-1.jpg",
@@ -17504,14 +17608,14 @@
       "minifigs": 2,
       "msrp": null,
       "name": "Hot Chocolate Stand",
-      "owned_by": 8279,
+      "owned_by": 8284,
       "pieces": 256,
       "rating": 4.0,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 500,
+      "wanted_by": 499,
       "year": 2025,
       "date_first_available": "2025-11-22",
       "subtheme": "Gift with Purchase",
@@ -17542,7 +17646,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40777": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017829852",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40777-1.jpg",
@@ -17582,7 +17686,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Celebration Series: Gingerbread Train Ornament",
-      "owned_by": 3270,
+      "owned_by": 3272,
       "pieces": 190,
       "rating": 4.0,
       "retirement_date": "2025-12-31",
@@ -17605,7 +17709,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40778": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017829869",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40778-1.jpg",
@@ -17646,7 +17750,7 @@
       "minifigs": 3,
       "msrp": null,
       "name": "Winter Gazebo",
-      "owned_by": 2925,
+      "owned_by": 2926,
       "pieces": 245,
       "rating": 4.0,
       "retirement_date": "2025-12-31",
@@ -17688,7 +17792,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40782": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830728",
       "expected_retirement": "2025-07",
       "image_url": "https://images.brickset.com/sets/images/40782-1.jpg",
@@ -17751,7 +17855,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40783": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830773",
       "expected_retirement": "2025-10",
       "image_url": "https://images.brickset.com/sets/images/40783-1.jpg",
@@ -17791,7 +17895,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Coral Reef Diorama",
-      "owned_by": 1738,
+      "owned_by": 1739,
       "pieces": 260,
       "rating": 4.1,
       "retirement_date": "2025-10-31",
@@ -17814,7 +17918,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40784": {
-      "brickset_last_enriched": "2026-11-30T17:57:07Z",
+      "brickset_last_enriched": "2026-12-01T08:18:26Z",
       "ean": "5702017830834",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40784-1.jpg",
@@ -17854,14 +17958,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "African Savanna Diorama",
-      "owned_by": 2514,
+      "owned_by": 2515,
       "pieces": 287,
       "rating": 3.5,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 457,
+      "wanted_by": 456,
       "year": 2025,
       "date_first_available": "2025-07-08",
       "subtheme": "Wonders of the Natural World",
@@ -17877,7 +17981,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40785": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "ean": "5702017830988",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40785-1.jpg",
@@ -17917,14 +18021,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Northern Lights Diorama",
-      "owned_by": 3461,
+      "owned_by": 3462,
       "pieces": 332,
       "rating": 3.9,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 485,
+      "wanted_by": 484,
       "year": 2025,
       "date_first_available": "2025-10-14",
       "subtheme": "Wonders of the Natural World",
@@ -17940,7 +18044,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40786": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "ean": "5702017830759",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40786-1.jpg",
@@ -17981,14 +18085,14 @@
       "minifigs": 1,
       "msrp": null,
       "name": "Micro Command Centre",
-      "owned_by": 4479,
+      "owned_by": 4480,
       "pieces": 214,
       "rating": 3.7,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Ideas",
-      "wanted_by": 865,
+      "wanted_by": 864,
       "year": 2025,
       "date_first_available": "2025-03-01",
       "subtheme": "Promotional",
@@ -18011,7 +18115,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40787": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40787-1.jpg",
       "lego_availability": "Insiders Reward",
@@ -18074,7 +18178,7 @@
       "purchase_price": 0.01
     },
     "40788": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "ean": "5702017830841",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40788-1.jpg",
@@ -18114,14 +18218,14 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Friendly Snails",
-      "owned_by": 2959,
+      "owned_by": 2962,
       "pieces": 264,
       "rating": 4.1,
       "retirement_date": "2025-12-31",
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Ideas",
-      "wanted_by": 721,
+      "wanted_by": 719,
       "year": 2025,
       "date_first_available": "2025-07-01",
       "subtheme": "Promotional",
@@ -18137,7 +18241,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40789": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "ean": "5702017829883",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/40789-1.jpg",
@@ -18214,7 +18318,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "40790": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/40790-1.jpg",
       "lego_availability": "{Not specified}",
       "msrp": null,
@@ -19087,14 +19191,14 @@
       "sell_liquidity_score": 2
     },
     "40810": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "ean": "5702017830568",
       "image_url": "https://images.brickset.com/sets/images/40810-1.jpg",
       "lego_availability": "LEGOLAND exclusive",
       "minifigs": 1,
       "msrp": null,
       "name": "LEGOLAND Park Portal",
-      "owned_by": 518,
+      "owned_by": 521,
       "pieces": 323,
       "rating": 0.0,
       "retirement_status": "active",
@@ -19294,7 +19398,7 @@
     },
     "40892": {
       "availability_score": 10,
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "buy_score": 100,
       "current_best_shop": "Brickwatch",
       "expected_retirement": "2026-12",
@@ -30253,7 +30357,7 @@
       "retirement_date_source": "brickset_dateLastAvailable"
     },
     "66802": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/66802-1.jpg",
       "lego_availability": "Retail - limited",
@@ -30292,7 +30396,7 @@
       "market_value_source": "ebay",
       "msrp": null,
       "name": "Ultimate Formula 1 Collector's Pack",
-      "owned_by": 626,
+      "owned_by": 627,
       "pieces": 2601,
       "rating": 4.7,
       "retirement_date": "2025-12-31",
@@ -30300,7 +30404,7 @@
       "sell_score": null,
       "subtheme": "Product Collection",
       "theme": "Speed Champions",
-      "wanted_by": 925,
+      "wanted_by": 924,
       "year": 2025,
       "date_first_available": "2025-03-01",
       "price_score": null,
@@ -30315,7 +30419,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "66803": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/66803-1.jpg",
       "lego_availability": "Retail - limited",
@@ -30377,7 +30481,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "66804": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/66804-1.jpg",
       "lego_availability": "Retail - limited",
@@ -30439,7 +30543,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "66808": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/66808-1.jpg",
       "lego_availability": "Retail - limited",
@@ -30468,7 +30572,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "66810": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "expected_retirement": "2025-12",
       "image_url": "https://images.brickset.com/sets/images/66810-1.jpg",
       "lego_availability": "Retail - limited",
@@ -41426,10 +41530,10 @@
       "rating": 4.1,
       "retirement_date": "2025-11-30",
       "retirement_status": "retired",
-      "sell_age_score": 7,
+      "sell_age_score": 8,
       "sell_liquidity_score": 4,
       "sell_roi_score": 28,
-      "sell_score": 42,
+      "sell_score": 43,
       "sell_trend_score": 3,
       "status": "portfolio",
       "theme": "Star Wars",
@@ -78538,7 +78642,7 @@
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "112501": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -78579,7 +78683,7 @@
       "prev_buy_score": null
     },
     "112502": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112502-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -78620,7 +78724,7 @@
       "prev_buy_score": null
     },
     "112503": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -78661,7 +78765,7 @@
       "prev_buy_score": null
     },
     "112504": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112504-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -78702,13 +78806,13 @@
       "prev_buy_score": null
     },
     "112505": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112505-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
       "msrp": null,
       "name": "Zane vs. Dragonian Scout",
-      "owned_by": 279,
+      "owned_by": 280,
       "pieces": 11,
       "rating": 4.4,
       "retirement_status": "active",
@@ -78743,7 +78847,7 @@
       "prev_buy_score": null
     },
     "112506": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112506-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -78784,7 +78888,7 @@
       "prev_buy_score": null
     },
     "112507": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/112507-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -78825,7 +78929,7 @@
       "prev_buy_score": null
     },
     "122409": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122409-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -78859,7 +78963,7 @@
       "prev_buy_score": null
     },
     "122501": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -78893,7 +78997,7 @@
       "prev_buy_score": null
     },
     "122502": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122502-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -78918,7 +79022,7 @@
       "prev_buy_score": null
     },
     "122503": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -78952,7 +79056,7 @@
       "prev_buy_score": null
     },
     "122504": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122504-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -78977,7 +79081,7 @@
       "prev_buy_score": null
     },
     "122505": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122505-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79011,7 +79115,7 @@
       "prev_buy_score": null
     },
     "122508": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/122508-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79045,7 +79149,7 @@
       "minifigs": 1
     },
     "212501": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/212501-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79056,7 +79160,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "DC Comics Super Heroes",
-      "wanted_by": 159,
+      "wanted_by": 160,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "price_score": null,
@@ -79070,7 +79174,7 @@
       "prev_buy_score": null
     },
     "212502": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/212502-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79095,7 +79199,7 @@
       "prev_buy_score": null
     },
     "212503": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/212503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79129,7 +79233,7 @@
       "prev_buy_score": null
     },
     "212504": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/212504-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79163,7 +79267,7 @@
       "prev_buy_score": null
     },
     "212505": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/212505-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79197,13 +79301,13 @@
       "prev_buy_score": null
     },
     "212506": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/212506-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Batgirl",
-      "owned_by": 261,
+      "owned_by": 262,
       "pieces": 11,
       "rating": 0.0,
       "retirement_status": "active",
@@ -79231,7 +79335,7 @@
       "prev_buy_score": null
     },
     "242501": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/242501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79265,7 +79369,7 @@
       "prev_buy_score": null
     },
     "242502": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/242502-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79299,7 +79403,7 @@
       "minifigs": 1
     },
     "242503": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/242503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79333,7 +79437,7 @@
       "prev_buy_score": null
     },
     "242504": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/242504-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79367,7 +79471,7 @@
       "prev_buy_score": null
     },
     "242505": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/242505-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79401,7 +79505,7 @@
       "prev_buy_score": null
     },
     "242506": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/242506-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79435,7 +79539,7 @@
       "prev_buy_score": null
     },
     "412502": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/412502-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79460,7 +79564,7 @@
       "prev_buy_score": null
     },
     "412503": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/412503-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79485,7 +79589,7 @@
       "prev_buy_score": null
     },
     "412504": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/412504-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79510,7 +79614,7 @@
       "prev_buy_score": null
     },
     "412505": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/412505-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79535,7 +79639,7 @@
       "prev_buy_score": null
     },
     "412506": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/412506-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79561,19 +79665,19 @@
       "prev_buy_score": null
     },
     "472518": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/472518-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Ahsoka Tano",
-      "owned_by": 1241,
+      "owned_by": 1242,
       "pieces": 8,
       "rating": 4.4,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 312,
+      "wanted_by": 311,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "price_score": null,
@@ -79595,7 +79699,7 @@
       "prev_buy_score": null
     },
     "682501": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/682501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79629,19 +79733,19 @@
       "prev_buy_score": null
     },
     "682502": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/682502-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Venomised Doc Ock",
-      "owned_by": 587,
+      "owned_by": 588,
       "pieces": 27,
       "rating": 3.4,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Marvel Super Heroes",
-      "wanted_by": 269,
+      "wanted_by": 270,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "price_score": null,
@@ -79663,13 +79767,13 @@
       "prev_buy_score": null
     },
     "682503": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/682503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Miles Morales with Pizza",
-      "owned_by": 293,
+      "owned_by": 294,
       "pieces": 14,
       "rating": 0.0,
       "retirement_status": "active",
@@ -79697,7 +79801,7 @@
       "prev_buy_score": null
     },
     "682504": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/682504-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79731,7 +79835,7 @@
       "prev_buy_score": null
     },
     "682505": {
-      "brickset_last_enriched": "2026-11-30T17:57:08Z",
+      "brickset_last_enriched": "2026-12-01T08:18:27Z",
       "image_url": "https://images.brickset.com/sets/images/682505-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -79764,7 +79868,7 @@
       "prev_buy_score": null
     },
     "682506": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/682506-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79798,7 +79902,7 @@
       "prev_buy_score": null
     },
     "892501": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79831,7 +79935,7 @@
       "prev_buy_score": null
     },
     "892502": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892502-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79864,7 +79968,7 @@
       "prev_buy_score": null
     },
     "892503": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79897,19 +80001,19 @@
       "prev_buy_score": null
     },
     "892504": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892504-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Morro",
-      "owned_by": 465,
+      "owned_by": 466,
       "pieces": 10,
       "rating": 4.6,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Ninjago",
-      "wanted_by": 183,
+      "wanted_by": 182,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "minifig_list": [
@@ -79930,7 +80034,7 @@
       "prev_buy_score": null
     },
     "892505": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892505-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79963,7 +80067,7 @@
       "prev_buy_score": null
     },
     "892506": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892506-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -79996,7 +80100,7 @@
       "prev_buy_score": null
     },
     "892507": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892507-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80029,7 +80133,7 @@
       "prev_buy_score": null
     },
     "892508": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892508-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80062,7 +80166,7 @@
       "prev_buy_score": null
     },
     "892509": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892509-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80095,7 +80199,7 @@
       "prev_buy_score": null
     },
     "892510": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892510-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80128,7 +80232,7 @@
       "prev_buy_score": null
     },
     "892511": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892511-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80161,13 +80265,13 @@
       "prev_buy_score": null
     },
     "892512": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892512-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Cole",
-      "owned_by": 327,
+      "owned_by": 328,
       "pieces": 1,
       "rating": 3.7,
       "retirement_status": "active",
@@ -80194,7 +80298,7 @@
       "prev_buy_score": null
     },
     "892513": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/892513-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80227,7 +80331,7 @@
       "prev_buy_score": null
     },
     "910010": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "ean": "5702017234366",
       "image_url": "https://images.brickset.com/sets/images/910010-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -80744,13 +80848,13 @@
       "purchase_price": 215
     },
     "912501": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Mandalorian Nite Owl",
-      "owned_by": 1584,
+      "owned_by": 1586,
       "pieces": 14,
       "rating": 3.9,
       "retirement_status": "active",
@@ -80777,19 +80881,19 @@
       "prev_buy_score": null
     },
     "912502": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912502-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Qui-Gon Jinn",
-      "owned_by": 1765,
+      "owned_by": 1766,
       "pieces": 6,
       "rating": 3.7,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 468,
+      "wanted_by": 467,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "price_score": null,
@@ -80811,7 +80915,7 @@
       "prev_buy_score": null
     },
     "912503": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80844,7 +80948,7 @@
       "prev_buy_score": null
     },
     "912504": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912504-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80877,12 +80981,12 @@
       "prev_buy_score": null
     },
     "912505": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912505-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
       "name": "Juggernaut",
-      "owned_by": 755,
+      "owned_by": 756,
       "pieces": 65,
       "rating": 3.6,
       "retirement_status": "active",
@@ -80902,12 +81006,12 @@
       "prev_buy_score": null
     },
     "912506": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912506-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
       "name": "TIE Defender",
-      "owned_by": 548,
+      "owned_by": 549,
       "pieces": 44,
       "rating": 3.4,
       "retirement_status": "active",
@@ -80927,7 +81031,7 @@
       "prev_buy_score": null
     },
     "912507": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912507-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -80960,19 +81064,19 @@
       "prev_buy_score": null
     },
     "912508": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912508-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "The Mandalorian",
-      "owned_by": 1139,
+      "owned_by": 1140,
       "pieces": 7,
       "rating": 3.7,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 347,
+      "wanted_by": 346,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "minifig_list": [
@@ -80993,19 +81097,19 @@
       "prev_buy_score": null
     },
     "912509": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912509-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Darth Maul",
-      "owned_by": 1280,
+      "owned_by": 1282,
       "pieces": 7,
       "rating": 4.2,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 270,
+      "wanted_by": 269,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "minifig_list": [
@@ -81026,7 +81130,7 @@
       "prev_buy_score": null
     },
     "912510": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912510-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81059,7 +81163,7 @@
       "prev_buy_score": null
     },
     "912511": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912511-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81092,7 +81196,7 @@
       "prev_buy_score": null
     },
     "912512": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912512-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -81117,7 +81221,7 @@
       "prev_buy_score": null
     },
     "912513": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/912513-1.jpg",
       "lego_availability": "Magazine gift",
       "msrp": null,
@@ -81162,7 +81266,7 @@
       "prev_buy_score": null
     },
     "952501": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952501-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
@@ -81174,7 +81278,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "City",
-      "wanted_by": 148,
+      "wanted_by": 149,
       "year": 2025,
       "subtheme": "Magazine Gift",
       "price_score": null,
@@ -81203,7 +81307,7 @@
       "prev_buy_score": null
     },
     "952502": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952502-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81237,7 +81341,7 @@
       "prev_buy_score": null
     },
     "952503": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952503-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81271,7 +81375,7 @@
       "prev_buy_score": null
     },
     "952504": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952504-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81305,7 +81409,7 @@
       "prev_buy_score": null
     },
     "952505": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952505-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81339,13 +81443,13 @@
       "prev_buy_score": null
     },
     "952506": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952506-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Firefighter with Bulldozer",
-      "owned_by": 210,
+      "owned_by": 211,
       "pieces": 32,
       "rating": 0.0,
       "retirement_status": "active",
@@ -81373,7 +81477,7 @@
       "prev_buy_score": null
     },
     "952507": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952507-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81407,13 +81511,13 @@
       "prev_buy_score": null
     },
     "952508": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952508-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Air boat",
-      "owned_by": 225,
+      "owned_by": 226,
       "pieces": 25,
       "rating": 0.0,
       "retirement_status": "active",
@@ -81441,7 +81545,7 @@
       "prev_buy_score": null
     },
     "952509": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952509-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -81475,13 +81579,13 @@
       "prev_buy_score": null
     },
     "952510": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952510-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Construction Worker with Vibration Plate",
-      "owned_by": 231,
+      "owned_by": 232,
       "pieces": 26,
       "rating": 4.3,
       "retirement_status": "active",
@@ -81509,13 +81613,13 @@
       "prev_buy_score": null
     },
     "952511": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952511-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 2,
       "msrp": null,
       "name": "Astronaut with Alien and Crystal",
-      "owned_by": 270,
+      "owned_by": 271,
       "pieces": 20,
       "rating": 4.7,
       "retirement_status": "active",
@@ -81550,13 +81654,13 @@
       "prev_buy_score": null
     },
     "952512": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/952512-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Snowmobile",
-      "owned_by": 165,
+      "owned_by": 166,
       "pieces": 23,
       "rating": 0.0,
       "retirement_status": "active",
@@ -81584,7 +81688,7 @@
       "prev_buy_score": null
     },
     "4000043": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/4000043-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -81609,18 +81713,18 @@
       "prev_buy_score": null
     },
     "4000045": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/4000045-1.jpg",
       "lego_availability": "{Not specified}",
       "msrp": null,
       "name": "Nyíregyháza Factory 2025",
-      "owned_by": 52,
+      "owned_by": 53,
       "pieces": 531,
       "rating": 0.0,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Miscellaneous",
-      "wanted_by": 117,
+      "wanted_by": 116,
       "year": 2025,
       "subtheme": "LEGO internal",
       "price_score": null,
@@ -81634,7 +81738,7 @@
       "prev_buy_score": null
     },
     "4000046": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/4000046-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -81659,7 +81763,7 @@
       "prev_buy_score": null
     },
     "4002025": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/4002025-1.jpg",
       "lego_availability": "Not sold",
       "minifigs": 7,
@@ -81735,13 +81839,13 @@
       "prev_buy_score": null
     },
     "5009157": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "ean": "5702017968636",
       "image_url": "https://images.brickset.com/sets/images/5009157-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
       "name": "Amelia Ticket Booth",
-      "owned_by": 788,
+      "owned_by": 789,
       "pieces": 152,
       "rating": 3.8,
       "retirement_status": "active",
@@ -81761,7 +81865,7 @@
       "prev_buy_score": null
     },
     "5009181": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/5009181-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -81786,7 +81890,7 @@
       "prev_buy_score": null
     },
     "5009182": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "lego_availability": "{Not specified}",
       "msrp": null,
       "name": "1001 Boylston",
@@ -81809,7 +81913,7 @@
       "prev_buy_score": null
     },
     "5009189": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "image_url": "https://images.brickset.com/sets/images/5009189-1.jpg",
       "lego_availability": "{Not specified}",
       "msrp": null,
@@ -81834,7 +81938,7 @@
       "prev_buy_score": null
     },
     "5009203": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "ean": "5702017991627",
       "image_url": "https://images.brickset.com/sets/images/6570382-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -81860,7 +81964,7 @@
       "prev_buy_score": null
     },
     "5009204": {
-      "brickset_last_enriched": "2026-11-30T17:57:09Z",
+      "brickset_last_enriched": "2026-12-01T08:18:28Z",
       "ean": "5702017991634",
       "image_url": "https://images.brickset.com/sets/images/5009204-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -81886,7 +81990,7 @@
       "prev_buy_score": null
     },
     "5009205": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702017991641",
       "lego_availability": "{Not specified}",
       "msrp": null,
@@ -81909,7 +82013,7 @@
       "prev_buy_score": null
     },
     "5009206": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702017993621",
       "image_url": "https://images.brickset.com/sets/images/5009206-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -81921,7 +82025,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 56,
+      "wanted_by": 57,
       "year": 2025,
       "subtheme": "Insiders Reward",
       "price_score": null,
@@ -81935,7 +82039,7 @@
       "prev_buy_score": null
     },
     "5009209": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/5009209-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -81960,7 +82064,7 @@
       "prev_buy_score": null
     },
     "5009210": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Friendly Center Store Opening",
@@ -81983,7 +82087,7 @@
       "prev_buy_score": null
     },
     "5009211": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Legacy Place Store Opening",
@@ -82006,7 +82110,7 @@
       "prev_buy_score": null
     },
     "5009212": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Ridgedale Center Store Opening",
@@ -82029,7 +82133,7 @@
       "prev_buy_score": null
     },
     "5009213": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Santa Anita Store Opening",
@@ -82052,7 +82156,7 @@
       "prev_buy_score": null
     },
     "5009214": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/6571750-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -82077,7 +82181,7 @@
       "prev_buy_score": null
     },
     "5009215": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Streets at Southpoint Store Opening",
@@ -82100,7 +82204,7 @@
       "prev_buy_score": null
     },
     "5009228": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702017997377",
       "image_url": "https://images.brickset.com/sets/images/5009228-1.jpg",
       "lego_availability": "{Not specified}",
@@ -82124,7 +82228,7 @@
       "prev_buy_score": null
     },
     "5009229": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702017997384",
       "image_url": "https://images.brickset.com/sets/images/5009229-1.jpg",
       "lego_availability": "Promotional",
@@ -82150,7 +82254,7 @@
       "prev_buy_score": null
     },
     "5009231": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702017997407",
       "lego_availability": "{Not specified}",
       "msrp": null,
@@ -82173,7 +82277,7 @@
       "prev_buy_score": null
     },
     "5009232": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702017997414",
       "lego_availability": "{Not specified}",
       "msrp": null,
@@ -82196,7 +82300,7 @@
       "prev_buy_score": null
     },
     "5009233": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "minifigs": 1,
       "msrp": null,
@@ -82220,7 +82324,7 @@
       "prev_buy_score": null
     },
     "5009301": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018015315",
       "image_url": "https://images.brickset.com/sets/images/6576785-1.jpg",
       "lego_availability": "Promotional",
@@ -82246,7 +82350,7 @@
       "prev_buy_score": null
     },
     "5009308": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/5009308-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -82272,7 +82376,7 @@
       "prev_buy_score": null
     },
     "5009316": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
       "name": "Las Vegas 2025 Tile",
@@ -82296,7 +82400,7 @@
       "prev_buy_score": null
     },
     "5009325": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018021804",
       "image_url": "https://images.brickset.com/sets/images/5009325-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82323,7 +82427,7 @@
       "prev_buy_score": null
     },
     "5009378": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/5009378-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -82357,7 +82461,7 @@
       "minifigs": 1
     },
     "5009389": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018038215",
       "image_url": "https://images.brickset.com/sets/images/5009389-1.jpg",
       "lego_availability": "Promotional",
@@ -82405,7 +82509,7 @@
       "prev_buy_score": null
     },
     "5009390": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018038222",
       "image_url": "https://images.brickset.com/sets/images/5009390-1.jpg",
       "lego_availability": "Promotional",
@@ -82431,7 +82535,7 @@
       "prev_buy_score": null
     },
     "5009391": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018037836",
       "expected_retirement": "2025-10",
       "image_url": "https://images.brickset.com/sets/images/5009391-1.jpg",
@@ -82483,7 +82587,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "5009397": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018053317",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -82508,7 +82612,7 @@
       "prev_buy_score": null
     },
     "5009403": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018057933",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -82533,7 +82637,7 @@
       "prev_buy_score": null
     },
     "5009404": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018057964",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -82558,7 +82662,7 @@
       "prev_buy_score": null
     },
     "5009405": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018057971",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -82583,7 +82687,7 @@
       "prev_buy_score": null
     },
     "5009406": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018057988",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -82608,7 +82712,7 @@
       "prev_buy_score": null
     },
     "5009407": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018057995",
       "image_url": "https://images.brickset.com/sets/images/6586987-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82634,7 +82738,7 @@
       "prev_buy_score": null
     },
     "5009408": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018058008",
       "image_url": "https://images.brickset.com/sets/images/5009408-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82646,7 +82750,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 497,
+      "wanted_by": 498,
       "year": 2025,
       "subtheme": "Botanical Collection",
       "price_score": null,
@@ -82660,7 +82764,7 @@
       "prev_buy_score": null
     },
     "5009417": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/6588946-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -82707,7 +82811,7 @@
       "prev_buy_score": null
     },
     "5009418": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018062579",
       "image_url": "https://images.brickset.com/sets/images/6588947-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82733,7 +82837,7 @@
       "prev_buy_score": null
     },
     "5009422": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018065303",
       "image_url": "https://images.brickset.com/sets/images/5009422-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82769,7 +82873,7 @@
       "prev_buy_score": null
     },
     "5009423": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018065327",
       "image_url": "https://images.brickset.com/sets/images/6589682-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82795,7 +82899,7 @@
       "prev_buy_score": null
     },
     "5009506": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018088074",
       "image_url": "https://images.brickset.com/sets/images/5009506-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82844,13 +82948,13 @@
       "prev_buy_score": null
     },
     "5009507": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018088081",
       "image_url": "https://images.brickset.com/sets/images/6594978-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
       "name": "I Love LEGO Store Berlin Tile",
-      "owned_by": 9,
+      "owned_by": 10,
       "pieces": 1,
       "rating": 0.0,
       "retirement_status": "active",
@@ -82870,7 +82974,7 @@
       "prev_buy_score": null
     },
     "5009508": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018088098",
       "image_url": "https://images.brickset.com/sets/images/6594979-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -82918,7 +83022,7 @@
       "prev_buy_score": null
     },
     "5009516": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Bridgeport Village Store Opening",
@@ -82941,7 +83045,7 @@
       "prev_buy_score": null
     },
     "5009517": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/5009517-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -82966,7 +83070,7 @@
       "prev_buy_score": null
     },
     "5009518": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018090206",
       "image_url": "https://images.brickset.com/sets/images/5009518-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -83014,7 +83118,7 @@
       "prev_buy_score": null
     },
     "5009580": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018069370",
       "image_url": "https://images.brickset.com/sets/images/6590580-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -83062,19 +83166,19 @@
       "prev_buy_score": null
     },
     "5009609": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018101582",
       "image_url": "https://images.brickset.com/sets/images/5009609-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
       "name": "Captain Jack Sparrow's Compass",
-      "owned_by": 1346,
+      "owned_by": 1347,
       "pieces": 151,
       "rating": 4.2,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 485,
+      "wanted_by": 486,
       "year": 2025,
       "date_first_available": "2025-09-12",
       "price_score": null,
@@ -83089,7 +83193,7 @@
       "prev_buy_score": null
     },
     "5009614": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "image_url": "https://images.brickset.com/sets/images/5009614-1.jpg",
       "lego_availability": "Promotional",
       "minifigs": 2,
@@ -83129,7 +83233,7 @@
       "prev_buy_score": null
     },
     "5009625": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018112922",
       "image_url": "https://images.brickset.com/sets/images/5009625-1.jpg",
       "lego_availability": "Promotional",
@@ -83177,7 +83281,7 @@
       "prev_buy_score": null
     },
     "5009626": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018112939",
       "image_url": "https://images.brickset.com/sets/images/5009626-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -83203,20 +83307,20 @@
       "prev_buy_score": null
     },
     "5009806": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018123379",
       "image_url": "https://images.brickset.com/sets/images/5009806-1.jpg",
       "lego_availability": "LEGO exclusive",
       "minifigs": 1,
       "msrp": null,
       "name": "Retro Space Explorer",
-      "owned_by": 2275,
+      "owned_by": 2276,
       "pieces": 150,
       "rating": 4.1,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 302,
+      "wanted_by": 301,
       "year": 2025,
       "date_first_available": "2025-11-22",
       "price_score": null,
@@ -83239,7 +83343,7 @@
       "prev_buy_score": null
     },
     "5009823": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018130360",
       "image_url": "https://images.brickset.com/sets/images/5009823-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -83266,7 +83370,7 @@
       "prev_buy_score": null
     },
     "5009933": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018149942",
       "image_url": "https://images.brickset.com/sets/images/6615072-1.jpg",
       "lego_availability": "Promotional",
@@ -83292,7 +83396,7 @@
       "prev_buy_score": null
     },
     "5009942": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018156377",
       "image_url": "https://images.brickset.com/sets/images/5009942-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -83319,7 +83423,7 @@
       "prev_buy_score": null
     },
     "5010004": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018178461",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -83343,7 +83447,7 @@
       "prev_buy_score": null
     },
     "5010009": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:29Z",
       "ean": "5702018178515",
       "image_url": "https://images.brickset.com/sets/images/5010009-1.jpg",
       "lego_availability": "Promotional",
@@ -83368,7 +83472,7 @@
       "prev_buy_score": null
     },
     "6557633": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6557633-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -83393,7 +83497,7 @@
       "prev_buy_score": null
     },
     "6557640": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/STS2501-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83419,7 +83523,7 @@
       "prev_buy_score": null
     },
     "6557644": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6557644-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -83444,7 +83548,7 @@
       "prev_buy_score": null
     },
     "6562113": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/LBR2502-1.jpg",
       "lego_availability": "Promotional",
       "minifigs": 1,
@@ -83477,7 +83581,7 @@
       "prev_buy_score": null
     },
     "6562115": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/EASTEREGG-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83502,7 +83606,7 @@
       "prev_buy_score": null
     },
     "6562116": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/HEART-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83527,7 +83631,7 @@
       "prev_buy_score": null
     },
     "6565144": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/THUNDERFANG-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83552,7 +83656,7 @@
       "prev_buy_score": null
     },
     "6565145": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702017971278",
       "image_url": "https://images.brickset.com/sets/images/SUNFLOWERS-1.jpg",
       "lego_availability": "Promotional",
@@ -83578,7 +83682,7 @@
       "prev_buy_score": null
     },
     "6565151": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/LBR2505-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83604,7 +83708,7 @@
       "prev_buy_score": null
     },
     "6565152": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6565152-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -83629,7 +83733,7 @@
       "prev_buy_score": null
     },
     "6565155": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6565155-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83654,7 +83758,7 @@
       "prev_buy_score": null
     },
     "6565158": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702017971353",
       "image_url": "https://images.brickset.com/sets/images/BUTTERBEER-1.jpg",
       "lego_availability": "Promotional",
@@ -83680,7 +83784,7 @@
       "prev_buy_score": null
     },
     "6565159": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702017971377",
       "image_url": "https://images.brickset.com/sets/images/WITCH-1.jpg",
       "lego_availability": "Promotional",
@@ -83706,7 +83810,7 @@
       "prev_buy_score": null
     },
     "6565180": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6565180-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83731,7 +83835,7 @@
       "prev_buy_score": null
     },
     "6565181": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/CRAYONS-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -83756,7 +83860,7 @@
       "prev_buy_score": null
     },
     "6568276": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6568276-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83780,7 +83884,7 @@
       "prev_buy_score": null
     },
     "6569140": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6569140-1.jpg",
       "lego_availability": "LEGO exclusive",
       "msrp": null,
@@ -83805,18 +83909,18 @@
       "prev_buy_score": null
     },
     "6573698": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6573698-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
       "name": "Star Wars U-wing",
-      "owned_by": 156,
+      "owned_by": 157,
       "pieces": 52,
       "rating": 0.0,
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 279,
+      "wanted_by": 278,
       "year": 2025,
       "minifig_list": [],
       "price_score": null,
@@ -83830,7 +83934,7 @@
       "prev_buy_score": null
     },
     "6573699": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/GROGU-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83855,7 +83959,7 @@
       "prev_buy_score": null
     },
     "6575258": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6575258-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -83880,7 +83984,7 @@
       "prev_buy_score": null
     },
     "6575259": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6575259-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83905,7 +84009,7 @@
       "prev_buy_score": null
     },
     "6575260": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018007136",
       "image_url": "https://images.brickset.com/sets/images/ORNAMENT-1.jpg",
       "lego_availability": "Promotional",
@@ -83931,7 +84035,7 @@
       "prev_buy_score": null
     },
     "6581209": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6581209-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -83956,7 +84060,7 @@
       "prev_buy_score": null
     },
     "6581677": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6581677-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -83981,7 +84085,7 @@
       "prev_buy_score": null
     },
     "6581684": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6581684-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84006,7 +84110,7 @@
       "prev_buy_score": null
     },
     "6583586": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018045008",
       "image_url": "https://images.brickset.com/sets/images/6583586-1.jpg",
       "lego_availability": "Promotional",
@@ -84032,7 +84136,7 @@
       "prev_buy_score": null
     },
     "6583587": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018045022",
       "image_url": "https://images.brickset.com/sets/images/6583587-1.jpg",
       "lego_availability": "Promotional",
@@ -84058,7 +84162,7 @@
       "prev_buy_score": null
     },
     "6583588": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018045046",
       "image_url": "https://images.brickset.com/sets/images/6583588-1.jpg",
       "lego_availability": "Promotional",
@@ -84084,7 +84188,7 @@
       "prev_buy_score": null
     },
     "6586973": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018057865",
       "image_url": "https://images.brickset.com/sets/images/6586973-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -84110,7 +84214,7 @@
       "prev_buy_score": null
     },
     "6588949": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018062586",
       "image_url": "https://images.brickset.com/sets/images/6588949-1.jpg",
       "lego_availability": "LEGO exclusive",
@@ -84136,7 +84240,7 @@
       "prev_buy_score": null
     },
     "6595892": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6595892-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -84161,7 +84265,7 @@
       "prev_buy_score": null
     },
     "6596072": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018090169",
       "expected_retirement": "2025-04",
       "image_url": "https://images.brickset.com/sets/images/6596072-1.jpg",
@@ -84175,7 +84279,7 @@
       "retirement_status": "retired",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 308,
+      "wanted_by": 307,
       "year": 2025,
       "date_first_available": "2025-04-18",
       "minifig_list": [],
@@ -84191,7 +84295,7 @@
       "retirement_date_source": "brickset_exitDate"
     },
     "6597570": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6597570-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84216,7 +84320,7 @@
       "prev_buy_score": null
     },
     "6598833": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/WORLDPLAYDAY-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84241,7 +84345,7 @@
       "prev_buy_score": null
     },
     "6598863": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018093467",
       "image_url": "https://images.brickset.com/sets/images/6598863-1.jpg",
       "lego_availability": "Promotional",
@@ -84267,7 +84371,7 @@
       "prev_buy_score": null
     },
     "6600034": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6600034-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84292,7 +84396,7 @@
       "prev_buy_score": null
     },
     "6603212": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018126080",
       "image_url": "https://images.brickset.com/sets/images/NSSCASTLE-1.jpg",
       "lego_availability": "Promotional",
@@ -84318,7 +84422,7 @@
       "prev_buy_score": null
     },
     "6614230": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018194621",
       "image_url": "https://images.brickset.com/sets/images/6614230-1.jpg",
       "lego_availability": "Promotional",
@@ -84344,7 +84448,7 @@
       "prev_buy_score": null
     },
     "6615760": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/6615760-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84355,7 +84459,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Star Wars",
-      "wanted_by": 228,
+      "wanted_by": 227,
       "year": 2025,
       "date_first_available": "2025-10-01",
       "minifig_list": [],
@@ -84370,7 +84474,7 @@
       "prev_buy_score": null
     },
     "6616332": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018155196",
       "image_url": "https://images.brickset.com/sets/images/6616332-1.jpg",
       "lego_availability": "Promotional",
@@ -84395,7 +84499,7 @@
       "prev_buy_score": null
     },
     "6616333": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018155219",
       "image_url": "https://images.brickset.com/sets/images/6616333-1.jpg",
       "lego_availability": "Promotional",
@@ -84420,7 +84524,7 @@
       "prev_buy_score": null
     },
     "CONTROLLER": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018084977",
       "image_url": "https://images.brickset.com/sets/images/CONTROLLER-1.jpg",
       "lego_availability": "Promotional",
@@ -84445,7 +84549,7 @@
       "prev_buy_score": null
     },
     "CROWN": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/CROWN-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84470,7 +84574,7 @@
       "prev_buy_score": null
     },
     "DS2025": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/DS2025-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -84494,7 +84598,7 @@
       "prev_buy_score": null
     },
     "FABULANDMT": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/FABULANDMT-1.jpg",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84518,7 +84622,7 @@
       "prev_buy_score": null
     },
     "HEADPHONEHOLDER": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018044766",
       "lego_availability": "Promotional",
       "msrp": null,
@@ -84542,7 +84646,7 @@
       "prev_buy_score": null
     },
     "HOLIDAYTRAIN": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018118689",
       "image_url": "https://images.brickset.com/sets/images/HOLIDAYTRAIN-1.jpg",
       "lego_availability": "Promotional",
@@ -84567,13 +84671,13 @@
       "prev_buy_score": null
     },
     "L0002198": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/L0002198-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
       "msrp": null,
       "name": "Tyr",
-      "owned_by": 389,
+      "owned_by": 390,
       "pieces": 4,
       "rating": 4.1,
       "retirement_status": "active",
@@ -84601,7 +84705,7 @@
       "prev_buy_score": null
     },
     "L0002231": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "image_url": "https://images.brickset.com/sets/images/912514-1.jpg",
       "lego_availability": "Magazine gift",
       "minifigs": 1,
@@ -84636,7 +84740,7 @@
       "prev_buy_score": null
     },
     "LATES": {
-      "brickset_last_enriched": "2026-11-30T17:57:10Z",
+      "brickset_last_enriched": "2026-12-01T08:18:31Z",
       "ean": "5702018114575",
       "image_url": "https://images.brickset.com/sets/images/LATES-1.jpg",
       "lego_availability": "Promotional",
@@ -84648,7 +84752,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 81,
+      "wanted_by": 82,
       "year": 2025,
       "price_score": null,
       "roi_score": null,
@@ -84662,7 +84766,7 @@
       "prev_buy_score": null
     },
     "LML": {
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "ean": "5702018145531",
       "image_url": "https://images.brickset.com/sets/images/LML-1.jpg",
       "lego_availability": "Promotional",
@@ -84687,7 +84791,7 @@
       "prev_buy_score": null
     },
     "ORNAMENT3": {
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "ean": "5702018045060",
       "image_url": "https://images.brickset.com/sets/images/ORNAMENT3-1.jpg",
       "lego_availability": "Promotional",
@@ -84712,7 +84816,7 @@
       "prev_buy_score": null
     },
     "TENNIS": {
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "ean": "5702018106181",
       "image_url": "https://images.brickset.com/sets/images/TENNIS-1.jpg",
       "lego_availability": "Promotional",
@@ -84723,7 +84827,7 @@
       "retirement_status": "active",
       "sell_score": null,
       "theme": "Promotional",
-      "wanted_by": 25,
+      "wanted_by": 26,
       "year": 2025,
       "price_score": null,
       "roi_score": null,
@@ -84737,7 +84841,7 @@
       "prev_buy_score": null
     },
     "TROPHY": {
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "image_url": "https://images.brickset.com/sets/images/TROPHY-1.jpg",
       "lego_availability": "Not sold",
       "msrp": null,
@@ -84909,9 +85013,9 @@
       "lego_availability": "Retail - limited",
       "ean": "5702018058497",
       "wanted_by": 552,
-      "owned_by": 1159,
+      "owned_by": 1161,
       "rating": 3.9,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
       "minifig_list": [
@@ -85020,9 +85124,9 @@
       "lego_availability": "LEGO exclusive",
       "ean": "5702018071618",
       "wanted_by": 882,
-      "owned_by": 3573,
+      "owned_by": 3576,
       "rating": 4.2,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Restaurants of the World",
       "sell_score": null,
       "minifig_list": [
@@ -85154,7 +85258,7 @@
       "wanted_by": 25,
       "owned_by": 70,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Product Collection",
       "sell_score": null,
       "minifig_list": [],
@@ -85229,10 +85333,10 @@
       "retirement_status": "retiring",
       "lego_availability": "Retail - limited",
       "ean": "5702018058183",
-      "wanted_by": 159,
-      "owned_by": 2170,
+      "wanted_by": 157,
+      "owned_by": 2173,
       "rating": 3.6,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Seasonal",
       "sell_score": null,
       "minifig_list": [],
@@ -85253,10 +85357,10 @@
       "retirement_status": "retiring",
       "lego_availability": "Retail - limited",
       "ean": "5702018058091",
-      "wanted_by": 417,
-      "owned_by": 2236,
+      "wanted_by": 416,
+      "owned_by": 2246,
       "rating": 3.2,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Spider-Man",
       "sell_score": null,
       "minifig_list": [
@@ -85344,18 +85448,27 @@
       "pieces": 228,
       "retirement_date": "2026-11-30",
       "expected_retirement": "2026-11",
-      "retirement_status": "retiring",
+      "retirement_status": "retired",
       "lego_availability": "LEGO exclusive",
       "ean": "5702018071779",
       "wanted_by": 192,
-      "owned_by": 538,
+      "owned_by": 539,
       "rating": 4.6,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
       "minifig_list": [],
       "prev_buy_score": null,
-      "retirement_date_source": "brickset_exitDate"
+      "retirement_date_source": "brickset_exitDate",
+      "market_value": 100.94,
+      "market_value_source": "ebay",
+      "market_value_last_updated": "2026-12-01T08:18:35.428507+00:00",
+      "market_value_history": [
+        {
+          "date": "2026-12-01",
+          "value": 100.94
+        }
+      ]
     },
     "40896": {
       "name": "The X-Files: Scully's Lab",
@@ -85369,7 +85482,7 @@
       "lego_availability": "LEGO exclusive",
       "wanted_by": 484,
       "rating": 4.6,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "current_best_price": 199.99,
       "current_best_shop": "LEGO Store",
@@ -85383,7 +85496,7 @@
         }
       ],
       "sell_score": null,
-      "owned_by": 2211,
+      "owned_by": 2216,
       "minifig_list": [
         {
           "id": "fig-018006",
@@ -85681,10 +85794,10 @@
       "retirement_status": "retiring",
       "lego_availability": "LEGO exclusive",
       "ean": "5702018071519",
-      "wanted_by": 409,
-      "owned_by": 473,
+      "wanted_by": 411,
+      "owned_by": 474,
       "rating": 4.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "SMART Play",
       "sell_score": null,
       "minifig_list": [],
@@ -85845,10 +85958,10 @@
       "retirement_status": "retired",
       "lego_availability": "LEGO Gift with Purchase",
       "ean": "5702018071564",
-      "wanted_by": 962,
-      "owned_by": 3006,
+      "wanted_by": 964,
+      "owned_by": 3009,
       "rating": 4.5,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "The Lord of the Rings",
       "sell_score": null,
       "prev_buy_score": null,
@@ -85888,15 +86001,15 @@
       "pieces": 152,
       "retirement_status": "retired",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 427,
+      "wanted_by": 428,
       "rating": 3.8,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
       "prev_buy_score": null,
       "expected_retirement": "2026-10",
       "expected_retirement_source": "stonewars_eol",
-      "owned_by": 1452,
+      "owned_by": 1456,
       "minifigs": 3,
       "retirement_date": "2026-10-31",
       "retirement_date_source": "brickset_exitDate",
@@ -85921,9 +86034,9 @@
       "retirement_status": "retiring",
       "lego_availability": "LEGO Gift with Purchase",
       "wanted_by": 511,
-      "owned_by": 1853,
+      "owned_by": 1857,
       "rating": 4.3,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Restaurants of the World",
       "sell_score": null,
       "prev_buy_score": null,
@@ -87107,10 +87220,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "5702018058053",
-      "wanted_by": 181,
-      "owned_by": 673,
-      "rating": 4.1,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "wanted_by": 182,
+      "owned_by": 678,
+      "rating": 4.2,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -87129,10 +87242,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "5702018058190",
-      "wanted_by": 267,
-      "owned_by": 1547,
+      "wanted_by": 266,
+      "owned_by": 1552,
       "rating": 3.2,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Seasonal",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -87151,10 +87264,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "5702018058206",
-      "wanted_by": 175,
-      "owned_by": 507,
-      "rating": 4.6,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "wanted_by": 184,
+      "owned_by": 585,
+      "rating": 4.2,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Seasonal",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -87425,10 +87538,10 @@
       "retirement_status": "retiring",
       "lego_availability": "LEGO Gift with Purchase",
       "ean": "5702018071595",
-      "wanted_by": 565,
-      "owned_by": 4256,
+      "wanted_by": 578,
+      "owned_by": 4283,
       "rating": 4.2,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Gift with Purchase",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -87448,9 +87561,9 @@
       "lego_availability": "LEGO Gift with Purchase",
       "ean": "5702018071908",
       "wanted_by": 688,
-      "owned_by": 3393,
+      "owned_by": 3396,
       "rating": 4.1,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -87470,9 +87583,9 @@
       "lego_availability": "LEGO Gift with Purchase",
       "ean": "5702018071670",
       "wanted_by": 536,
-      "owned_by": 1577,
-      "rating": 3.7,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "owned_by": 1597,
+      "rating": 3.8,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -88167,10 +88280,10 @@
       "retirement_status": "active",
       "lego_availability": "LEGO exclusive",
       "ean": "5702018241738",
-      "wanted_by": 126,
-      "owned_by": 430,
+      "wanted_by": 127,
+      "owned_by": 432,
       "rating": 3.9,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Insiders Reward",
       "prev_buy_score": null
     },
@@ -88204,9 +88317,9 @@
       "retirement_status": "active",
       "lego_availability": "Promotional",
       "wanted_by": 259,
-      "owned_by": 73,
+      "owned_by": 74,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null
     },
@@ -88227,7 +88340,7 @@
       "wanted_by": 18,
       "owned_by": 12,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "LEGO brand stores",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -88247,7 +88360,7 @@
       "wanted_by": 71,
       "owned_by": 320,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Insiders Reward",
       "prev_buy_score": null
     },
@@ -88264,7 +88377,7 @@
       "wanted_by": 83,
       "owned_by": 152,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Housewares",
       "prev_buy_score": null
     },
@@ -88283,7 +88396,7 @@
       "wanted_by": 86,
       "owned_by": 94,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Employee gift",
       "prev_buy_score": null
     },
@@ -88967,10 +89080,10 @@
       "retirement_status": "retired",
       "lego_availability": "Promotional",
       "ean": "5702018147054",
-      "wanted_by": 369,
+      "wanted_by": 370,
       "owned_by": 29,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -88989,10 +89102,10 @@
       "retirement_status": "retired",
       "lego_availability": "Promotional",
       "ean": "5702018198193",
-      "wanted_by": 203,
+      "wanted_by": 204,
       "owned_by": 349,
       "rating": 3.3,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null,
       "retirement_date_source": "brickset_exitDate"
@@ -89012,7 +89125,7 @@
       "wanted_by": 68,
       "owned_by": 130,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "LEGO brand stores",
       "prev_buy_score": null
     },
@@ -89579,10 +89692,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "9780241788080",
-      "wanted_by": 246,
-      "owned_by": 306,
+      "wanted_by": 245,
+      "owned_by": 308,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Dorling Kindersley",
       "prev_buy_score": null
     },
@@ -89600,7 +89713,7 @@
       "wanted_by": 89,
       "owned_by": 117,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Magazine Gift",
       "prev_buy_score": null
     },
@@ -89615,10 +89728,10 @@
       "pieces": 113,
       "retirement_status": "active",
       "lego_availability": "Promotional",
-      "wanted_by": 364,
-      "owned_by": 144,
+      "wanted_by": 365,
+      "owned_by": 145,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "prev_buy_score": null
     },
@@ -90668,7 +90781,7 @@
       "wanted_by": 205,
       "owned_by": 474,
       "rating": 3.3,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional"
     },
     "30762": {
@@ -90683,10 +90796,10 @@
       "retirement_status": "active",
       "lego_availability": "Promotional",
       "ean": "5702018234808",
-      "wanted_by": 681,
-      "owned_by": 851,
+      "wanted_by": 680,
+      "owned_by": 857,
       "rating": 4.5,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Batman",
       "sell_score": null,
       "minifigs": 1
@@ -90705,9 +90818,9 @@
       "retirement_date_source": "brickset_exitDate",
       "retirement_status": "retiring",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 566,
+      "wanted_by": 565,
       "rating": 4.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
       "ean": "5702018071793",
@@ -90737,7 +90850,7 @@
       "availability_score": 0,
       "score_quality": "partial",
       "buy_score": 82,
-      "owned_by": 1365
+      "owned_by": 1370
     },
     "72052": {
       "name": "Mario's Pipe Jump",
@@ -91295,9 +91408,9 @@
       "retirement_status": "retiring",
       "lego_availability": "LEGO Gift with Purchase",
       "wanted_by": 201,
-      "owned_by": 1618,
+      "owned_by": 1625,
       "rating": 3.5,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Seasonal",
       "sell_score": null,
       "ean": "5702018071823",
@@ -91348,7 +91461,7 @@
       "lego_availability": "LEGO Gift with Purchase",
       "wanted_by": 316,
       "rating": 4.4,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "market_value": 44.17,
       "market_value_source": "ebay",
@@ -91376,7 +91489,7 @@
       "score_quality": "full",
       "buy_score": 53,
       "sell_score": null,
-      "owned_by": 2444,
+      "owned_by": 2448,
       "ean": "5702018071816",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-astro-bot-voor-eur1999-gratis-bij-aanschaf-van-lego-playstation-420571",
       "last_updated": "2026-10-01T12:10:48.679258Z",
@@ -91401,9 +91514,9 @@
       "pieces": 1578,
       "retirement_status": "active",
       "lego_availability": "LEGOLAND exclusive",
-      "wanted_by": 201,
+      "wanted_by": 202,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "LEGOLAND",
       "sell_score": null
     },
@@ -91515,9 +91628,9 @@
       "lego_availability": "LEGO Gift with Purchase",
       "ean": "5702018071892",
       "wanted_by": 409,
-      "owned_by": 2162,
+      "owned_by": 2171,
       "rating": 4.6,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Restaurants of the World",
       "sell_score": null
     },
@@ -91640,10 +91753,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "5702018069868",
-      "wanted_by": 906,
-      "owned_by": 547,
+      "wanted_by": 973,
+      "owned_by": 683,
       "rating": 4.8,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Miscellaneous",
       "sell_score": null
     },
@@ -91658,13 +91771,13 @@
       "pieces": 322,
       "retirement_status": "retiring",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 455,
+      "wanted_by": 452,
       "rating": 5.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
       "ean": "5702018071809",
-      "owned_by": 648,
+      "owned_by": 656,
       "retirement_date": "2026-12-31",
       "expected_retirement": "2026-12",
       "retirement_date_source": "brickset_exitDate"
@@ -91679,12 +91792,13 @@
       "retirement_status": "active",
       "lego_availability": "{Not specified}",
       "ean": "8718826104476",
-      "wanted_by": 7,
-      "owned_by": 13,
+      "wanted_by": 14,
+      "owned_by": 24,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Hallmark Keepsake",
-      "sell_score": null
+      "sell_score": null,
+      "image_url": "https://images.brickset.com/sets/images/5010808-1.jpg"
     },
     "5010809": {
       "name": "Gingerbread Girl Keepsake Ornament",
@@ -91696,12 +91810,13 @@
       "retirement_status": "active",
       "lego_availability": "{Not specified}",
       "ean": "8718826104506",
-      "wanted_by": 10,
-      "owned_by": 17,
+      "wanted_by": 18,
+      "owned_by": 27,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Hallmark Keepsake",
-      "sell_score": null
+      "sell_score": null,
+      "image_url": "https://images.brickset.com/sets/images/5010809-1.jpg"
     },
     "5010810": {
       "name": "Yeti Keepsake Ornament",
@@ -91710,15 +91825,18 @@
       "msrp": 12.99,
       "prev_buy_score": null,
       "year": 2026,
-      "retirement_status": "active",
+      "retirement_status": "retired",
       "lego_availability": "{Not specified}",
       "ean": "8718826104537",
-      "wanted_by": 8,
-      "owned_by": 11,
+      "wanted_by": 9,
+      "owned_by": 16,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
-      "subtheme": "Hallmark Keepsake"
+      "subtheme": "Hallmark Keepsake",
+      "retirement_date": "2026-11-21",
+      "expected_retirement": "2026-11",
+      "retirement_date_source": "brickset_dateLastAvailable"
     },
     "5011187": {
       "name": "Herschel Retreat Small Backpack – Botanical Floral Lavender",
@@ -91732,7 +91850,7 @@
       "wanted_by": 4,
       "owned_by": 2,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Bags"
     },
@@ -91748,7 +91866,7 @@
       "wanted_by": 2,
       "owned_by": 2,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Bags"
     },
@@ -91761,10 +91879,10 @@
       "year": 2026,
       "retirement_status": "active",
       "lego_availability": "{Not specified}",
-      "wanted_by": 2,
+      "wanted_by": 3,
       "owned_by": 2,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:40Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Bags"
     },
@@ -91853,12 +91971,12 @@
       "retirement_status": "retiring",
       "lego_availability": "LEGO Gift with Purchase",
       "ean": "5702018071557",
-      "wanted_by": 453,
+      "wanted_by": 449,
       "rating": 4.3,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
-      "owned_by": 2986,
+      "owned_by": 3005,
       "minifigs": 1,
       "retirement_date": "2026-12-31",
       "expected_retirement": "2026-12",
@@ -92290,13 +92408,13 @@
       "pieces": 359,
       "retirement_status": "active",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 200,
+      "wanted_by": 197,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Promotional",
       "sell_score": null,
       "ean": "5702018071526",
-      "owned_by": 149
+      "owned_by": 172
     },
     "40976": {
       "name": "Prosperity Lion",
@@ -92479,9 +92597,9 @@
       "pieces": 74,
       "retirement_status": "active",
       "lego_availability": "Magazine gift",
-      "wanted_by": 123,
+      "wanted_by": 126,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Magazine Gift"
     },
@@ -92499,7 +92617,7 @@
       "wanted_by": 85,
       "owned_by": 32,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Magazine Gift"
     },
@@ -92516,7 +92634,7 @@
       "lego_availability": "Magazine gift",
       "wanted_by": 48,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Magazine Gift"
     },
@@ -92532,10 +92650,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail",
       "ean": "5702018345252",
-      "wanted_by": 522,
-      "owned_by": 6,
+      "wanted_by": 727,
+      "owned_by": 11,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Miscellaneous",
       "sell_score": null,
       "status": "watchlist",
@@ -92571,10 +92689,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "5702018345269",
-      "wanted_by": 963,
-      "owned_by": 10,
+      "wanted_by": 1395,
+      "owned_by": 13,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Episode IV",
       "sell_score": null,
       "status": "watchlist",
@@ -92610,10 +92728,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail",
       "ean": "5702018345276",
-      "wanted_by": 1127,
-      "owned_by": 13,
+      "wanted_by": 1699,
+      "owned_by": 17,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Episode III",
       "sell_score": null
     },
@@ -92629,10 +92747,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail",
       "ean": "5702018345290",
-      "wanted_by": 1144,
-      "owned_by": 9,
+      "wanted_by": 1755,
+      "owned_by": 14,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Episode IV",
       "sell_score": null,
       "status": "watchlist",
@@ -92668,10 +92786,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail",
       "ean": "5702018345306",
-      "wanted_by": 1222,
-      "owned_by": 11,
+      "wanted_by": 1920,
+      "owned_by": 14,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Episode V",
       "sell_score": null,
       "status": "watchlist",
@@ -92716,10 +92834,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail",
       "ean": "5702018345313",
-      "wanted_by": 731,
-      "owned_by": 6,
+      "wanted_by": 1070,
+      "owned_by": 9,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Up-Scaled Minifigure",
       "sell_score": null,
       "status": "watchlist",
@@ -92755,10 +92873,10 @@
       "retirement_status": "active",
       "lego_availability": "Retail - limited",
       "ean": "5702018361320",
-      "wanted_by": 600,
-      "owned_by": 5,
+      "wanted_by": 914,
+      "owned_by": 12,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-16T23:55:42Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Helmet Collection",
       "sell_score": null,
       "status": "watchlist",
@@ -92793,10 +92911,10 @@
       "pieces": 145,
       "retirement_status": "active",
       "lego_availability": "Promotional",
-      "wanted_by": 94,
+      "wanted_by": 95,
       "owned_by": 31,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Thanksgiving"
     },
@@ -92814,10 +92932,10 @@
       "retirement_date_source": "brickset_exitDate",
       "retirement_status": "retired",
       "lego_availability": "Promotional",
-      "wanted_by": 135,
-      "owned_by": 75,
+      "wanted_by": 136,
+      "owned_by": 77,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Christmas"
     },
@@ -92836,7 +92954,7 @@
       "wanted_by": 30,
       "owned_by": 41,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "LEGO brand stores"
     },
@@ -93312,10 +93430,10 @@
       "retirement_date_source": "brickset_exitDate",
       "retirement_status": "retired",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 245,
-      "owned_by": 1878,
-      "rating": 4.1,
-      "brickset_last_enriched": "2026-11-30T17:57:12Z",
+      "wanted_by": 233,
+      "owned_by": 2026,
+      "rating": 4.5,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Gift with Purchase",
       "sell_score": null,
       "ean": "5702018071939",
@@ -93343,10 +93461,10 @@
       "retirement_date_source": "brickset_exitDate",
       "retirement_status": "retired",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 246,
-      "owned_by": 2069,
-      "rating": 3.6,
-      "brickset_last_enriched": "2026-11-30T17:57:13Z",
+      "wanted_by": 234,
+      "owned_by": 2215,
+      "rating": 3.8,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "subtheme": "Gift with Purchase",
       "sell_score": null,
       "ean": "5702018071946",
@@ -93406,10 +93524,10 @@
       "retirement_status": "active",
       "lego_availability": "Insiders Reward",
       "ean": "5702018387382",
-      "wanted_by": 131,
-      "owned_by": 405,
-      "rating": 3.7,
-      "brickset_last_enriched": "2026-11-30T17:57:13Z",
+      "wanted_by": 130,
+      "owned_by": 442,
+      "rating": 3.6,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Insiders Reward"
     },
@@ -93565,10 +93683,10 @@
       "retirement_date_source": "brickset_exitDate",
       "retirement_status": "retired",
       "lego_availability": "LEGO Gift with Purchase",
-      "wanted_by": 23,
-      "owned_by": 14,
+      "wanted_by": 22,
+      "owned_by": 18,
       "rating": 0.0,
-      "brickset_last_enriched": "2026-11-30T17:57:13Z",
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
       "sell_score": null,
       "subtheme": "Seasonal"
     },
@@ -93597,7 +93715,17 @@
       "theme": "Botanicals",
       "date_first_available": "2026-12-02",
       "image_url": "https://images.brickset.com/sets/images/40903-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "msrp": null,
+      "pieces": 232,
+      "retirement_status": "active",
+      "lego_availability": "LEGO Gift with Purchase",
+      "wanted_by": 210,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "Promotional",
+      "sell_score": null
     },
     "40992": {
       "name": "Harry, Draco & Hagrid Figures",
@@ -93605,7 +93733,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 24.99,
       "image_url": "https://images.brickset.com/sets/images/40992-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 380,
+      "retirement_status": "active",
+      "lego_availability": "Retail - limited",
+      "ean": "5702018361344",
+      "wanted_by": 130,
+      "owned_by": 3,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "Wizarding World",
+      "sell_score": null
     },
     "42717": {
       "name": "Family Dollhouse",
@@ -93613,7 +93752,17 @@
       "date_first_available": "2027-01-01",
       "msrp": 39.99,
       "image_url": "https://images.brickset.com/sets/images/42717-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 212,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018345795",
+      "wanted_by": 21,
+      "owned_by": 2,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "67023": {
       "name": "Marvel Rivals: Jeff the Land Shark",
@@ -93621,7 +93770,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 49.99,
       "image_url": "https://images.brickset.com/sets/images/67023-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 495,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018345221",
+      "wanted_by": 271,
+      "owned_by": 6,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "Marvel Rivals",
+      "sell_score": null
     },
     "76481": {
       "name": "Privet Drive",
@@ -93629,7 +93789,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 59.99,
       "image_url": "https://images.brickset.com/sets/images/76481-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 545,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018345337",
+      "wanted_by": 215,
+      "owned_by": 2,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "HBO Original Series 1",
+      "sell_score": null
     },
     "76482": {
       "name": "Gryffindor Common Room",
@@ -93637,7 +93808,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 89.99,
       "image_url": "https://images.brickset.com/sets/images/76482-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 738,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018345344",
+      "wanted_by": 205,
+      "owned_by": 2,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "HBO Original Series 1",
+      "sell_score": null
     },
     "76487": {
       "name": "Hogwarts Express & Platform 9¾",
@@ -93645,7 +93827,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 99.99,
       "image_url": "https://images.brickset.com/sets/images/76487-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 771,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018361146",
+      "wanted_by": 187,
+      "owned_by": 3,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "HBO Original Series 1",
+      "sell_score": null
     },
     "77084": {
       "name": "P-1000",
@@ -93653,7 +93846,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 89.99,
       "image_url": "https://images.brickset.com/sets/images/77084-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 1103,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018355534",
+      "wanted_by": 171,
+      "owned_by": 4,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "Sculptures",
+      "sell_score": null
     },
     "77088": {
       "name": "Guaco's Tacos",
@@ -93661,7 +93865,18 @@
       "date_first_available": "2027-01-01",
       "msrp": 19.99,
       "image_url": "https://images.brickset.com/sets/images/77088-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2027,
+      "pieces": 193,
+      "retirement_status": "active",
+      "lego_availability": "Retail",
+      "ean": "5702018355541",
+      "wanted_by": 132,
+      "owned_by": 4,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "subtheme": "Sculptures",
+      "sell_score": null
     },
     "5010450": {
       "name": "NINJAGO Adults Classic Clog",
@@ -93669,7 +93884,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 74.99,
       "image_url": "https://images.brickset.com/sets/images/5010450-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 7,
+      "owned_by": 15,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010451": {
       "name": "NINJAGO Kids Classic Clog",
@@ -93677,7 +93900,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 54.99,
       "image_url": "https://images.brickset.com/sets/images/5010451-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 6,
+      "owned_by": 6,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010452": {
       "name": "NINJAGO Kai 5 Pack",
@@ -93685,7 +93916,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 18.99,
       "image_url": "https://images.brickset.com/sets/images/5010452-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 9,
+      "owned_by": 15,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010453": {
       "name": "NINJAGO Lloyd 5 Pack",
@@ -93693,7 +93932,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 18.99,
       "image_url": "https://images.brickset.com/sets/images/5010453-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 8,
+      "owned_by": 14,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010454": {
       "name": "NINJAGO Zane 5 Pack",
@@ -93701,7 +93948,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 18.99,
       "image_url": "https://images.brickset.com/sets/images/5010454-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 8,
+      "owned_by": 16,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010455": {
       "name": "NINJAGO Nya 5 Pack",
@@ -93709,7 +93964,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 18.99,
       "image_url": "https://images.brickset.com/sets/images/5010455-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 8,
+      "owned_by": 15,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010456": {
       "name": "NINJAGO Jay 5 Pack",
@@ -93717,7 +93980,15 @@
       "date_first_available": "2026-08-01",
       "msrp": 18.99,
       "image_url": "https://images.brickset.com/sets/images/5010456-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 8,
+      "owned_by": 15,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010457": {
       "name": "NINJAGO Cole 5 Pack",
@@ -93725,14 +93996,33 @@
       "date_first_available": "2026-08-01",
       "msrp": 18.99,
       "image_url": "https://images.brickset.com/sets/images/5010457-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "retirement_status": "active",
+      "lego_availability": "{Not specified}",
+      "wanted_by": 8,
+      "owned_by": 13,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     },
     "5010881": {
       "name": "Inside Santa's Workshop",
       "theme": "Promotional",
       "date_first_available": "2026-11-27",
       "image_url": "https://images.brickset.com/sets/images/SWORKSHOP-1.jpg",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "year": 2026,
+      "msrp": null,
+      "pieces": 135,
+      "retirement_status": "active",
+      "lego_availability": "Insiders Reward",
+      "ean": "5702018387405",
+      "wanted_by": 178,
+      "owned_by": 172,
+      "rating": 0.0,
+      "brickset_last_enriched": "2026-12-01T08:18:32Z",
+      "sell_score": null
     }
   }
 }
