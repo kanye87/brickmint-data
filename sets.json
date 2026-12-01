@@ -15952,8 +15952,8 @@
     "40670": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-14T08:30:07Z",
-      "buy_score": 16,
-      "current_best_price": 19.95,
+      "buy_score": 15,
+      "current_best_price": 24.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/40670-1.jpg",
       "label": "investering",
@@ -15999,7 +15999,7 @@
       "rating": 3.9,
       "retirement_date": "2026-01-07",
       "retirement_status": "retired",
-      "roi_score": 1,
+      "roi_score": 0,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -16025,10 +16025,15 @@
           "date": "2026-05-28",
           "price": 19.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 24.95,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-05-28T07:04:25.716995Z",
-      "last_updated": "2026-05-28T07:04:25.717006Z",
+      "last_brickwatch_alert": "2026-12-01T21:04:26.181548Z",
+      "last_updated": "2026-12-01T21:04:26.181557Z",
       "prev_buy_score": 16,
       "purchase_price": 9.99,
       "price_checked_at": "2026-10-02T10:02:21Z"
@@ -74331,7 +74336,7 @@
       "ean": "5702017583723",
       "last_brickwatch_alert": "2026-12-01T19:04:20.944235Z",
       "last_updated": "2026-12-01T19:04:20.944244Z",
-      "prev_buy_score": 34,
+      "prev_buy_score": 31,
       "price_checked_at": "2026-11-30T14:25:07Z"
     },
     "76920": {
