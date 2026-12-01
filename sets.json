@@ -56550,7 +56550,7 @@
           "value": 151.62
         }
       ],
-      "prev_buy_score": 66,
+      "prev_buy_score": 65,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-11-30T14:25:07Z",
@@ -74195,8 +74195,8 @@
     "76919": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:27Z",
-      "buy_score": 34,
-      "current_best_price": 21.99,
+      "buy_score": 31,
+      "current_best_price": 22.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76919-1.jpg",
       "label": "investering",
@@ -74239,7 +74239,7 @@
       "name": "2023 McLaren Formula 1 Car",
       "owned_by": 9342,
       "pieces": 245,
-      "price_score": 15,
+      "price_score": 12,
       "rating": 4.0,
       "retirement_date": "2025-07-09",
       "retirement_status": "retired",
@@ -74309,6 +74309,11 @@
           "date": "2026-11-06",
           "price": 21.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-01",
+          "price": 22.95,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -74324,8 +74329,8 @@
       "date_first_available": "2024-02-02",
       "lego_availability": "Retail",
       "ean": "5702017583723",
-      "last_brickwatch_alert": "2026-11-06T09:34:17.104228Z",
-      "last_updated": "2026-11-06T09:34:17.104232Z",
+      "last_brickwatch_alert": "2026-12-01T19:04:20.944235Z",
+      "last_updated": "2026-12-01T19:04:20.944244Z",
       "prev_buy_score": 34,
       "price_checked_at": "2026-11-30T14:25:07Z"
     },
