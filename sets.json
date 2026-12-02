@@ -15629,7 +15629,7 @@
         }
       ],
       "minifig_list": [],
-      "prev_buy_score": 18,
+      "prev_buy_score": 15,
       "purchase_price": 15,
       "sell_roi_score": 36,
       "sell_trend_score": 9,
@@ -15989,7 +15989,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 17,
+      "prev_buy_score": 19,
       "price_checked_at": "2026-11-25T13:29:05Z",
       "last_updated": "2026-09-30T21:00:37Z"
     },
@@ -16166,7 +16166,7 @@
         }
       ],
       "minifig_list": [],
-      "prev_buy_score": 15,
+      "prev_buy_score": 18,
       "purchase_price": 10.0,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-10-27T06:34:15.757411Z",
@@ -16537,7 +16537,7 @@
       ],
       "last_brickwatch_alert": "2026-08-12T08:34:18.306469Z",
       "last_updated": "2026-08-12T08:34:18.306477Z",
-      "prev_buy_score": 27,
+      "prev_buy_score": 25,
       "purchase_price": 19.99,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
@@ -53598,12 +53598,12 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 37,
-      "current_best_price": 262.34,
+      "current_best_price": 262.4,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75409-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-01T18:04:30.857868Z",
-      "last_updated": "2026-12-01T18:04:30.857879Z",
+      "last_brickwatch_alert": "2026-12-02T09:34:19.642176Z",
+      "last_updated": "2026-12-02T09:34:19.642188Z",
       "lowest_price_ever": null,
       "minifigs": 2,
       "msrp": 299.99,
@@ -53978,6 +53978,11 @@
         {
           "date": "2026-12-01",
           "price": 262.34,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-02",
+          "price": 262.4,
           "shop": "Brickwatch"
         }
       ],
@@ -91399,7 +91404,7 @@
       "date_first_available": "2026-10-01",
       "msrp": 159.99,
       "image_url": "https://images.brickset.com/sets/images/72306-1.jpg",
-      "prev_buy_score": 36,
+      "prev_buy_score": 43,
       "year": 2026,
       "pieces": 1911,
       "retirement_status": "active",
