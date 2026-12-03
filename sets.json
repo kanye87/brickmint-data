@@ -18934,7 +18934,7 @@
         }
       ],
       "minifig_list": [],
-      "prev_buy_score": 37,
+      "prev_buy_score": 38,
       "purchase_price": 40,
       "sell_roi_score": 29,
       "sell_trend_score": 0,
@@ -36590,7 +36590,7 @@
           "value": 153.88
         }
       ],
-      "prev_buy_score": 62,
+      "prev_buy_score": 63,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "72153": {
@@ -49007,8 +49007,8 @@
     "75372": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 61,
-      "current_best_price": 19.95,
+      "buy_score": 65,
+      "current_best_price": 18.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75372-1.jpg",
       "label": "investering",
@@ -49018,11 +49018,11 @@
       "name": "Clone Trooper & Battle Droid Battle Pack",
       "owned_by": 16399,
       "pieces": 215,
-      "price_score": 27,
+      "price_score": 30,
       "rating": 4.1,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 6,
+      "roi_score": 7,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -49203,7 +49203,7 @@
         },
         {
           "date": "2026-12-03",
-          "price": 19.95,
+          "price": 18.99,
           "shop": "Brickwatch"
         }
       ],
@@ -49211,8 +49211,8 @@
       "date_first_available": "2023-12-06",
       "lego_availability": "Retail",
       "ean": "5702017584317",
-      "last_brickwatch_alert": "2026-12-03T03:04:18.061522Z",
-      "last_updated": "2026-12-03T03:04:18.061534Z",
+      "last_brickwatch_alert": "2026-12-03T17:34:23.396017Z",
+      "last_updated": "2026-12-03T17:34:23.396026Z",
       "market_value": 35.38,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-13T20:43:00.046151+00:00",
