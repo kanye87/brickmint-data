@@ -21794,7 +21794,7 @@
           "value": 189.45
         }
       ],
-      "prev_buy_score": 62,
+      "prev_buy_score": 57,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "42172": {
@@ -23226,7 +23226,7 @@
           "value": 161.68
         }
       ],
-      "prev_buy_score": 35,
+      "prev_buy_score": 43,
       "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-technic-ferrari-sf-24-f1-auto-42207-428289"
     },
@@ -36086,7 +36086,7 @@
           "value": 173.83
         }
       ],
-      "prev_buy_score": 54,
+      "prev_buy_score": 53,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "72151": {
@@ -36483,7 +36483,7 @@
           "value": 153.88
         }
       ],
-      "prev_buy_score": 63,
+      "prev_buy_score": 62,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "72153": {
@@ -53637,20 +53637,20 @@
     "75409": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 37,
-      "current_best_price": 262.4,
+      "buy_score": 36,
+      "current_best_price": 262.64,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75409-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-02T09:34:19.642176Z",
-      "last_updated": "2026-12-02T09:34:19.642188Z",
+      "last_brickwatch_alert": "2026-12-03T08:34:18.680933Z",
+      "last_updated": "2026-12-03T08:34:18.680941Z",
       "lowest_price_ever": null,
       "minifigs": 2,
       "msrp": 299.99,
       "name": "Jango Fett's Starship",
       "owned_by": 5306,
       "pieces": 2970,
-      "price_score": 11,
+      "price_score": 10,
       "rating": 4.5,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -54023,6 +54023,11 @@
         {
           "date": "2026-12-02",
           "price": 262.4,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 262.64,
           "shop": "Brickwatch"
         }
       ],
@@ -55730,7 +55735,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 66,
+      "prev_buy_score": 47,
       "status": "watchlist",
       "market_value": 138.62,
       "market_value_source": "ebay",
@@ -56715,7 +56720,7 @@
           "value": 151.62
         }
       ],
-      "prev_buy_score": 65,
+      "prev_buy_score": 62,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-12-03T03:05:21Z",
@@ -68863,7 +68868,7 @@
           "value": 33.0
         }
       ],
-      "prev_buy_score": 56,
+      "prev_buy_score": 52,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76354": {
@@ -86716,7 +86721,7 @@
       "rating": 4.5,
       "brickset_last_enriched": "2026-08-18T06:29:08Z",
       "subtheme": "The Lord of the Rings",
-      "prev_buy_score": 30,
+      "prev_buy_score": 25,
       "status": "watchlist",
       "label": "investering",
       "market_value": 376.03,
@@ -89523,7 +89528,7 @@
       "rating": 4.0,
       "brickset_last_enriched": "2026-10-27T21:39:57Z",
       "subtheme": "The Mandalorian",
-      "prev_buy_score": 45,
+      "prev_buy_score": 40,
       "current_best_price": 125.99,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-11-26T05:04:18.628363Z",
