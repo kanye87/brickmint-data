@@ -21635,7 +21635,7 @@
     "42171": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 62,
+      "buy_score": 57,
       "current_best_price": 153.31,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42171-1.jpg",
@@ -21645,11 +21645,11 @@
       "name": "Mercedes-AMG F1 W14 E Performance",
       "owned_by": 3412,
       "pieces": 1642,
-      "price_score": 30,
+      "price_score": 26,
       "rating": 4.1,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 3,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -23052,7 +23052,7 @@
     "42207": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 35,
+      "buy_score": 43,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42207-1.jpg",
       "label": "investering",
@@ -23061,11 +23061,11 @@
       "name": "Ferrari SF-24 F1 Car",
       "owned_by": 2275,
       "pieces": 1361,
-      "price_score": 25,
+      "price_score": 32,
       "rating": 4.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
-      "roi_score": 2,
+      "roi_score": 3,
       "scarcity_score": 0,
       "score_quality": "full",
       "sell_score": null,
@@ -23082,8 +23082,8 @@
       "lego_availability": "Retail",
       "ean": "5702017816302",
       "current_best_price": 129.99,
-      "last_brickwatch_alert": "2026-12-01T16:34:22.515738Z",
-      "last_updated": "2026-12-03T03:05:21Z",
+      "last_brickwatch_alert": "2026-12-03T05:34:17.051096Z",
+      "last_updated": "2026-12-03T05:34:17.051103Z",
       "price_history": [
         {
           "date": "2026-05-22",
@@ -35041,7 +35041,7 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
       "buy_score": 54,
-      "current_best_price": 119.69,
+      "current_best_price": 111.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72037-1.jpg",
       "label": "investering",
@@ -35064,8 +35064,8 @@
       "urgency_score": 8,
       "wanted_by": 1412,
       "year": 2025,
-      "last_brickwatch_alert": "2026-11-25T17:34:21.311688Z",
-      "last_updated": "2026-12-03T03:05:21Z",
+      "last_brickwatch_alert": "2026-12-03T05:34:17.051213Z",
+      "last_updated": "2026-12-03T05:34:17.051217Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -35330,7 +35330,7 @@
         },
         {
           "date": "2026-12-03",
-          "price": 119.69,
+          "price": 111.99,
           "shop": "Brickwatch"
         }
       ],
@@ -35831,7 +35831,7 @@
     "72050": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-04T06:04:51Z",
-      "buy_score": 54,
+      "buy_score": 53,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72050-1.jpg",
       "label": "investering",
@@ -35840,7 +35840,7 @@
       "name": "Mario Kart – Luigi & Mach 8",
       "owned_by": 336,
       "pieces": 2234,
-      "price_score": 26,
+      "price_score": 25,
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -36288,7 +36288,7 @@
     "72152": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 63,
+      "buy_score": 62,
       "current_best_price": 109.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72152-1.jpg",
@@ -36302,7 +36302,7 @@
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
-      "roi_score": 5,
+      "roi_score": 4,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -49131,7 +49131,7 @@
           "value": 35.38
         }
       ],
-      "prev_buy_score": 69,
+      "prev_buy_score": 61,
       "purchase_price": 17.99,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
@@ -55641,13 +55641,13 @@
           "value": null
         }
       ],
-      "price_score": 26,
-      "roi_score": 5,
+      "price_score": 9,
+      "roi_score": 3,
       "urgency_score": 20,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 66,
+      "buy_score": 47,
       "price_history": [
         {
           "date": "2026-05-14",
@@ -56434,7 +56434,7 @@
     "75435": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 65,
+      "buy_score": 62,
       "current_best_price": 106.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75435-1.jpg",
@@ -56447,7 +56447,7 @@
       "name": "Battle of Felucia Separatist MTT",
       "owned_by": 3092,
       "pieces": 976,
-      "price_score": 25,
+      "price_score": 22,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
@@ -68719,7 +68719,7 @@
     "76350": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-06-15T11:49:58Z",
-      "buy_score": 56,
+      "buy_score": 52,
       "current_best_price": 59.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76350-1.jpg",
@@ -68731,7 +68731,7 @@
       "name": "Spider-Man vs. Hulk Epic Clash",
       "owned_by": 112,
       "pieces": 534,
-      "price_score": 33,
+      "price_score": 29,
       "rating": 0.0,
       "retirement_status": "active",
       "roi_score": 0,
@@ -86740,13 +86740,13 @@
           "value": 376.03
         }
       ],
-      "price_score": 9,
+      "price_score": 4,
       "roi_score": 0,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 10,
       "score_quality": "full",
-      "buy_score": 30,
+      "buy_score": 25,
       "current_best_price": 617.22,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-11-19T05:34:15.974944Z",
@@ -89623,13 +89623,13 @@
           "value": 151.1
         }
       ],
-      "price_score": 18,
-      "roi_score": 4,
+      "price_score": 14,
+      "roi_score": 3,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 45,
+      "buy_score": 40,
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-imperial-shuttle-75459-laagste-prijs-ooit-met-code-black26-428234",
       "price_checked_at": "2026-12-03T03:05:21Z",
       "retirement_date": "2027-12-31",
