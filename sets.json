@@ -2999,7 +2999,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
       "buy_score": 31,
-      "current_best_price": 52.9,
+      "current_best_price": 52.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/10330-1.jpg",
       "label": "investering",
@@ -3033,7 +3033,7 @@
         }
       ],
       "last_brickwatch_alert": "2026-11-29T05:04:17.357388Z",
-      "last_updated": "2026-11-29T05:04:17.357391Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "expected_retirement": "2027-12",
       "date_first_available": "2024-02-02",
       "lego_availability": "Retail",
@@ -3198,6 +3198,11 @@
           "date": "2026-11-29",
           "price": 52.9,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 52.99,
+          "shop": "Brickwatch"
         }
       ],
       "market_value": 41.89,
@@ -3227,7 +3232,7 @@
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-10330-icons-mclaren-mp44-ayrton-senna-415965",
       "prev_buy_score": 31,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "10331": {
       "brickset_last_enriched": "2026-05-06T11:44:49Z",
@@ -5409,7 +5414,7 @@
         }
       ],
       "prev_buy_score": 44,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "10497": {
       "brickset_last_enriched": "2026-05-14T08:30:07Z",
@@ -6192,7 +6197,7 @@
       "sell_age_score": 0,
       "sell_liquidity_score": 4,
       "prev_buy_score": 50,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "11986": {
       "brickset_last_enriched": "2026-12-02T07:26:21Z",
@@ -6969,7 +6974,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:40:25+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "21068": {
       "brickset_last_enriched": "2026-12-02T07:26:21Z",
@@ -8666,7 +8671,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-20T12:09:28Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "last_brickwatch_alert": "2026-11-24T11:34:18.473952Z"
     },
     "21354": {
@@ -10983,7 +10988,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "30735": {
       "brickset_last_enriched": "2026-05-20T12:16:32Z",
@@ -16084,7 +16089,7 @@
       "last_updated": "2026-12-01T21:04:26.181557Z",
       "prev_buy_score": 15,
       "purchase_price": 9.99,
-      "price_checked_at": "2026-10-02T10:02:21Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "40675": {
       "availability_score": 0,
@@ -16446,7 +16451,7 @@
         }
       ],
       "prev_buy_score": 7,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 74.99,
       "last_updated": "2026-09-30T21:00:37Z",
       "price_history": [
@@ -18749,7 +18754,7 @@
       "sell_trend_score": 0,
       "sell_age_score": 0,
       "sell_liquidity_score": 0,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "40796": {
       "availability_score": 10,
@@ -21631,7 +21636,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
       "buy_score": 62,
-      "current_best_price": 142.99,
+      "current_best_price": 153.31,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42171-1.jpg",
       "label": "investering",
@@ -21656,7 +21661,7 @@
       "year": 2024,
       "subtheme": "Licensed",
       "last_brickwatch_alert": "2026-11-20T05:34:18.588618Z",
-      "last_updated": "2026-11-30T14:25:07Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -21752,6 +21757,11 @@
           "date": "2026-11-30",
           "price": 142.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 153.31,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
@@ -21785,7 +21795,7 @@
         }
       ],
       "prev_buy_score": 62,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "42172": {
       "availability_score": 10,
@@ -21982,7 +21992,7 @@
         }
       ],
       "prev_buy_score": 46,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "42173": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -22515,7 +22525,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:39:32+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "42197": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -23071,9 +23081,9 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017816302",
-      "current_best_price": 149.99,
+      "current_best_price": 129.99,
       "last_brickwatch_alert": "2026-12-01T16:34:22.515738Z",
-      "last_updated": "2026-12-01T16:34:22.515747Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "price_history": [
         {
           "date": "2026-05-22",
@@ -23184,6 +23194,11 @@
           "date": "2026-12-01",
           "price": 149.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 129.99,
+          "shop": "Brickwatch"
         }
       ],
       "market_value": 161.68,
@@ -23212,7 +23227,7 @@
         }
       ],
       "prev_buy_score": 35,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-technic-ferrari-sf-24-f1-auto-42207-428289"
     },
     "42208": {
@@ -23771,7 +23786,7 @@
         }
       ],
       "prev_buy_score": 48,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "43010": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -33119,7 +33134,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:39:45+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "71823": {
       "brickset_last_enriched": "2026-05-13T11:57:45Z",
@@ -35026,7 +35041,7 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
       "buy_score": 54,
-      "current_best_price": 111.99,
+      "current_best_price": 119.69,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72037-1.jpg",
       "label": "investering",
@@ -35050,7 +35065,7 @@
       "wanted_by": 1412,
       "year": 2025,
       "last_brickwatch_alert": "2026-11-25T17:34:21.311688Z",
-      "last_updated": "2026-11-30T14:25:07Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -35312,6 +35327,11 @@
           "date": "2026-11-30",
           "price": 111.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 119.69,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
@@ -35346,7 +35366,7 @@
         }
       ],
       "prev_buy_score": 54,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "72038": {
       "brickset_last_enriched": "2026-05-13T11:57:45Z",
@@ -35838,9 +35858,9 @@
       "date_first_available": "2026-03-11",
       "lego_availability": "{Not specified}",
       "ean": "5702018067529",
-      "current_best_price": 113.9,
+      "current_best_price": 116.99,
       "last_brickwatch_alert": "2026-11-30T13:34:17.729325Z",
-      "last_updated": "2026-11-30T13:34:17.729333Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -36032,6 +36052,11 @@
           "date": "2026-11-30",
           "price": 113.9,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 116.99,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
@@ -36062,7 +36087,7 @@
         }
       ],
       "prev_buy_score": 54,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "72151": {
       "availability_score": 0,
@@ -36264,8 +36289,8 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
       "buy_score": 63,
-      "current_best_price": 99.99,
-      "current_best_shop": "Bol.com",
+      "current_best_price": 109.99,
+      "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72152-1.jpg",
       "label": "investering",
       "lowest_price_ever": null,
@@ -36288,7 +36313,7 @@
       "wanted_by": 660,
       "year": 2026,
       "last_brickwatch_alert": "2026-11-27T23:34:22.010573Z",
-      "last_updated": "2026-11-30T17:57:41.011060Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "subtheme": "Sculptures",
       "price_history": [
         {
@@ -36420,6 +36445,11 @@
           "date": "2026-11-30",
           "price": 99.99,
           "shop": "Bol.com"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 109.99,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
@@ -36454,7 +36484,7 @@
         }
       ],
       "prev_buy_score": 63,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "72153": {
       "availability_score": 0,
@@ -39725,7 +39755,7 @@
       "last_brickwatch_alert": "2026-06-27T00:04:15.948274Z",
       "last_updated": "2026-06-27T00:04:15.948282Z",
       "prev_buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75281": {
       "brickset_last_enriched": "2026-05-03T07:39:40Z",
@@ -41276,7 +41306,7 @@
         }
       ],
       "prev_buy_score": 15,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-09-30T21:00:37Z"
     },
@@ -43144,7 +43174,7 @@
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-09-06T07:04:17.268133Z",
       "last_updated": "2026-09-06T07:04:17.268141Z",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75319": {
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
@@ -43673,7 +43703,7 @@
       "prev_buy_score": 27,
       "last_brickwatch_alert": "2026-11-06T09:34:17.104076Z",
       "last_updated": "2026-11-06T09:34:17.104081Z",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75324": {
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
@@ -43908,7 +43938,7 @@
       "sell_age_score": 3,
       "sell_liquidity_score": 3,
       "prev_buy_score": 9,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75326": {
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
@@ -45385,7 +45415,7 @@
       "sell_age_score": 4,
       "sell_liquidity_score": 6,
       "prev_buy_score": 1,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75338": {
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
@@ -45978,7 +46008,7 @@
       "lego_availability": "Retail",
       "ean": "5702017189659",
       "prev_buy_score": 18,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "last_updated": "2026-09-30T21:00:37Z"
     },
     "75343": {
@@ -46186,7 +46216,7 @@
       "label_source": "app",
       "labels_changed_by_user_at": "2026-08-28T13:38:22+00:00",
       "purchase_price": 70.0,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75345": {
       "brickset_last_enriched": "2026-05-03T07:39:40Z",
@@ -46375,7 +46405,7 @@
         }
       ],
       "prev_buy_score": 0,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75347": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -47485,7 +47515,7 @@
       ],
       "prev_buy_score": 4,
       "purchase_price": 66.0,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75357": {
       "availability_score": null,
@@ -47847,7 +47877,7 @@
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-11-06T09:34:17.103867Z",
       "last_updated": "2026-11-06T09:34:17.103876Z",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75360": {
       "availability_score": 0,
@@ -47956,7 +47986,7 @@
       "last_brickwatch_alert": "2026-07-31T15:34:28.137612Z",
       "last_updated": "2026-07-31T15:34:28.137614Z",
       "prev_buy_score": 15,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75364": {
       "availability_score": null,
@@ -48093,7 +48123,7 @@
       "status_changed_by_user_at": "2026-08-28T13:41:18+00:00",
       "last_brickwatch_alert": "2026-12-01T06:34:15.843316Z",
       "last_updated": "2026-12-01T06:34:15.843325Z",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75365": {
       "availability_score": null,
@@ -48255,7 +48285,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:41:54+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "last_updated": "2026-11-12T11:04:27.253752Z",
       "last_brickwatch_alert": "2026-11-12T11:04:27.253745Z"
     },
@@ -49103,7 +49133,7 @@
       ],
       "prev_buy_score": 69,
       "purchase_price": 17.99,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75373": {
       "availability_score": 0,
@@ -49285,7 +49315,7 @@
       ],
       "prev_buy_score": 21,
       "purchase_price": 9.99,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75375": {
       "availability_score": 0,
@@ -49576,7 +49606,7 @@
         }
       ],
       "prev_buy_score": 27,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75377": {
       "availability_score": 0,
@@ -49874,7 +49904,7 @@
       "lego_availability": "Retail",
       "ean": "5702017584362",
       "prev_buy_score": 35,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75379": {
       "availability_score": 0,
@@ -50550,7 +50580,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:39:57+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75385": {
       "availability_score": null,
@@ -50777,7 +50807,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:40:53+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75387": {
       "availability_score": 0,
@@ -50918,7 +50948,7 @@
       "last_brickwatch_alert": "2026-08-30T05:34:15.241338Z",
       "last_updated": "2026-08-30T05:34:15.241348Z",
       "prev_buy_score": 15,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75388": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -51211,7 +51241,7 @@
         }
       ],
       "prev_buy_score": 55,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "status_source": "app",
       "status_changed_by_user_at": "2026-11-26T20:43:59+00:00",
       "label_source": "app",
@@ -51404,7 +51434,7 @@
       ],
       "prev_buy_score": 13,
       "purchase_price": 10.0,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75392": {
       "availability_score": 0,
@@ -51618,7 +51648,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:41:45+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75394": {
       "availability_score": 0,
@@ -52491,7 +52521,7 @@
         }
       ],
       "prev_buy_score": 62,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75400": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -54023,7 +54053,7 @@
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75409-star-wars-jango-fetts-firespray-class-ruimteschip-laagste-prijs-ooit-at-bol-415918",
       "prev_buy_score": 37,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75410": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -54402,7 +54432,7 @@
         }
       ],
       "prev_buy_score": 57,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75414": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -54888,7 +54918,7 @@
         }
       ],
       "prev_buy_score": 48,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75417": {
       "availability_score": 10,
@@ -55060,7 +55090,7 @@
         }
       ],
       "prev_buy_score": 68,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75418": {
       "brickset_last_enriched": "2026-05-13T11:57:46Z",
@@ -55579,7 +55609,7 @@
     },
     "75428": {
       "brickset_last_enriched": "2026-05-07T08:22:26Z",
-      "current_best_price": 90.99,
+      "current_best_price": 116.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75428-1.jpg",
       "label": "investering",
@@ -55602,7 +55632,7 @@
       "ean": "5702017824598",
       "subtheme": "Episode I",
       "last_brickwatch_alert": "2026-11-27T00:34:18.571658Z",
-      "last_updated": "2026-11-27T00:34:18.571661Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "minifig_list": [
         {
           "id": "fig-003512",
@@ -55693,6 +55723,11 @@
           "date": "2026-11-27",
           "price": 90.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 116.99,
+          "shop": "Brickwatch"
         }
       ],
       "prev_buy_score": 66,
@@ -55718,7 +55753,7 @@
           "value": 138.62
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75429": {
       "availability_score": 0,
@@ -55833,7 +55868,7 @@
         }
       ],
       "prev_buy_score": 38,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75430": {
       "availability_score": 0,
@@ -56047,7 +56082,7 @@
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-wicket-the-ewok-75430-412962",
       "prev_buy_score": 57,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75431": {
       "availability_score": 0,
@@ -56243,7 +56278,7 @@
       ],
       "prev_buy_score": 60,
       "purchase_price": 22.0,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75432": {
       "brickset_last_enriched": "2026-05-13T11:57:46Z",
@@ -56400,12 +56435,12 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 65,
-      "current_best_price": 99.99,
+      "current_best_price": 106.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75435-1.jpg",
       "label": "investering",
       "last_brickwatch_alert": "2026-12-01T18:34:25.515254Z",
-      "last_updated": "2026-12-01T18:34:25.515260Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "lowest_price_ever": 79.99,
       "minifigs": 12,
       "msrp": 149.99,
@@ -56644,6 +56679,11 @@
           "date": "2026-12-01",
           "price": 99.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 106.95,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2026-12",
@@ -56678,7 +56718,7 @@
       "prev_buy_score": 65,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-slag-om-felucia-separatist-mtt-75435-bijna-all-time-low-40-korting-op-advies-prijs-429127"
     },
     "75438": {
@@ -57612,7 +57652,7 @@
         }
       ],
       "prev_buy_score": 38,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75446": {
       "availability_score": 0,
@@ -57642,9 +57682,9 @@
       "date_first_available": "2026-02-15",
       "lego_availability": "Retail",
       "ean": "5702018063040",
-      "current_best_price": 71.99,
+      "current_best_price": 74.99,
       "last_brickwatch_alert": "2026-11-23T06:04:18.746229Z",
-      "last_updated": "2026-11-23T06:04:18.746237Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "subtheme": "The Mandalorian and Grogu",
       "price_history": [
         {
@@ -57786,6 +57826,11 @@
           "date": "2026-11-23",
           "price": 71.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 74.99,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -57827,7 +57872,7 @@
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/bolcom-lego-star-wars-grogu-mandalorian-apprentice-75446-eur5999-laagste-prijs-ooit-415525",
       "prev_buy_score": 52,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75452": {
       "availability_score": 0,
@@ -58011,7 +58056,7 @@
         }
       ],
       "prev_buy_score": 52,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75682": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -62237,7 +62282,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:37:12+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76192": {
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
@@ -63572,7 +63617,7 @@
         }
       ],
       "prev_buy_score": 25,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76215": {
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
@@ -65665,7 +65710,7 @@
       "last_brickwatch_alert": "2026-11-26T14:04:21.952461Z",
       "last_updated": "2026-11-26T14:04:21.952464Z",
       "prev_buy_score": 26,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76290": {
       "availability_score": null,
@@ -66506,7 +66551,7 @@
         }
       ],
       "prev_buy_score": 45,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76301": {
       "brickset_last_enriched": "2026-05-09T07:46:24Z",
@@ -68483,7 +68528,7 @@
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-marvel-iron-man-mark-3-verzameleditie-76344-428740",
       "prev_buy_score": 47,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76346": {
       "availability_score": 0,
@@ -68675,12 +68720,12 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-06-15T11:49:58Z",
       "buy_score": 56,
-      "current_best_price": 55.99,
+      "current_best_price": 59.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76350-1.jpg",
       "label": "investering",
       "last_brickwatch_alert": "2026-11-23T11:04:21.930634Z",
-      "last_updated": "2026-11-25T13:29:05Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "lowest_price_ever": null,
       "msrp": 89.99,
       "name": "Spider-Man vs. Hulk Epic Clash",
@@ -68783,6 +68828,11 @@
           "date": "2026-11-25",
           "price": 55.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 59.99,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
@@ -68814,7 +68864,7 @@
         }
       ],
       "prev_buy_score": 56,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76354": {
       "availability_score": 10,
@@ -74467,7 +74517,7 @@
       "last_brickwatch_alert": "2026-12-01T19:04:20.944235Z",
       "last_updated": "2026-12-01T19:04:20.944244Z",
       "prev_buy_score": 31,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "76920": {
       "availability_score": null,
@@ -75709,7 +75759,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:41:04+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "last_updated": "2026-09-30T21:00:37Z"
     },
     "76967": {
@@ -76659,7 +76709,7 @@
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:43:05+00:00",
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "77237": {
       "brickset_last_enriched": "2026-05-13T11:57:46Z",
@@ -77396,7 +77446,7 @@
       "sell_trend_score": 0,
       "sell_age_score": 0,
       "sell_liquidity_score": 3,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "77245": {
       "availability_score": 0,
@@ -78597,7 +78647,7 @@
         }
       ],
       "prev_buy_score": 85,
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "77985": {
       "availability_score": 0,
@@ -85573,7 +85623,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 27,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 39.99,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-09-30T21:00:37Z",
@@ -85807,7 +85857,7 @@
       "score_quality": "full",
       "buy_score": 56,
       "prev_buy_score": 56,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "retirement_date": "2027-12-31",
       "expected_retirement": "2027-12",
       "retirement_date_source": "brickset_exitDate"
@@ -86062,7 +86112,7 @@
         }
       ],
       "minifigs": 1,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 39.99,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-09-30T21:00:37Z",
@@ -86253,7 +86303,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 51,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 52.99,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-27T13:05:32Z",
@@ -86697,10 +86747,10 @@
       "availability_score": 10,
       "score_quality": "full",
       "buy_score": 30,
-      "current_best_price": 583.99,
+      "current_best_price": 617.22,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-11-19T05:34:15.974944Z",
-      "last_updated": "2026-11-19T05:34:15.974947Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "price_history": [
         {
           "date": "2026-09-02",
@@ -86746,9 +86796,14 @@
           "date": "2026-11-19",
           "price": 583.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 617.22,
+          "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "11380": {
       "name": "Road Bike",
@@ -86941,7 +86996,7 @@
       "score_quality": "full",
       "buy_score": 40,
       "prev_buy_score": 40,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-icons-racefiets-11380-voor-6499-met-kortingsvoucher-427955"
     },
     "11381": {
@@ -89469,10 +89524,10 @@
       "brickset_last_enriched": "2026-10-27T21:39:57Z",
       "subtheme": "The Mandalorian",
       "prev_buy_score": 45,
-      "current_best_price": 119.69,
+      "current_best_price": 125.99,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-11-26T05:04:18.628363Z",
-      "last_updated": "2026-11-26T05:04:18.628372Z",
+      "last_updated": "2026-12-03T03:05:21Z",
       "price_history": [
         {
           "date": "2026-08-21",
@@ -89538,6 +89593,11 @@
           "date": "2026-11-26",
           "price": 119.69,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-03",
+          "price": 125.99,
+          "shop": "Brickwatch"
         }
       ],
       "status": "watchlist",
@@ -89571,7 +89631,7 @@
       "score_quality": "full",
       "buy_score": 45,
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-imperial-shuttle-75459-laagste-prijs-ooit-met-code-black26-428234",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "retirement_date": "2027-12-31",
       "expected_retirement": "2027-12",
       "retirement_date_source": "brickset_exitDate"
@@ -90078,7 +90138,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/dreamland-25-korting-op-lego-gaming-bijv-423686",
       "retirement_date": "2028-07-31",
       "expected_retirement": "2028-07",
@@ -90243,7 +90303,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-pokemon-pokeball-72154-422673",
       "minifigs": 3,
       "retirement_date": "2027-12-31",
@@ -90411,7 +90471,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-imperial-remnant-at-rt-driver-helm-75458-laagste-prijs-ooit-426661"
     },
     "75461": {
@@ -90500,7 +90560,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z"
+      "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "11378": {
       "name": "Douglas DC-3 PAN AM Airliner",
@@ -90840,7 +90900,7 @@
           "value": 102.0
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "last_updated": "2026-11-20T05:04:27.945664Z",
       "price_history": [
         {
@@ -90908,7 +90968,7 @@
           "value": 44.97
         }
       ],
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "last_updated": "2026-09-30T21:00:37Z",
       "price_history": [
         {
@@ -91206,7 +91266,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 11,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 749.0,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-01T18:34:15.857456Z",
@@ -91837,7 +91897,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 77.95,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -92219,7 +92279,7 @@
       "owned_by": 6,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 83.99,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-28T04:04:20.221073Z",
@@ -92841,7 +92901,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 58.95,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -92880,7 +92940,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 299.99,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -92938,7 +92998,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 66.95,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -92977,7 +93037,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 66.95,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -93025,7 +93085,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 82.95,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -93064,7 +93124,7 @@
       "sell_score": null,
       "status": "watchlist",
       "label": "investering",
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "current_best_price": 72.9,
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-11-23T13:38:01Z",
@@ -93183,7 +93243,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77274-1.jpg",
@@ -93223,7 +93283,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77277-1.jpg",
@@ -93263,7 +93323,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77268-1.jpg",
@@ -93303,7 +93363,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77267-1.jpg",
@@ -93343,7 +93403,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77275-1.jpg",
@@ -93383,7 +93443,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77272-1.jpg",
@@ -93423,7 +93483,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77271-1.jpg",
@@ -93463,7 +93523,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77273-1.jpg",
@@ -93503,7 +93563,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77276-1.jpg",
@@ -93543,7 +93603,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77270-1.jpg",
@@ -93583,7 +93643,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "price_checked_at": "2026-11-30T14:25:07Z",
+      "price_checked_at": "2026-12-03T03:05:21Z",
       "theme": "Speed Champions",
       "year": 2027,
       "image_url": "https://images.brickset.com/sets/images/77269-1.jpg",
