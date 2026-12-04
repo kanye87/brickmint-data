@@ -52382,8 +52382,8 @@
     "75399": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 62,
-      "current_best_price": 47.87,
+      "buy_score": 64,
+      "current_best_price": 46.78,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75399-1.jpg",
       "label": "investering",
@@ -52393,7 +52393,7 @@
       "name": "Rebel U-wing Starfighter",
       "owned_by": 5744,
       "pieces": 594,
-      "price_score": 23,
+      "price_score": 25,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
@@ -52407,8 +52407,8 @@
       "urgency_score": 20,
       "wanted_by": 2239,
       "year": 2025,
-      "last_brickwatch_alert": "2026-11-28T05:34:16.969830Z",
-      "last_updated": "2026-11-30T14:25:07Z",
+      "last_brickwatch_alert": "2026-12-04T05:04:17.614431Z",
+      "last_updated": "2026-12-04T05:04:17.614432Z",
       "subtheme": "Andor",
       "minifig_list": [
         {
@@ -52595,6 +52595,11 @@
         {
           "date": "2026-11-30",
           "price": 47.87,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 46.78,
           "shop": "Brickwatch"
         }
       ],
@@ -54548,7 +54553,7 @@
           "value": 132.5
         }
       ],
-      "prev_buy_score": 57,
+      "prev_buy_score": 53,
       "price_checked_at": "2026-12-03T03:05:21Z"
     },
     "75414": {
@@ -93358,20 +93363,25 @@
       "name": "BWT Alpine A526 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.99,
+      "current_best_price": 23.46,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-23T01:04:18.278198Z",
-      "last_updated": "2026-11-23T01:04:18.278199Z",
+      "last_brickwatch_alert": "2026-12-04T05:04:17.614590Z",
+      "last_updated": "2026-12-04T05:04:17.614592Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 23.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 23.46,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 18,
+      "price_score": 19,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
@@ -93558,20 +93568,25 @@
       "name": "Atlassian Williams FW48 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.99,
+      "current_best_price": 23.46,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-23T01:34:18.974110Z",
-      "last_updated": "2026-11-23T01:34:18.974114Z",
+      "last_brickwatch_alert": "2026-12-04T05:04:17.614663Z",
+      "last_updated": "2026-12-04T05:04:17.614664Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 23.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 23.46,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 18,
+      "price_score": 19,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
@@ -93638,20 +93653,25 @@
       "name": "Visa Cash App RB VCARB 03 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.99,
+      "current_best_price": 23.46,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-23T01:34:18.974585Z",
-      "last_updated": "2026-11-23T01:34:18.974588Z",
+      "last_brickwatch_alert": "2026-12-04T05:04:17.614627Z",
+      "last_updated": "2026-12-04T05:04:17.614629Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 23.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 23.46,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 18,
+      "price_score": 19,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
@@ -93678,20 +93698,25 @@
       "name": "Audi Revolut R26 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.99,
+      "current_best_price": 23.46,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-23T01:34:18.974677Z",
-      "last_updated": "2026-11-23T01:34:18.974681Z",
+      "last_brickwatch_alert": "2026-12-04T05:04:17.614539Z",
+      "last_updated": "2026-12-04T05:04:17.614541Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 23.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-04",
+          "price": 23.46,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 18,
+      "price_score": 19,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
