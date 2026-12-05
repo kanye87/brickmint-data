@@ -33239,7 +33239,7 @@
       "date_first_available": "2024-07-26",
       "lego_availability": "Retail",
       "ean": "5702017592770",
-      "prev_buy_score": 36,
+      "prev_buy_score": 37,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "71799": {
@@ -54648,7 +54648,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 53,
-      "current_best_price": 106.95,
+      "current_best_price": 107.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75413-1.jpg",
       "label": "investering",
@@ -54854,6 +54854,11 @@
           "date": "2026-12-04",
           "price": 106.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-05",
+          "price": 107.9,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2026-12",
@@ -54861,8 +54866,8 @@
       "lego_availability": "Retail",
       "ean": "5702017817637",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-public-juggernaut-75413-laagste-ooit-404532",
-      "last_updated": "2026-12-04T04:34:14.534578Z",
-      "last_brickwatch_alert": "2026-12-04T04:34:14.534569Z",
+      "last_updated": "2026-12-05T04:34:16.531496Z",
+      "last_brickwatch_alert": "2026-12-05T04:34:16.531489Z",
       "market_value": 132.5,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-13T20:43:00.046151+00:00",
