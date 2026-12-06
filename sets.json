@@ -21834,7 +21834,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
       "buy_score": 57,
-      "current_best_price": 153.31,
+      "current_best_price": 153.11,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42171-1.jpg",
       "label": "investering",
@@ -21858,8 +21858,8 @@
       "wanted_by": 1376,
       "year": 2024,
       "subtheme": "Licensed",
-      "last_brickwatch_alert": "2026-11-20T05:34:18.588618Z",
-      "last_updated": "2026-12-03T03:05:21Z",
+      "last_brickwatch_alert": "2026-12-06T05:04:13.867493Z",
+      "last_updated": "2026-12-06T05:04:13.867496Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -21959,6 +21959,11 @@
         {
           "date": "2026-12-03",
           "price": 153.31,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 153.11,
           "shop": "Brickwatch"
         }
       ],
@@ -56283,7 +56288,7 @@
     "75428": {
       "brickset_last_enriched": "2026-05-07T08:22:26Z",
       "current_best_price": 90.99,
-      "current_best_shop": "Amazon.nl",
+      "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75428-1.jpg",
       "label": "investering",
       "lowest_price_ever": null,
@@ -56304,8 +56309,8 @@
       "lego_availability": "Retail",
       "ean": "5702017824598",
       "subtheme": "Episode I",
-      "last_brickwatch_alert": "2026-11-27T00:34:18.571658Z",
-      "last_updated": "2026-12-05T22:33:18.544962Z",
+      "last_brickwatch_alert": "2026-12-06T05:04:13.867381Z",
+      "last_updated": "2026-12-06T05:04:13.867388Z",
       "minifig_list": [
         {
           "id": "fig-003512",
@@ -56406,6 +56411,11 @@
           "date": "2026-12-05",
           "price": 90.99,
           "shop": "Amazon.nl"
+        },
+        {
+          "date": "2026-12-06",
+          "price": 90.99,
+          "shop": "Brickwatch"
         }
       ],
       "prev_buy_score": 66,
