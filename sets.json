@@ -44282,8 +44282,8 @@
     "75323": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 27,
-      "current_best_price": 138.9,
+      "buy_score": 31,
+      "current_best_price": 130.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75323-1.jpg",
       "label": "investering",
@@ -44330,7 +44330,7 @@
       "name": "The Justifier ",
       "owned_by": 8336,
       "pieces": 1022,
-      "price_score": 12,
+      "price_score": 16,
       "rating": 3.8,
       "retirement_date": "2024-01-03",
       "retirement_status": "retired",
@@ -44364,6 +44364,11 @@
         {
           "date": "2026-11-06",
           "price": 138.9,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 130.9,
           "shop": "Brickwatch"
         }
       ],
@@ -44402,8 +44407,8 @@
       "lego_availability": "Retail",
       "ean": "5702017155494",
       "prev_buy_score": 27,
-      "last_brickwatch_alert": "2026-11-06T09:34:17.104076Z",
-      "last_updated": "2026-11-06T09:34:17.104081Z",
+      "last_brickwatch_alert": "2026-12-07T08:34:27.627048Z",
+      "last_updated": "2026-12-07T08:34:27.627050Z",
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75324": {
@@ -48535,7 +48540,7 @@
     },
     "75359": {
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "current_best_price": 18.45,
+      "current_best_price": 16.5,
       "image_url": "https://images.brickset.com/sets/images/75359-1.jpg",
       "label": "investering",
       "market_value": 28.46,
@@ -48623,13 +48628,13 @@
           "value": null
         }
       ],
-      "price_score": 10,
-      "roi_score": 5,
+      "price_score": 18,
+      "roi_score": 6,
       "urgency_score": 0,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 30,
+      "buy_score": 39,
       "price_history": [
         {
           "date": "2026-05-14",
@@ -48660,6 +48665,11 @@
           "date": "2026-11-06",
           "price": 18.45,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 16.5,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2024-11",
@@ -48668,8 +48678,8 @@
       "ean": "5702017421407",
       "prev_buy_score": 30,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-06T09:34:17.103867Z",
-      "last_updated": "2026-11-06T09:34:17.103876Z",
+      "last_brickwatch_alert": "2026-12-07T08:34:27.626843Z",
+      "last_updated": "2026-12-07T08:34:27.626850Z",
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75360": {
@@ -54512,20 +54522,20 @@
     "75409": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 42,
-      "current_best_price": 247.86,
+      "buy_score": 43,
+      "current_best_price": 246.46,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75409-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-06T12:34:17.439787Z",
-      "last_updated": "2026-12-06T12:34:17.439792Z",
+      "last_brickwatch_alert": "2026-12-07T08:34:27.626968Z",
+      "last_updated": "2026-12-07T08:34:27.626971Z",
       "lowest_price_ever": null,
       "minifigs": 2,
       "msrp": 299.99,
       "name": "Jango Fett's Starship",
       "owned_by": 5306,
       "pieces": 2970,
-      "price_score": 15,
+      "price_score": 16,
       "rating": 4.5,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -54918,6 +54928,11 @@
         {
           "date": "2026-12-06",
           "price": 247.86,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 246.46,
           "shop": "Brickwatch"
         }
       ],
