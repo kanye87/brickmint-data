@@ -55803,22 +55803,22 @@
     "75417": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 68,
-      "current_best_price": 125.99,
+      "buy_score": 76,
+      "current_best_price": 104.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75417-1.jpg",
       "label": "investering",
-      "lowest_price_ever": 111.99,
+      "lowest_price_ever": 104.99,
       "minifigs": 1,
       "msrp": 199.99,
       "name": "AT-ST",
       "owned_by": 3371,
       "pieces": 1513,
-      "price_score": 29,
+      "price_score": 35,
       "rating": 4.1,
       "retirement_date": "2026-05-07",
       "retirement_status": "retired",
-      "roi_score": 4,
+      "roi_score": 6,
       "scarcity_score": 25,
       "score_quality": "full",
       "sell_score": null,
@@ -55828,8 +55828,8 @@
       "urgency_score": 0,
       "wanted_by": 2262,
       "year": 2025,
-      "last_brickwatch_alert": "2026-11-23T01:04:18.069196Z",
-      "last_updated": "2026-11-30T14:25:07Z",
+      "last_brickwatch_alert": "2026-12-07T02:04:22.091495Z",
+      "last_updated": "2026-12-07T02:04:22.091506Z",
       "subtheme": "Ultimate Collector Series",
       "minifig_list": [
         {
@@ -55933,6 +55933,11 @@
         {
           "date": "2026-11-30",
           "price": 125.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 104.99,
           "shop": "Brickwatch"
         }
       ],
@@ -58561,7 +58566,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 38,
+      "prev_buy_score": 50,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75446": {
@@ -91462,7 +91467,7 @@
       "score_quality": "full",
       "buy_score": 65,
       "sell_score": null,
-      "prev_buy_score": 54,
+      "prev_buy_score": 65,
       "theme": "Star Wars",
       "year": 2026,
       "msrp": 99.99,
