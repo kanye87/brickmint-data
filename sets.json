@@ -35453,8 +35453,8 @@
     "72037": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 47,
-      "current_best_price": 125.85,
+      "buy_score": 50,
+      "current_best_price": 119.0,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72037-1.jpg",
       "label": "investering",
@@ -35463,7 +35463,7 @@
       "name": "Mario Kart - Mario & Standard Kart",
       "owned_by": 3129,
       "pieces": 1972,
-      "price_score": 18,
+      "price_score": 21,
       "rating": 4.4,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -35477,8 +35477,8 @@
       "urgency_score": 8,
       "wanted_by": 1412,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-05T13:34:17.692723Z",
-      "last_updated": "2026-12-05T13:34:17.692733Z",
+      "last_brickwatch_alert": "2026-12-07T00:34:17.592165Z",
+      "last_updated": "2026-12-07T00:34:17.592170Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -35754,6 +35754,11 @@
         {
           "date": "2026-12-05",
           "price": 125.85,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 119.0,
           "shop": "Brickwatch"
         }
       ],
@@ -47916,7 +47921,7 @@
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-10-27T06:04:17.281884Z",
       "last_updated": "2026-10-27T06:04:17.281888Z",
-      "prev_buy_score": 18,
+      "prev_buy_score": 15,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "75354": {
@@ -48641,7 +48646,7 @@
       "date_first_available": "2023-06-03",
       "lego_availability": "Retail",
       "ean": "5702017421407",
-      "prev_buy_score": 29,
+      "prev_buy_score": 30,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-11-06T09:34:17.103867Z",
       "last_updated": "2026-11-06T09:34:17.103876Z",
@@ -50405,7 +50410,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 27,
+      "prev_buy_score": 25,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75377": {
@@ -50711,7 +50716,7 @@
       "date_first_available": "2024-04-02",
       "lego_availability": "Retail",
       "ean": "5702017584362",
-      "prev_buy_score": 35,
+      "prev_buy_score": 36,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75379": {
@@ -52362,7 +52367,7 @@
       "ean": "5702017600284",
       "last_brickwatch_alert": "2026-06-24T11:04:18.466039Z",
       "last_updated": "2026-06-24T11:04:18.466042Z",
-      "prev_buy_score": 42,
+      "prev_buy_score": 40,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "75393": {
@@ -90913,13 +90918,13 @@
       "name": "Donkey Kong Arcade",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 24,
+      "price_score": 25,
       "roi_score": 4,
       "urgency_score": 3,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 46,
+      "buy_score": 47,
       "sell_score": null,
       "prev_buy_score": 46,
       "theme": "Super Mario",
@@ -90958,10 +90963,10 @@
           "value": 167.45
         }
       ],
-      "current_best_price": 121.99,
+      "current_best_price": 119.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-11-19T09:34:21.896261Z",
-      "last_updated": "2026-11-25T13:29:05Z",
+      "last_brickwatch_alert": "2026-12-07T00:34:17.591948Z",
+      "last_updated": "2026-12-07T00:34:17.591957Z",
       "price_history": [
         {
           "date": "2026-08-25",
@@ -91086,6 +91091,11 @@
         {
           "date": "2026-11-25",
           "price": 121.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 119.99,
           "shop": "Brickwatch"
         }
       ],
