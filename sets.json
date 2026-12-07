@@ -3236,7 +3236,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-10330-icons-mclaren-mp44-ayrton-senna-415965",
-      "prev_buy_score": 31,
+      "prev_buy_score": 33,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "10331": {
@@ -36529,7 +36529,7 @@
           "value": 173.83
         }
       ],
-      "prev_buy_score": 53,
+      "prev_buy_score": 54,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "72151": {
@@ -56649,7 +56649,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 66,
+      "prev_buy_score": 53,
       "status": "watchlist",
       "market_value": 138.62,
       "market_value_source": "ebay",
@@ -69235,8 +69235,8 @@
     "76344": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 47,
-      "current_best_price": 89.99,
+      "buy_score": 51,
+      "current_best_price": 84.49,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76344-1.jpg",
       "label": "investering",
@@ -69246,7 +69246,7 @@
       "name": "Iron Man Mark 3 Collectors' Edition",
       "owned_by": 995,
       "pieces": 1297,
-      "price_score": 27,
+      "price_score": 31,
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -69260,8 +69260,8 @@
       "urgency_score": 8,
       "wanted_by": 1665,
       "year": 2026,
-      "last_brickwatch_alert": "2026-12-02T05:04:18.953586Z",
-      "last_updated": "2026-12-02T05:04:18.953587Z",
+      "last_brickwatch_alert": "2026-12-07T06:34:17.974008Z",
+      "last_updated": "2026-12-07T06:34:17.974019Z",
       "subtheme": "Iron Man",
       "price_history": [
         {
@@ -69452,6 +69452,11 @@
         {
           "date": "2026-12-02",
           "price": 89.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 84.49,
           "shop": "Brickwatch"
         }
       ],
@@ -87692,7 +87697,7 @@
       "rating": 4.5,
       "brickset_last_enriched": "2026-08-18T06:29:08Z",
       "subtheme": "The Lord of the Rings",
-      "prev_buy_score": 25,
+      "prev_buy_score": 30,
       "status": "watchlist",
       "label": "investering",
       "market_value": 376.03,
@@ -90515,7 +90520,7 @@
       "rating": 4.0,
       "brickset_last_enriched": "2026-10-27T21:39:57Z",
       "subtheme": "The Mandalorian",
-      "prev_buy_score": 40,
+      "prev_buy_score": 45,
       "current_best_price": 119.69,
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-12-07T05:04:16.558086Z",
