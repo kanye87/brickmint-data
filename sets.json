@@ -44496,7 +44496,7 @@
     },
     "75325": {
       "brickset_last_enriched": "2026-05-03T07:39:40Z",
-      "current_best_price": 58.95,
+      "current_best_price": 59.95,
       "current_best_shop": "Brickwatch",
       "date_first_available": "2022-02-17",
       "ean": "5702017155517",
@@ -44529,15 +44529,15 @@
       "wanted_by": 3558,
       "year": 2022,
       "subtheme": "The Book of Boba Fett",
-      "price_score": 8,
+      "price_score": 7,
       "roi_score": 1,
       "urgency_score": 0,
       "scarcity_score": 0,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 9,
-      "last_brickwatch_alert": "2026-11-20T19:04:21.131593Z",
-      "last_updated": "2026-11-20T19:04:21.131603Z",
+      "buy_score": 8,
+      "last_brickwatch_alert": "2026-12-07T12:34:18.156802Z",
+      "last_updated": "2026-12-07T12:34:18.156806Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -44592,6 +44592,11 @@
         {
           "date": "2026-11-20",
           "price": 58.95,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 59.95,
           "shop": "Brickwatch"
         }
       ],
@@ -47179,7 +47184,7 @@
           "image_url": "https://cdn.rebrickable.com/media/sets/fig-013397/116488.jpg"
         }
       ],
-      "prev_buy_score": 2,
+      "prev_buy_score": 1,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75347": {
@@ -55111,7 +55116,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 53,
-      "current_best_price": 107.9,
+      "current_best_price": 107.59,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75413-1.jpg",
       "label": "investering",
@@ -55322,6 +55327,11 @@
           "date": "2026-12-05",
           "price": 107.9,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 107.59,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2026-12",
@@ -55329,8 +55339,8 @@
       "lego_availability": "Retail",
       "ean": "5702017817637",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-public-juggernaut-75413-laagste-ooit-404532",
-      "last_updated": "2026-12-05T04:34:16.531496Z",
-      "last_brickwatch_alert": "2026-12-05T04:34:16.531489Z",
+      "last_updated": "2026-12-07T12:34:18.156453Z",
+      "last_brickwatch_alert": "2026-12-07T12:34:18.156446Z",
       "market_value": 132.5,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-13T20:43:00.046151+00:00",
@@ -57389,24 +57399,24 @@
     "75435": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 62,
-      "current_best_price": 106.95,
+      "buy_score": 59,
+      "current_best_price": 109.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75435-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-07T09:34:18.253589Z",
-      "last_updated": "2026-12-07T09:34:18.253599Z",
+      "last_brickwatch_alert": "2026-12-07T12:34:18.156658Z",
+      "last_updated": "2026-12-07T12:34:18.156663Z",
       "lowest_price_ever": 79.99,
       "minifigs": 12,
       "msrp": 149.99,
       "name": "Battle of Felucia Separatist MTT",
       "owned_by": 3092,
       "pieces": 976,
-      "price_score": 22,
+      "price_score": 20,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 5,
+      "roi_score": 4,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -57647,7 +57657,7 @@
         },
         {
           "date": "2026-12-07",
-          "price": 106.95,
+          "price": 109.99,
           "shop": "Brickwatch"
         }
       ],
