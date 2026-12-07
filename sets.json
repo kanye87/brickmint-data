@@ -21848,8 +21848,8 @@
     "42171": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 57,
-      "current_best_price": 153.11,
+      "buy_score": 55,
+      "current_best_price": 156.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42171-1.jpg",
       "label": "investering",
@@ -21858,7 +21858,7 @@
       "name": "Mercedes-AMG F1 W14 E Performance",
       "owned_by": 3412,
       "pieces": 1642,
-      "price_score": 26,
+      "price_score": 24,
       "rating": 4.1,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
@@ -21873,8 +21873,8 @@
       "wanted_by": 1376,
       "year": 2024,
       "subtheme": "Licensed",
-      "last_brickwatch_alert": "2026-12-06T05:04:13.867493Z",
-      "last_updated": "2026-12-06T05:04:13.867496Z",
+      "last_brickwatch_alert": "2026-12-07T21:34:20.762843Z",
+      "last_updated": "2026-12-07T21:34:20.762852Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -21979,6 +21979,11 @@
         {
           "date": "2026-12-06",
           "price": 153.11,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-07",
+          "price": 156.99,
           "shop": "Brickwatch"
         }
       ],
@@ -56704,7 +56709,7 @@
           "shop": "Amazon.nl"
         }
       ],
-      "prev_buy_score": 53,
+      "prev_buy_score": 66,
       "status": "watchlist",
       "market_value": 138.62,
       "market_value_source": "ebay",
@@ -60822,7 +60827,7 @@
           "image_url": "https://cdn.rebrickable.com/media/sets/fig-005433/105570.jpg"
         }
       ],
-      "prev_buy_score": 11
+      "prev_buy_score": 15
     },
     "76126": {
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
@@ -61583,7 +61588,7 @@
           "image_url": "https://cdn.rebrickable.com/media/sets/fig-008301/125806.jpg"
         }
       ],
-      "prev_buy_score": 19
+      "prev_buy_score": 20
     },
     "76165": {
       "brickset_last_enriched": "2026-05-04T06:04:51Z",
@@ -61892,7 +61897,7 @@
       "date_first_available": "2020-08-02",
       "lego_availability": "Retail",
       "ean": "5702016826784",
-      "prev_buy_score": 43
+      "prev_buy_score": 45
     },
     "76173": {
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
@@ -62265,7 +62270,7 @@
       ],
       "last_brickwatch_alert": "2026-09-01T16:04:16.038652Z",
       "last_updated": "2026-09-01T16:04:16.038659Z",
-      "prev_buy_score": 12,
+      "prev_buy_score": 11,
       "price_checked_at": "2026-10-12T11:18:47Z"
     },
     "76179": {
@@ -95502,6 +95507,310 @@
       "brickset_last_enriched": "2026-12-07T18:01:07Z",
       "sell_score": null,
       "subtheme": "Insiders Reward"
+    },
+    "11046": {
+      "name": "Creative Flower Garden with Animals",
+      "theme": "Classic",
+      "date_first_available": "2027-01-01",
+      "msrp": 24.99,
+      "image_url": "https://images.brickset.com/sets/images/11046-1.jpg",
+      "prev_buy_score": null
+    },
+    "11088": {
+      "name": "Princess Belle in the Enchanted Castle",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 29.99,
+      "image_url": "https://images.brickset.com/sets/images/11088-1.jpg",
+      "prev_buy_score": null
+    },
+    "11091": {
+      "name": "Baby Farm Animal Nursery",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 9.99,
+      "image_url": "https://images.brickset.com/sets/images/11091-1.jpg",
+      "prev_buy_score": null
+    },
+    "11092": {
+      "name": "Fire Station and Fire Truck with Ladder",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 59.99,
+      "image_url": "https://images.brickset.com/sets/images/11092-1.jpg",
+      "prev_buy_score": null
+    },
+    "11093": {
+      "name": "F1 LEGO Racing F1 ACADEMY Race Cars",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/11093-1.jpg",
+      "prev_buy_score": null
+    },
+    "11094": {
+      "name": "Farm Animals at the Barn with Tractor",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 39.99,
+      "image_url": "https://images.brickset.com/sets/images/11094-1.jpg",
+      "prev_buy_score": null
+    },
+    "11096": {
+      "name": "3 in 1 Wild Animals with Babies",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 69.99,
+      "image_url": "https://images.brickset.com/sets/images/11096-1.jpg",
+      "prev_buy_score": null
+    },
+    "11098": {
+      "name": "Hopsy Stacking Counting Tower",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 9.99,
+      "image_url": "https://images.brickset.com/sets/images/11098-1.jpg",
+      "prev_buy_score": null
+    },
+    "11100": {
+      "name": "Bath Time Fun Animals in Floating Rings",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/11100-1.jpg",
+      "prev_buy_score": null
+    },
+    "11102": {
+      "name": "Airport First Time Flying on an Airplane",
+      "theme": "Duplo",
+      "date_first_available": "2026-12-03",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/11102-1.jpg",
+      "prev_buy_score": null
+    },
+    "11222": {
+      "name": "Spidey Monster Truck vs. Green Goblin",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2026-12-03",
+      "msrp": 14.99,
+      "image_url": "https://images.brickset.com/sets/images/11222-1.jpg",
+      "prev_buy_score": null
+    },
+    "11223": {
+      "name": "Spidey Helicopter, Hulk & Electro's Car",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2026-12-03",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/11223-1.jpg",
+      "prev_buy_score": null
+    },
+    "11229": {
+      "name": "Creative Flowers",
+      "theme": "Classic",
+      "date_first_available": "2027-01-01",
+      "msrp": 14.99,
+      "image_url": "https://images.brickset.com/sets/images/11229-1.jpg",
+      "prev_buy_score": null
+    },
+    "11391": {
+      "name": "Clock Tower",
+      "theme": "Icons",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/11391-1.jpg",
+      "prev_buy_score": null
+    },
+    "11392": {
+      "name": "Dune: Shai-Hulud - Sandworm of Arrakis",
+      "theme": "Icons",
+      "date_first_available": "2027-01-01",
+      "msrp": 149.99,
+      "image_url": "https://images.brickset.com/sets/images/11392-1.jpg",
+      "prev_buy_score": null
+    },
+    "11518": {
+      "name": "Lovely Plants",
+      "theme": "Botanicals",
+      "date_first_available": "2027-01-01",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/11518-1.jpg",
+      "prev_buy_score": null
+    },
+    "21599": {
+      "name": "The Forest Attack",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 9.99,
+      "image_url": "https://images.brickset.com/sets/images/21599-1.jpg",
+      "prev_buy_score": null
+    },
+    "21600": {
+      "name": " The Jungle Fort Skeleton Attack",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 14.99,
+      "image_url": "https://images.brickset.com/sets/images/21600-1.jpg",
+      "prev_buy_score": null
+    },
+    "21601": {
+      "name": "The Baby Wolf House",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/21601-1.jpg",
+      "prev_buy_score": null
+    },
+    "21602": {
+      "name": "The Blaze Battle Arena",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 19.99,
+      "image_url": "https://images.brickset.com/sets/images/21602-1.jpg",
+      "prev_buy_score": null
+    },
+    "21603": {
+      "name": "The Mineshaft Cave Expedition",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 29.99,
+      "image_url": "https://images.brickset.com/sets/images/21603-1.jpg",
+      "prev_buy_score": null
+    },
+    "21604": {
+      "name": "The Pig",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 39.99,
+      "image_url": "https://images.brickset.com/sets/images/21604-1.jpg",
+      "prev_buy_score": null
+    },
+    "21605": {
+      "name": "The Nether Fortress",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 49.99,
+      "image_url": "https://images.brickset.com/sets/images/21605-1.jpg",
+      "prev_buy_score": null
+    },
+    "21606": {
+      "name": "The Castle Joust",
+      "theme": "Minecraft",
+      "date_first_available": "2026-12-03",
+      "msrp": 59.99,
+      "image_url": "https://images.brickset.com/sets/images/21606-1.jpg",
+      "prev_buy_score": null
+    },
+    "30739": {
+      "name": "Cute Orange Fox",
+      "theme": "Creator",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30739-1.jpg",
+      "prev_buy_score": null
+    },
+    "30740": {
+      "name": "Birthday Party Crab ",
+      "theme": "Creator",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30740-1.jpg",
+      "prev_buy_score": null
+    },
+    "30741": {
+      "name": "Chicken in Egg Race Car",
+      "theme": "Creator",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30741-1.jpg",
+      "prev_buy_score": null
+    },
+    "30742": {
+      "name": "Heart with Flower",
+      "theme": "Creator",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30742-1.jpg",
+      "prev_buy_score": null
+    },
+    "30744": {
+      "name": "Firefighting ATV",
+      "theme": "City",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30744-1.jpg",
+      "prev_buy_score": null
+    },
+    "30745": {
+      "name": "Anna's Sandwich Stand Visit",
+      "theme": "Disney",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30745-1.jpg",
+      "prev_buy_score": null
+    },
+    "30747": {
+      "name": "Liann's Car & Puppy",
+      "theme": "Friends",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30747-1.jpg",
+      "prev_buy_score": null
+    },
+    "30748": {
+      "name": "Ras' Tiger Speedor ",
+      "theme": "Ninjago",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30748-1.jpg",
+      "prev_buy_score": null
+    },
+    "30749": {
+      "name": "Boba Fett's Starship",
+      "theme": "Star Wars",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30749-1.jpg",
+      "prev_buy_score": null
+    },
+    "30751": {
+      "name": "Neville's Herbology Lesson",
+      "theme": "Harry Potter",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30751-1.jpg",
+      "prev_buy_score": null
+    },
+    "30752": {
+      "name": "Batman 1989 Batmobile",
+      "theme": "DC Comics Super Heroes",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30752-1.jpg",
+      "prev_buy_score": null
+    },
+    "30753": {
+      "name": "Thor's Goat Boat ",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30753-1.jpg",
+      "prev_buy_score": null
+    },
+    "30757": {
+      "name": "The Desert Attack",
+      "theme": "Minecraft",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30757-1.jpg",
+      "prev_buy_score": null
+    },
+    "30758": {
+      "name": "Toad's Pizza Kitchen",
+      "theme": "Super Mario",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30758-1.jpg",
+      "prev_buy_score": null
+    },
+    "30761": {
+      "name": "Sun, Earth and Moon in Orbit Mini-Build",
+      "theme": "Technic",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/30761-1.jpg",
+      "prev_buy_score": null
+    },
+    "31395": {
+      "name": "Baby Penguins",
+      "theme": "Creator",
+      "date_first_available": "2027-01-01",
+      "msrp": 14.99,
+      "image_url": "https://images.brickset.com/sets/images/31395-1.jpg",
+      "prev_buy_score": null
     }
   }
 }
