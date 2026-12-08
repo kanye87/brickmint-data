@@ -91295,13 +91295,13 @@
       "name": "Donkey Kong Arcade",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 25,
-      "roi_score": 4,
+      "price_score": 26,
+      "roi_score": 5,
       "urgency_score": 3,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 47,
+      "buy_score": 49,
       "sell_score": null,
       "prev_buy_score": 47,
       "theme": "Super Mario",
@@ -91340,10 +91340,10 @@
           "value": 167.45
         }
       ],
-      "current_best_price": 119.99,
+      "current_best_price": 118.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-07T00:34:17.591948Z",
-      "last_updated": "2026-12-07T00:34:17.591957Z",
+      "last_brickwatch_alert": "2026-12-08T19:34:20.009999Z",
+      "last_updated": "2026-12-08T19:34:20.010008Z",
       "price_history": [
         {
           "date": "2026-08-25",
@@ -91473,6 +91473,11 @@
         {
           "date": "2026-12-07",
           "price": 119.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 118.99,
           "shop": "Brickwatch"
         }
       ],
