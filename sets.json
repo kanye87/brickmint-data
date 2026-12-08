@@ -19392,7 +19392,7 @@
       "date_first_available": "2025-09-02",
       "lego_availability": "LEGO exclusive",
       "ean": "5702017829968",
-      "prev_buy_score": 52,
+      "prev_buy_score": 61,
       "current_best_price": 37.99,
       "current_best_shop": "Pepper.com",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-peperkoek-at-at-walker-40806-laagste-ooit-431448",
@@ -58563,8 +58563,8 @@
     "75442": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-18T09:44:51Z",
-      "buy_score": 50,
-      "current_best_shop": "Pepper.com",
+      "buy_score": 53,
+      "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75442-1.jpg",
       "label": "investering",
       "lowest_price_ever": 109.99,
@@ -58572,10 +58572,10 @@
       "name": "The Mandalorian's N-1 Starfighter",
       "owned_by": 1538,
       "pieces": 1809,
-      "price_score": 25,
+      "price_score": 27,
       "rating": 0.0,
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 5,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -58632,9 +58632,9 @@
           "value": 207.31
         }
       ],
-      "current_best_price": 149.99,
-      "last_brickwatch_alert": "2026-12-07T23:04:26.006532Z",
-      "last_updated": "2026-12-08T06:36:43.510380Z",
+      "current_best_price": 142.49,
+      "last_brickwatch_alert": "2026-12-08T21:04:20.688411Z",
+      "last_updated": "2026-12-08T21:04:20.688422Z",
       "price_history": [
         {
           "date": "2026-08-01",
@@ -58693,8 +58693,8 @@
         },
         {
           "date": "2026-12-08",
-          "price": 149.99,
-          "shop": "Pepper.com"
+          "price": 142.49,
+          "shop": "Brickwatch"
         }
       ],
       "prev_buy_score": 50,
@@ -65387,7 +65387,7 @@
           "image_url": "https://cdn.rebrickable.com/media/sets/fig-011841/161063.jpg"
         }
       ],
-      "prev_buy_score": 46
+      "prev_buy_score": 48
     },
     "76238": {
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
@@ -91954,7 +91954,7 @@
       "score_quality": "full",
       "buy_score": 65,
       "sell_score": null,
-      "prev_buy_score": 54,
+      "prev_buy_score": 65,
       "theme": "Star Wars",
       "year": 2026,
       "msrp": 99.99,
