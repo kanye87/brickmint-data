@@ -91688,10 +91688,10 @@
           "value": 72.66
         }
       ],
-      "current_best_price": 54.68,
+      "current_best_price": 54.83,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-07T23:04:26.006343Z",
-      "last_updated": "2026-12-07T23:04:26.006350Z",
+      "last_brickwatch_alert": "2026-12-08T09:04:22.083152Z",
+      "last_updated": "2026-12-08T09:04:22.083159Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -91806,6 +91806,11 @@
         {
           "date": "2026-12-07",
           "price": 54.68,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 54.83,
           "shop": "Brickwatch"
         }
       ],
