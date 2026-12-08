@@ -53189,7 +53189,7 @@
           "value": 120.0
         }
       ],
-      "prev_buy_score": 42,
+      "prev_buy_score": 48,
       "purchase_price": 80.0,
       "sell_roi_score": 28,
       "sell_trend_score": 6,
@@ -58677,7 +58677,7 @@
           "shop": "Pepper.com"
         }
       ],
-      "prev_buy_score": 38,
+      "prev_buy_score": 50,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-the-mandalorians-n-1-starfighter-75442-431257"
     },
@@ -63070,7 +63070,7 @@
         }
       ],
       "minifig_list": [],
-      "prev_buy_score": 37
+      "prev_buy_score": 36
     },
     "76188": {
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
@@ -63835,7 +63835,7 @@
           "image_url": "https://cdn.rebrickable.com/media/sets/fig-011610/105039.jpg"
         }
       ],
-      "prev_buy_score": 41
+      "prev_buy_score": 40
     },
     "76195": {
       "brickset_last_enriched": "2026-05-06T11:44:51Z",
@@ -91811,13 +91811,13 @@
       "name": "Up-Scaled Darth Vader Minifigure",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 35,
-      "roi_score": 7,
+      "price_score": 26,
+      "roi_score": 5,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 65,
+      "buy_score": 54,
       "sell_score": null,
       "prev_buy_score": 65,
       "theme": "Star Wars",
@@ -91857,10 +91857,10 @@
           "value": 99.0
         }
       ],
-      "current_best_price": 52.49,
+      "current_best_price": 69.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-07T01:04:18.048452Z",
-      "last_updated": "2026-12-07T01:04:18.048459Z",
+      "last_brickwatch_alert": "2026-12-08T08:04:17.280746Z",
+      "last_updated": "2026-12-08T08:04:17.280758Z",
       "price_history": [
         {
           "date": "2026-08-31",
@@ -91895,6 +91895,11 @@
         {
           "date": "2026-12-07",
           "price": 52.49,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-08",
+          "price": 69.99,
           "shop": "Brickwatch"
         }
       ],
