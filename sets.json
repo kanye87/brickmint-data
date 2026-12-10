@@ -46865,7 +46865,7 @@
       "availability_score": null,
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
       "buy_score": null,
-      "current_best_price": 94.91,
+      "current_best_price": 95.18,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75343-1.jpg",
       "label": "persoonlijk",
@@ -47064,11 +47064,16 @@
           "date": "2026-12-07",
           "price": 94.91,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 95.18,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
-      "last_brickwatch_alert": "2026-12-07T14:34:21.909993Z",
-      "last_updated": "2026-12-07T14:34:21.910004Z",
+      "last_brickwatch_alert": "2026-12-10T01:04:19.497387Z",
+      "last_updated": "2026-12-10T01:04:19.497391Z",
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:38:25+00:00",
@@ -50567,7 +50572,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 32,
+      "prev_buy_score": 46,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75377": {
@@ -64847,7 +64852,7 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-13T08:36:23Z",
       "buy_score": 25,
-      "current_best_price": 773.4,
+      "current_best_price": 769.54,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76210-1.jpg",
       "label": "investering",
@@ -64988,10 +64993,15 @@
           "date": "2026-12-09",
           "price": 773.4,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 769.54,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-12-09T01:34:17.550987Z",
-      "last_updated": "2026-12-09T01:34:17.550997Z",
+      "last_brickwatch_alert": "2026-12-10T01:04:19.497161Z",
+      "last_updated": "2026-12-10T01:04:19.497169Z",
       "minifig_list": [
         {
           "id": "fig-013192",
