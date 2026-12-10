@@ -88528,10 +88528,10 @@
       "rating": 4.0,
       "brickset_last_enriched": "2026-08-18T06:29:08Z",
       "subtheme": "Miscellaneous",
-      "current_best_price": 79.99,
+      "current_best_price": 74.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-01T05:34:16.324547Z",
-      "last_updated": "2026-12-01T05:34:16.324550Z",
+      "last_brickwatch_alert": "2026-12-10T04:34:15.829952Z",
+      "last_updated": "2026-12-10T04:34:15.829962Z",
       "price_history": [
         {
           "date": "2026-08-18",
@@ -88667,6 +88667,11 @@
           "date": "2026-12-01",
           "price": 79.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 74.99,
+          "shop": "Brickwatch"
         }
       ],
       "status": "watchlist",
@@ -88692,13 +88697,13 @@
           "value": 75.41
         }
       ],
-      "price_score": 29,
-      "roi_score": 0,
+      "price_score": 33,
+      "roi_score": 1,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 40,
+      "buy_score": 45,
       "prev_buy_score": 40,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-icons-racefiets-11380-voor-6499-met-kortingsvoucher-427955"
@@ -91726,7 +91731,7 @@
       "score_quality": "full",
       "buy_score": 49,
       "sell_score": null,
-      "prev_buy_score": 47,
+      "prev_buy_score": 49,
       "theme": "Super Mario",
       "year": 2026,
       "msrp": 169.99,
