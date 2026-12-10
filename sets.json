@@ -44753,7 +44753,7 @@
       "sell_trend_score": 0,
       "sell_age_score": 3,
       "sell_liquidity_score": 3,
-      "prev_buy_score": 8,
+      "prev_buy_score": 14,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75326": {
@@ -92369,13 +92369,13 @@
       "name": "Up-Scaled Darth Vader Minifigure",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 35,
-      "roi_score": 7,
+      "price_score": 26,
+      "roi_score": 5,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 65,
+      "buy_score": 54,
       "sell_score": null,
       "prev_buy_score": 65,
       "theme": "Star Wars",
@@ -92415,10 +92415,10 @@
           "value": 99.0
         }
       ],
-      "current_best_price": 52.49,
-      "current_best_shop": "LEGO Store",
-      "last_brickwatch_alert": "2026-12-08T22:04:18.487568Z",
-      "last_updated": "2026-12-09T04:30:32.775616Z",
+      "current_best_price": 69.99,
+      "current_best_shop": "Brickwatch",
+      "last_brickwatch_alert": "2026-12-10T17:04:29.044879Z",
+      "last_updated": "2026-12-10T17:04:29.044890Z",
       "price_history": [
         {
           "date": "2026-08-31",
@@ -92464,6 +92464,11 @@
           "date": "2026-12-09",
           "price": 52.49,
           "shop": "LEGO Store"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 69.99,
+          "shop": "Brickwatch"
         }
       ],
       "price_checked_at": "2026-12-04T13:48:51Z",
