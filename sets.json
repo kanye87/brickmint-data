@@ -92170,13 +92170,13 @@
       "name": "Imperial Remnant AT-RT Driver Helmet",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 19,
+      "price_score": 16,
       "roi_score": 4,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 46,
+      "buy_score": 43,
       "sell_score": null,
       "prev_buy_score": 46,
       "theme": "Star Wars",
@@ -92216,10 +92216,10 @@
           "value": 72.66
         }
       ],
-      "current_best_price": 54.68,
+      "current_best_price": 57.74,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-08T22:34:23.037014Z",
-      "last_updated": "2026-12-08T22:34:23.037025Z",
+      "last_brickwatch_alert": "2026-12-10T11:04:16.613360Z",
+      "last_updated": "2026-12-10T11:04:16.613366Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -92339,6 +92339,11 @@
         {
           "date": "2026-12-08",
           "price": 54.68,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 57.74,
           "shop": "Brickwatch"
         }
       ],
@@ -94885,7 +94890,7 @@
       "date_first_available": "2027-01-01",
       "msrp": 79.99,
       "image_url": "https://images.brickset.com/sets/images/75478-1.jpg",
-      "prev_buy_score": null,
+      "prev_buy_score": 25,
       "year": 2027,
       "pieces": 676,
       "retirement_status": "active",
