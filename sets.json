@@ -35876,7 +35876,7 @@
           "value": 143.31
         }
       ],
-      "prev_buy_score": 50,
+      "prev_buy_score": 51,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "72038": {
@@ -58750,9 +58750,9 @@
           "value": 207.31
         }
       ],
-      "current_best_price": 142.49,
-      "last_brickwatch_alert": "2026-12-08T21:04:20.688411Z",
-      "last_updated": "2026-12-08T21:04:20.688422Z",
+      "current_best_price": 141.99,
+      "last_brickwatch_alert": "2026-12-10T05:34:18.542240Z",
+      "last_updated": "2026-12-10T05:34:18.542247Z",
       "price_history": [
         {
           "date": "2026-08-01",
@@ -58812,6 +58812,11 @@
         {
           "date": "2026-12-08",
           "price": 142.49,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 141.99,
           "shop": "Brickwatch"
         }
       ],
@@ -91947,7 +91952,7 @@
       "score_quality": "full",
       "buy_score": 56,
       "sell_score": null,
-      "prev_buy_score": 54,
+      "prev_buy_score": 56,
       "theme": "Pokémon",
       "year": 2026,
       "msrp": 259.99,
