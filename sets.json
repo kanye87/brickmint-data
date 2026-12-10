@@ -35521,8 +35521,8 @@
     "72037": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 50,
-      "current_best_price": 119.0,
+      "buy_score": 51,
+      "current_best_price": 117.57,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72037-1.jpg",
       "label": "investering",
@@ -35531,7 +35531,7 @@
       "name": "Mario Kart - Mario & Standard Kart",
       "owned_by": 3129,
       "pieces": 1972,
-      "price_score": 21,
+      "price_score": 22,
       "rating": 4.4,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -35545,8 +35545,8 @@
       "urgency_score": 8,
       "wanted_by": 1412,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-09T09:04:21.461787Z",
-      "last_updated": "2026-12-09T09:04:21.461793Z",
+      "last_brickwatch_alert": "2026-12-10T05:04:15.056589Z",
+      "last_updated": "2026-12-10T05:04:15.056594Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -35837,6 +35837,11 @@
         {
           "date": "2026-12-09",
           "price": 119.0,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 117.57,
           "shop": "Brickwatch"
         }
       ],
@@ -78962,7 +78967,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:27Z",
       "buy_score": 73,
-      "current_best_price": 15.99,
+      "current_best_price": 15.69,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/77244-1.jpg",
       "label": "persoonlijk",
@@ -79082,6 +79087,11 @@
           "date": "2026-12-04",
           "price": 15.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 15.69,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -79097,8 +79107,8 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017816111",
-      "last_brickwatch_alert": "2026-12-02T05:04:18.953650Z",
-      "last_updated": "2026-12-04T13:48:51Z",
+      "last_brickwatch_alert": "2026-12-10T05:04:15.056672Z",
+      "last_updated": "2026-12-10T05:04:15.056676Z",
       "market_value": 52.55,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-14T12:47:24.716322+00:00",
@@ -88704,7 +88714,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 45,
-      "prev_buy_score": 40,
+      "prev_buy_score": 45,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-icons-racefiets-11380-voor-6499-met-kortingsvoucher-427955"
     },
@@ -91929,13 +91939,13 @@
       "name": "Iconic Trainer Moments Poké Ball",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 27,
+      "price_score": 29,
       "roi_score": 4,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 54,
+      "buy_score": 56,
       "sell_score": null,
       "prev_buy_score": 54,
       "theme": "Pokémon",
@@ -91973,10 +91983,10 @@
           "value": 236.44
         }
       ],
-      "current_best_price": 178.95,
+      "current_best_price": 174.9,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-06T06:34:15.583454Z",
-      "last_updated": "2026-12-06T06:34:15.583463Z",
+      "last_brickwatch_alert": "2026-12-10T05:04:15.056442Z",
+      "last_updated": "2026-12-10T05:04:15.056451Z",
       "price_history": [
         {
           "date": "2026-09-23",
@@ -92086,6 +92096,11 @@
         {
           "date": "2026-12-06",
           "price": 178.95,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 174.9,
           "shop": "Brickwatch"
         }
       ],
