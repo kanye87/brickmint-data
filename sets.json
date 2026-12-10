@@ -44592,7 +44592,7 @@
     },
     "75325": {
       "brickset_last_enriched": "2026-05-03T07:39:40Z",
-      "current_best_price": 59.95,
+      "current_best_price": 55.99,
       "current_best_shop": "Brickwatch",
       "date_first_available": "2022-02-17",
       "ean": "5702017155517",
@@ -44625,15 +44625,15 @@
       "wanted_by": 3558,
       "year": 2022,
       "subtheme": "The Book of Boba Fett",
-      "price_score": 7,
-      "roi_score": 1,
+      "price_score": 12,
+      "roi_score": 2,
       "urgency_score": 0,
       "scarcity_score": 0,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 8,
-      "last_brickwatch_alert": "2026-12-07T12:34:18.156802Z",
-      "last_updated": "2026-12-07T12:34:18.156806Z",
+      "buy_score": 14,
+      "last_brickwatch_alert": "2026-12-10T16:04:19.000582Z",
+      "last_updated": "2026-12-10T16:04:19.000593Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -44693,6 +44693,11 @@
         {
           "date": "2026-12-07",
           "price": 59.95,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 55.99,
           "shop": "Brickwatch"
         }
       ],
