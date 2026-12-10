@@ -50094,7 +50094,7 @@
           "value": 35.38
         }
       ],
-      "prev_buy_score": 61,
+      "prev_buy_score": 58,
       "purchase_price": 17.99,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
@@ -52274,8 +52274,8 @@
     "75391": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 13,
-      "current_best_price": 12.99,
+      "buy_score": 12,
+      "current_best_price": 14.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75391-1.jpg",
       "label": "investering",
@@ -52289,7 +52289,7 @@
       "rating": 4.0,
       "retirement_date": "2026-07-31",
       "retirement_status": "retiring",
-      "roi_score": 5,
+      "roi_score": 4,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -52418,10 +52418,15 @@
           "date": "2026-11-27",
           "price": 12.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 14.99,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-11-27T03:34:20.770522Z",
-      "last_updated": "2026-11-27T03:34:20.770535Z",
+      "last_brickwatch_alert": "2026-12-10T08:34:17.273407Z",
+      "last_updated": "2026-12-10T08:34:17.273416Z",
       "expected_retirement": "2026-07",
       "date_first_available": "2024-05-03",
       "lego_availability": "Retail",
