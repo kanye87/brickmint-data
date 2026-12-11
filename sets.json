@@ -54718,20 +54718,20 @@
     "75409": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 40,
-      "current_best_price": 253.47,
+      "buy_score": 34,
+      "current_best_price": 274.33,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75409-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-11T12:04:20.059933Z",
-      "last_updated": "2026-12-11T12:04:20.059941Z",
+      "last_brickwatch_alert": "2026-12-11T16:34:23.402944Z",
+      "last_updated": "2026-12-11T16:34:23.402954Z",
       "lowest_price_ever": null,
       "minifigs": 2,
       "msrp": 299.99,
       "name": "Jango Fett's Starship",
       "owned_by": 5306,
       "pieces": 2970,
-      "price_score": 14,
+      "price_score": 8,
       "rating": 4.5,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -55148,7 +55148,7 @@
         },
         {
           "date": "2026-12-11",
-          "price": 253.47,
+          "price": 274.33,
           "shop": "Brickwatch"
         }
       ],
@@ -55178,7 +55178,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75409-star-wars-jango-fetts-firespray-class-ruimteschip-laagste-prijs-ooit-at-bol-415918",
-      "prev_buy_score": 34,
+      "prev_buy_score": 40,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75410": {
