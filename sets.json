@@ -94255,9 +94255,9 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 83.99,
+      "current_best_price": 74.2,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-28T04:04:20.221073Z",
+      "last_updated": "2026-12-12T00:34:16.746903Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -94268,16 +94268,21 @@
           "date": "2026-11-28",
           "price": 83.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 74.2,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 14,
+      "price_score": 23,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "last_brickwatch_alert": "2026-11-28T04:04:20.221063Z"
+      "last_brickwatch_alert": "2026-12-12T00:34:16.746897Z"
     },
     "42701": {
       "name": "Koala Habitat & Care Centre",
