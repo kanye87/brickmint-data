@@ -23726,7 +23726,7 @@
       "current_best_price": 107.99,
       "current_best_shop": "Brickwatch",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/flitsdeal-tm-1900-lego-42214-technic-lamborghini-revuelto-supersportwagen-at-bol-429231",
-      "last_updated": "2026-11-30T05:04:13.377994Z",
+      "last_updated": "2026-12-12T05:04:16.720917Z",
       "price_history": [
         {
           "date": "2026-06-23",
@@ -23764,7 +23764,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-11-30T05:04:13.377984Z",
+      "last_brickwatch_alert": "2026-12-12T05:04:16.720907Z",
       "prev_buy_score": null
     },
     "42215": {
@@ -35529,8 +35529,8 @@
     "72037": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 51,
-      "current_best_price": 117.57,
+      "buy_score": 50,
+      "current_best_price": 118.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72037-1.jpg",
       "label": "investering",
@@ -35539,7 +35539,7 @@
       "name": "Mario Kart - Mario & Standard Kart",
       "owned_by": 3129,
       "pieces": 1972,
-      "price_score": 22,
+      "price_score": 21,
       "rating": 4.4,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -35553,8 +35553,8 @@
       "urgency_score": 8,
       "wanted_by": 1412,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-10T05:04:15.056589Z",
-      "last_updated": "2026-12-10T05:04:15.056594Z",
+      "last_brickwatch_alert": "2026-12-12T05:04:16.721137Z",
+      "last_updated": "2026-12-12T05:04:16.721139Z",
       "subtheme": "Mario Kart",
       "price_history": [
         {
@@ -35850,6 +35850,11 @@
         {
           "date": "2026-12-10",
           "price": 117.57,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 118.9,
           "shop": "Brickwatch"
         }
       ],
@@ -52044,8 +52049,8 @@
     "75389": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 54,
-      "current_best_price": 134.99,
+      "buy_score": 62,
+      "current_best_price": 120.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75389-1.jpg",
       "label": "persoonlijk",
@@ -52055,11 +52060,11 @@
       "name": "The Dark Falcon",
       "owned_by": 8173,
       "pieces": 1579,
-      "price_score": 22,
+      "price_score": 29,
       "rating": 4.3,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 5,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": 28,
@@ -52069,8 +52074,8 @@
       "urgency_score": 20,
       "wanted_by": 3246,
       "year": 2024,
-      "last_brickwatch_alert": "2026-12-08T23:04:20.671264Z",
-      "last_updated": "2026-12-08T23:04:20.671275Z",
+      "last_brickwatch_alert": "2026-12-12T05:04:16.721048Z",
+      "last_updated": "2026-12-12T05:04:16.721050Z",
       "subtheme": "Rebuild the Galaxy",
       "minifig_list": [
         {
@@ -52254,6 +52259,11 @@
         {
           "date": "2026-12-08",
           "price": 134.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 120.99,
           "shop": "Brickwatch"
         }
       ],
@@ -56774,8 +56784,8 @@
     },
     "75428": {
       "brickset_last_enriched": "2026-05-07T08:22:26Z",
-      "current_best_price": 90.99,
-      "current_best_shop": "Amazon.nl",
+      "current_best_price": 103.55,
+      "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75428-1.jpg",
       "label": "investering",
       "lowest_price_ever": null,
@@ -56796,8 +56806,8 @@
       "lego_availability": "Retail",
       "ean": "5702017824598",
       "subtheme": "Episode I",
-      "last_brickwatch_alert": "2026-12-07T05:04:16.558200Z",
-      "last_updated": "2026-12-07T18:01:36.283098Z",
+      "last_brickwatch_alert": "2026-12-12T05:04:16.721097Z",
+      "last_updated": "2026-12-12T05:04:16.721099Z",
       "minifig_list": [
         {
           "id": "fig-003512",
@@ -56806,13 +56816,13 @@
           "value": null
         }
       ],
-      "price_score": 26,
-      "roi_score": 5,
+      "price_score": 18,
+      "roi_score": 4,
       "urgency_score": 20,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 66,
+      "buy_score": 57,
       "price_history": [
         {
           "date": "2026-05-14",
@@ -56908,6 +56918,11 @@
           "date": "2026-12-07",
           "price": 90.99,
           "shop": "Amazon.nl"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 103.55,
+          "shop": "Brickwatch"
         }
       ],
       "prev_buy_score": 66,
