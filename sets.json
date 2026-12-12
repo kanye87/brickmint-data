@@ -64914,7 +64914,7 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-13T08:36:23Z",
       "buy_score": 25,
-      "current_best_price": 765.69,
+      "current_best_price": 761.86,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76210-1.jpg",
       "label": "investering",
@@ -65065,10 +65065,15 @@
           "date": "2026-12-11",
           "price": 765.69,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 761.86,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-12-11T01:34:18.374451Z",
-      "last_updated": "2026-12-11T01:34:18.374464Z",
+      "last_brickwatch_alert": "2026-12-12T02:04:18.603335Z",
+      "last_updated": "2026-12-12T02:04:18.603344Z",
       "minifig_list": [
         {
           "id": "fig-013192",
