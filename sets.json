@@ -35889,7 +35889,7 @@
           "value": 143.31
         }
       ],
-      "prev_buy_score": 51,
+      "prev_buy_score": 50,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "72038": {
@@ -52296,7 +52296,7 @@
           "value": 181.57
         }
       ],
-      "prev_buy_score": 54,
+      "prev_buy_score": 62,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "status_source": "app",
       "status_changed_by_user_at": "2026-11-26T20:43:59+00:00",
@@ -53358,8 +53358,8 @@
     "75399": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 64,
-      "current_best_price": 46.78,
+      "buy_score": 54,
+      "current_best_price": 53.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75399-1.jpg",
       "label": "investering",
@@ -53369,11 +53369,11 @@
       "name": "Rebel U-wing Starfighter",
       "owned_by": 5744,
       "pieces": 594,
-      "price_score": 25,
+      "price_score": 17,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 2,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -53383,8 +53383,8 @@
       "urgency_score": 20,
       "wanted_by": 2239,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-04T05:04:17.614431Z",
-      "last_updated": "2026-12-04T05:04:17.614432Z",
+      "last_brickwatch_alert": "2026-12-12T05:34:14.977230Z",
+      "last_updated": "2026-12-12T05:34:14.977237Z",
       "subtheme": "Andor",
       "minifig_list": [
         {
@@ -53576,6 +53576,11 @@
         {
           "date": "2026-12-04",
           "price": 46.78,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 53.9,
           "shop": "Brickwatch"
         }
       ],
@@ -56925,7 +56930,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 66,
+      "prev_buy_score": 57,
       "status": "watchlist",
       "market_value": 138.62,
       "market_value_source": "ebay",
