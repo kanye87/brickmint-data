@@ -94884,23 +94884,29 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 58.95,
+      "current_best_price": 51.93,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-23T13:38:01Z",
+      "last_updated": "2026-12-12T01:04:21.413292Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 58.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-12",
+          "price": 51.93,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 14,
+      "price_score": 23,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": null,
-      "buy_score": null
+      "buy_score": null,
+      "last_brickwatch_alert": "2026-12-12T01:04:21.413284Z"
     },
     "75467": {
       "name": "A New Hope Movie Poster",
