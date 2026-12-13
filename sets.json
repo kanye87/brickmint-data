@@ -57650,24 +57650,24 @@
     "75435": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 59,
-      "current_best_price": 109.99,
+      "buy_score": 65,
+      "current_best_price": 99.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75435-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-07T12:34:18.156658Z",
-      "last_updated": "2026-12-07T12:34:18.156663Z",
+      "last_brickwatch_alert": "2026-12-13T16:34:26.955324Z",
+      "last_updated": "2026-12-13T16:34:26.955332Z",
       "lowest_price_ever": 79.99,
       "minifigs": 12,
       "msrp": 149.99,
       "name": "Battle of Felucia Separatist MTT",
       "owned_by": 3092,
       "pieces": 976,
-      "price_score": 20,
+      "price_score": 25,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 5,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -57909,6 +57909,11 @@
         {
           "date": "2026-12-07",
           "price": 109.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-13",
+          "price": 99.99,
           "shop": "Brickwatch"
         }
       ],
