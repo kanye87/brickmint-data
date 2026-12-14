@@ -23498,7 +23498,7 @@
           "value": 161.68
         }
       ],
-      "prev_buy_score": 43,
+      "prev_buy_score": 37,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-technic-ferrari-sf-24-f1-auto-42207-428289"
     },
@@ -92622,10 +92622,10 @@
           "value": 99.0
         }
       ],
-      "current_best_price": 69.99,
+      "current_best_price": 69.74,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-10T17:04:29.044879Z",
-      "last_updated": "2026-12-10T17:04:29.044890Z",
+      "last_brickwatch_alert": "2026-12-14T23:34:17.025197Z",
+      "last_updated": "2026-12-14T23:34:17.025204Z",
       "price_history": [
         {
           "date": "2026-08-31",
@@ -92675,6 +92675,11 @@
         {
           "date": "2026-12-10",
           "price": 69.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-14",
+          "price": 69.74,
           "shop": "Brickwatch"
         }
       ],
