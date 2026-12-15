@@ -25232,20 +25232,20 @@
     "43019": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 45,
+      "buy_score": 51,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/43019-1.jpg",
       "label": "investering",
-      "lowest_price_ever": 67.49,
+      "lowest_price_ever": 65.0,
       "msrp": 119.99,
       "name": "Football",
       "owned_by": 254,
       "pieces": 1498,
-      "price_score": 30,
+      "price_score": 35,
       "rating": 0.0,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 5,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -25256,9 +25256,9 @@
       "wanted_by": 340,
       "year": 2026,
       "subtheme": "Football",
-      "current_best_price": 74.99,
-      "last_brickwatch_alert": "2026-11-24T10:04:17.175894Z",
-      "last_updated": "2026-11-24T10:04:17.175903Z",
+      "current_best_price": 65.0,
+      "last_brickwatch_alert": "2026-12-15T07:04:16.589361Z",
+      "last_updated": "2026-12-15T07:04:16.589373Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -25378,6 +25378,11 @@
         {
           "date": "2026-11-24",
           "price": 74.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 65.0,
           "shop": "Brickwatch"
         }
       ],
