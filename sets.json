@@ -4396,7 +4396,7 @@
       "sell_trend_score": 0,
       "sell_age_score": 0,
       "sell_liquidity_score": 8,
-      "prev_buy_score": 52,
+      "prev_buy_score": 54,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "10355": {
@@ -5462,7 +5462,7 @@
           "value": 62.3
         }
       ],
-      "prev_buy_score": 32,
+      "prev_buy_score": 30,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "10497": {
@@ -6829,7 +6829,7 @@
       "availability_score": null,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
       "buy_score": null,
-      "current_best_price": 183.14,
+      "current_best_price": 182.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/21063-1.jpg",
       "label": "investering",
@@ -6853,8 +6853,8 @@
       "wanted_by": 2314,
       "year": 2025,
       "subtheme": "Landmark Series",
-      "last_brickwatch_alert": "2026-12-07T13:04:17.361266Z",
-      "last_updated": "2026-12-07T13:04:17.361272Z",
+      "last_brickwatch_alert": "2026-12-15T00:34:17.371580Z",
+      "last_updated": "2026-12-15T00:34:17.371587Z",
       "expected_retirement": "2028-12",
       "date_first_available": "2025-07-01",
       "lego_availability": "Retail",
@@ -7023,6 +7023,11 @@
         {
           "date": "2026-12-07",
           "price": 183.14,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 182.99,
           "shop": "Brickwatch"
         }
       ],
@@ -53454,8 +53459,8 @@
     "75399": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 60,
-      "current_best_price": 48.99,
+      "buy_score": 62,
+      "current_best_price": 48.07,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75399-1.jpg",
       "label": "investering",
@@ -53465,11 +53470,11 @@
       "name": "Rebel U-wing Starfighter",
       "owned_by": 5744,
       "pieces": 594,
-      "price_score": 22,
+      "price_score": 23,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 3,
+      "roi_score": 4,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -53479,8 +53484,8 @@
       "urgency_score": 20,
       "wanted_by": 2239,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-14T05:04:17.425200Z",
-      "last_updated": "2026-12-14T05:04:17.425207Z",
+      "last_brickwatch_alert": "2026-12-15T00:34:17.371786Z",
+      "last_updated": "2026-12-15T00:34:17.371791Z",
       "subtheme": "Andor",
       "minifig_list": [
         {
@@ -53682,6 +53687,11 @@
         {
           "date": "2026-12-14",
           "price": 48.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 48.07,
           "shop": "Brickwatch"
         }
       ],
