@@ -58084,7 +58084,7 @@
           "value": 151.62
         }
       ],
-      "prev_buy_score": 65,
+      "prev_buy_score": 59,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-12-04T13:48:51Z",
@@ -67813,7 +67813,7 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 45,
-      "current_best_price": 299.95,
+      "current_best_price": 299.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76300-1.jpg",
       "label": "investering",
@@ -68118,6 +68118,11 @@
           "date": "2026-11-27",
           "price": 299.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 299.99,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -68246,8 +68251,8 @@
       "lego_availability": "LEGO exclusive",
       "ean": "5702017824192",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-batman-76300-arkham-asylum-428723",
-      "last_updated": "2026-11-27T01:04:19.636208Z",
-      "last_brickwatch_alert": "2026-11-27T01:04:19.636199Z",
+      "last_updated": "2026-12-15T15:34:21.362698Z",
+      "last_brickwatch_alert": "2026-12-15T15:34:21.362689Z",
       "market_value": 300.0,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-11-14T12:47:24.716322+00:00",
