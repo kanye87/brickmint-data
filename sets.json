@@ -53724,7 +53724,7 @@
           "value": 60.09
         }
       ],
-      "prev_buy_score": 60,
+      "prev_buy_score": 62,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75400": {
@@ -92669,10 +92669,10 @@
           "value": 99.0
         }
       ],
-      "current_best_price": 69.74,
+      "current_best_price": 69.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-14T23:34:17.025197Z",
-      "last_updated": "2026-12-14T23:34:17.025204Z",
+      "last_brickwatch_alert": "2026-12-15T01:34:17.193549Z",
+      "last_updated": "2026-12-15T01:34:17.193560Z",
       "price_history": [
         {
           "date": "2026-08-31",
@@ -92727,6 +92727,11 @@
         {
           "date": "2026-12-14",
           "price": 69.74,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-15",
+          "price": 69.99,
           "shop": "Brickwatch"
         }
       ],
@@ -97273,6 +97278,76 @@
       "brickset_last_enriched": "2026-12-08T06:36:15Z",
       "sell_score": null,
       "subtheme": "3 in 1"
+    },
+    "11394": {
+      "name": "French Bulldog Puppy",
+      "theme": "Icons",
+      "date_first_available": "2027-01-01",
+      "msrp": 129.99,
+      "image_url": "https://images.brickset.com/sets/images/11394-1.jpg",
+      "prev_buy_score": null
+    },
+    "31222": {
+      "name": "Vincent van Gogh - Almond Blossom",
+      "theme": "Art",
+      "date_first_available": "2027-01-01",
+      "msrp": 219.99,
+      "image_url": "https://images.brickset.com/sets/images/31222-1.jpg",
+      "prev_buy_score": null
+    },
+    "40904": {
+      "name": "Festive Gingerbread Lantern",
+      "theme": "Creator",
+      "date_first_available": "2026-12-09",
+      "image_url": "https://images.brickset.com/sets/images/40904-1.jpg",
+      "prev_buy_score": null
+    },
+    "42243": {
+      "name": "Grapple Skidder",
+      "theme": "Technic",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/42243-1.jpg",
+      "prev_buy_score": null
+    },
+    "43057": {
+      "name": "F1 Race Week Calendar 2027",
+      "theme": "Editions",
+      "date_first_available": "2027-01-01",
+      "msrp": 89.99,
+      "image_url": "https://images.brickset.com/sets/images/43057-1.jpg",
+      "prev_buy_score": null
+    },
+    "67002": {
+      "name": "Scarlet Spider Mech vs. Lasher",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2027-01-01",
+      "msrp": 14.99,
+      "image_url": "https://images.brickset.com/sets/images/67002-1.jpg",
+      "prev_buy_score": null
+    },
+    "67021": {
+      "name": "Doctor Doom Collector's Edition",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2027-03-01",
+      "msrp": 149.99,
+      "image_url": "https://images.brickset.com/sets/images/67021-1.jpg",
+      "prev_buy_score": null
+    },
+    "67022": {
+      "name": "Spider-Man 3 Logo",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2027-01-01",
+      "msrp": 54.99,
+      "image_url": "https://images.brickset.com/sets/images/67022-1.jpg",
+      "prev_buy_score": null
+    },
+    "71054": {
+      "name": "LEGO Minifigures - Series 30 {Random pack}",
+      "theme": "Collectable Minifigures",
+      "date_first_available": "2026-12-03",
+      "msrp": 3.99,
+      "image_url": "https://images.brickset.com/sets/images/71054-0.jpg",
+      "prev_buy_score": null
     }
   }
 }
