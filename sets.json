@@ -51457,7 +51457,7 @@
       "availability_score": null,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
       "buy_score": null,
-      "current_best_price": 66.62,
+      "current_best_price": 65.36,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75383-1.jpg",
       "label": "investering",
@@ -51705,6 +51705,11 @@
           "date": "2026-12-15",
           "price": 66.62,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-16",
+          "price": 65.36,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -51741,8 +51746,8 @@
       "date_first_available": "2024-04-02",
       "lego_availability": "Retail",
       "ean": "5702017600277",
-      "last_brickwatch_alert": "2026-12-15T18:34:14.819494Z",
-      "last_updated": "2026-12-15T18:34:14.819504Z",
+      "last_brickwatch_alert": "2026-12-16T14:34:20.833260Z",
+      "last_updated": "2026-12-16T14:34:20.833268Z",
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:39:57+00:00",
@@ -70345,7 +70350,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-marvel-iron-man-mark-3-verzameleditie-76344-428740",
-      "prev_buy_score": 44,
+      "prev_buy_score": 47,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "76346": {
