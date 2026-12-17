@@ -11061,13 +11061,18 @@
       "retirement_date_source": "brickset_exitDate",
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:45:56+00:00",
-      "current_best_price": 3.75,
-      "last_brickwatch_alert": "2026-11-21T16:04:16.777368Z",
-      "last_updated": "2026-11-21T16:04:16.777375Z",
+      "current_best_price": 3.5,
+      "last_brickwatch_alert": "2026-12-17T00:04:32.046835Z",
+      "last_updated": "2026-12-17T00:04:32.046842Z",
       "price_history": [
         {
           "date": "2026-11-21",
           "price": 3.75,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-17",
+          "price": 3.5,
           "shop": "Brickwatch"
         }
       ],
@@ -24315,7 +24320,7 @@
           "value": 30.81
         }
       ],
-      "prev_buy_score": 50,
+      "prev_buy_score": 49,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "43012": {
@@ -24473,7 +24478,7 @@
           "value": 32.84
         }
       ],
-      "prev_buy_score": 48,
+      "prev_buy_score": 49,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "43013": {
@@ -25119,7 +25124,7 @@
           "value": 75.1
         }
       ],
-      "prev_buy_score": 54,
+      "prev_buy_score": 55,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "43016": {
@@ -25298,7 +25303,7 @@
           "value": 68.6
         }
       ],
-      "prev_buy_score": 44,
+      "prev_buy_score": 45,
       "price_checked_at": "2026-11-25T13:29:05Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-voetballegendes-cristiano-ronaldo-427639"
     },
@@ -25493,7 +25498,7 @@
           "value": 119.91
         }
       ],
-      "prev_buy_score": 51,
+      "prev_buy_score": 52,
       "purchase_price": 79.0,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
