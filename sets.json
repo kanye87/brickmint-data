@@ -47059,7 +47059,7 @@
       "availability_score": null,
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
       "buy_score": null,
-      "current_best_price": 94.91,
+      "current_best_price": 84.55,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75343-1.jpg",
       "label": "persoonlijk",
@@ -47273,11 +47273,16 @@
           "date": "2026-12-16",
           "price": 94.91,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-17",
+          "price": 84.55,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [],
-      "last_brickwatch_alert": "2026-12-16T17:34:16.073214Z",
-      "last_updated": "2026-12-16T17:34:16.073222Z",
+      "last_brickwatch_alert": "2026-12-17T01:34:18.971226Z",
+      "last_updated": "2026-12-17T01:34:18.971235Z",
       "prev_buy_score": null,
       "status_source": "app",
       "status_changed_by_user_at": "2026-08-28T13:38:25+00:00",
