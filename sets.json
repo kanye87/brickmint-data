@@ -54921,7 +54921,7 @@
       "sell_trend_score": 0,
       "sell_age_score": 0,
       "sell_liquidity_score": 3,
-      "prev_buy_score": 46,
+      "prev_buy_score": 45,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "75408": {
@@ -55055,7 +55055,7 @@
           "value": 63.45
         }
       ],
-      "prev_buy_score": 50,
+      "prev_buy_score": 51,
       "purchase_price": 47,
       "sell_roi_score": 23,
       "sell_trend_score": 1,
@@ -56462,7 +56462,7 @@
           "value": 74.81
         }
       ],
-      "prev_buy_score": 48,
+      "prev_buy_score": 50,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75417": {
@@ -95429,9 +95429,9 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 51.93,
+      "current_best_price": 58.95,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-12-12T01:04:21.413292Z",
+      "last_updated": "2026-12-18T12:34:20.817025Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -95442,16 +95442,21 @@
           "date": "2026-12-12",
           "price": 51.93,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 58.95,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 23,
+      "price_score": 14,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "last_brickwatch_alert": "2026-12-12T01:04:21.413284Z"
+      "last_brickwatch_alert": "2026-12-18T12:34:20.817016Z"
     },
     "75467": {
       "name": "A New Hope Movie Poster",
