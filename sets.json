@@ -50123,7 +50123,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
       "buy_score": 57,
-      "current_best_price": 20.99,
+      "current_best_price": 20.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75372-1.jpg",
       "label": "investering",
@@ -50330,14 +50330,19 @@
           "date": "2026-12-10",
           "price": 20.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 20.95,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2026-12",
       "date_first_available": "2023-12-06",
       "lego_availability": "Retail",
       "ean": "5702017584317",
-      "last_brickwatch_alert": "2026-12-10T07:34:17.697678Z",
-      "last_updated": "2026-12-10T07:34:17.697688Z",
+      "last_brickwatch_alert": "2026-12-18T18:04:25.305877Z",
+      "last_updated": "2026-12-18T18:04:25.305885Z",
       "market_value": 29.98,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-17T18:46:41.162605+00:00",
@@ -57687,7 +57692,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-wicket-the-ewok-75430-412962",
-      "prev_buy_score": 60,
+      "prev_buy_score": 61,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75431": {
@@ -57886,7 +57891,7 @@
           "value": 46.82
         }
       ],
-      "prev_buy_score": 60,
+      "prev_buy_score": 63,
       "purchase_price": 22.0,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
@@ -58354,7 +58359,7 @@
           "value": 177.9
         }
       ],
-      "prev_buy_score": 65,
+      "prev_buy_score": 66,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-12-04T13:48:51Z",
@@ -58549,7 +58554,7 @@
           "value": 38.2
         }
       ],
-      "prev_buy_score": 60,
+      "prev_buy_score": 61,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "75439": {
@@ -58812,7 +58817,7 @@
           "value": 42.48
         }
       ],
-      "prev_buy_score": 58,
+      "prev_buy_score": 57,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "75440": {
@@ -58987,7 +58992,7 @@
           "value": 70.97
         }
       ],
-      "prev_buy_score": 65,
+      "prev_buy_score": 66,
       "purchase_price": 42,
       "sell_roi_score": 32,
       "sell_trend_score": 0,
