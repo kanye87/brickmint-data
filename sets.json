@@ -5329,8 +5329,8 @@
     "10375": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
-      "buy_score": 30,
-      "current_best_price": 57.99,
+      "buy_score": 26,
+      "current_best_price": 59.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/10375-1.jpg",
       "label": "investering",
@@ -5339,11 +5339,11 @@
       "name": "How to Train Your Dragon: Toothless",
       "owned_by": 1230,
       "pieces": 784,
-      "price_score": 15,
+      "price_score": 12,
       "rating": 3.9,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
-      "roi_score": 2,
+      "roi_score": 1,
       "scarcity_score": 0,
       "score_quality": "full",
       "sell_score": null,
@@ -5353,8 +5353,8 @@
       "urgency_score": 3,
       "wanted_by": 1249,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-07T04:04:19.759177Z",
-      "last_updated": "2026-12-07T04:04:19.759184Z",
+      "last_brickwatch_alert": "2026-12-18T11:34:22.826758Z",
+      "last_updated": "2026-12-18T11:34:22.826768Z",
       "subtheme": "How to Train Your Dragon",
       "minifig_list": [],
       "expected_retirement": "2028-12",
@@ -5435,6 +5435,11 @@
         {
           "date": "2026-12-07",
           "price": 57.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-18",
+          "price": 59.99,
           "shop": "Brickwatch"
         }
       ],
@@ -58300,7 +58305,7 @@
           "value": 151.62
         }
       ],
-      "prev_buy_score": 59,
+      "prev_buy_score": 65,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-12-04T13:48:51Z",
