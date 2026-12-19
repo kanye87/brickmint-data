@@ -92824,13 +92824,13 @@
       "name": "Imperial Remnant AT-RT Driver Helmet",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 16,
-      "roi_score": 4,
+      "price_score": 13,
+      "roi_score": 3,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 43,
+      "buy_score": 39,
       "sell_score": null,
       "prev_buy_score": 43,
       "theme": "Star Wars",
@@ -92870,10 +92870,10 @@
           "value": 72.66
         }
       ],
-      "current_best_price": 57.74,
+      "current_best_price": 59.81,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-16T21:34:18.672278Z",
-      "last_updated": "2026-12-16T21:34:18.672285Z",
+      "last_brickwatch_alert": "2026-12-19T09:34:22.521755Z",
+      "last_updated": "2026-12-19T09:34:22.521765Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -93003,6 +93003,11 @@
         {
           "date": "2026-12-16",
           "price": 57.74,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-19",
+          "price": 59.81,
           "shop": "Brickwatch"
         }
       ],
