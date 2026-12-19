@@ -56345,8 +56345,8 @@
     "75416": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 50,
-      "current_best_price": 69.63,
+      "buy_score": 43,
+      "current_best_price": 75.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75416-1.jpg",
       "label": "investering",
@@ -56356,11 +56356,11 @@
       "name": "Chopper (C1-10P)",
       "owned_by": 3878,
       "pieces": 1039,
-      "price_score": 32,
+      "price_score": 27,
       "rating": 4.2,
       "retirement_date": "2027-07-31",
       "retirement_status": "active",
-      "roi_score": 2,
+      "roi_score": 0,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -56454,14 +56454,19 @@
           "date": "2026-11-30",
           "price": 69.63,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-19",
+          "price": 75.95,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2027-07",
       "date_first_available": "2025-04-16",
       "lego_availability": "Retail",
       "ean": "5702017817651",
-      "last_brickwatch_alert": "2026-11-30T09:04:15.366558Z",
-      "last_updated": "2026-11-30T14:25:07Z",
+      "last_brickwatch_alert": "2026-12-19T22:04:32.455083Z",
+      "last_updated": "2026-12-19T22:04:32.455091Z",
       "market_value": 74.81,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T11:50:18.528276+00:00",
@@ -81081,7 +81086,7 @@
           "value": 28.77
         }
       ],
-      "prev_buy_score": 82,
+      "prev_buy_score": 84,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "77985": {
@@ -81285,7 +81290,7 @@
           "value": 84.52
         }
       ],
-      "prev_buy_score": 64,
+      "prev_buy_score": 63,
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-jurassic-world-triceratops-77985-eur6199-met-code-38-laagste-prijs-ooit-416256",
       "purchase_price": 61.0,
       "price_checked_at": "2026-11-25T13:29:05Z"
@@ -89494,7 +89499,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 44,
-      "prev_buy_score": 45,
+      "prev_buy_score": 44,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-icons-racefiets-11380-voor-6499-met-kortingsvoucher-427955"
     },
@@ -90677,7 +90682,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 61,
-      "prev_buy_score": 63,
+      "prev_buy_score": 61,
       "purchase_price": 55.0,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
