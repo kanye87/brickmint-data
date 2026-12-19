@@ -53946,7 +53946,7 @@
           "value": 61.56
         }
       ],
-      "prev_buy_score": 62,
+      "prev_buy_score": 61,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75400": {
@@ -95865,10 +95865,10 @@
       "name": "BWT Alpine A526 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.46,
+      "current_best_price": 23.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-04T05:04:17.614590Z",
-      "last_updated": "2026-12-04T05:04:17.614592Z",
+      "last_brickwatch_alert": "2026-12-19T07:04:24.944739Z",
+      "last_updated": "2026-12-19T07:04:24.944747Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -95879,11 +95879,16 @@
           "date": "2026-12-04",
           "price": 23.46,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-19",
+          "price": 23.99,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 19,
+      "price_score": 18,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
