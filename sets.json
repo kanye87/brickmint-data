@@ -96319,10 +96319,10 @@
       "name": "Audi Revolut R26 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.46,
+      "current_best_price": 23.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-04T05:04:17.614539Z",
-      "last_updated": "2026-12-04T05:04:17.614541Z",
+      "last_brickwatch_alert": "2026-12-20T11:04:21.095131Z",
+      "last_updated": "2026-12-20T11:04:21.095139Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -96333,11 +96333,16 @@
           "date": "2026-12-04",
           "price": 23.46,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 23.99,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 19,
+      "price_score": 18,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
