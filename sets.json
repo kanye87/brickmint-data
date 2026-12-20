@@ -90865,7 +90865,7 @@
       "availability_score": 0,
       "score_quality": "full",
       "buy_score": 63,
-      "prev_buy_score": 62,
+      "prev_buy_score": 63,
       "purchase_price": 55.0,
       "price_checked_at": "2026-11-25T13:29:05Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/mclaren-mastercard-f1-team-helm-van-lando-norris-43023-420806"
@@ -92558,7 +92558,7 @@
       "score_quality": "full",
       "buy_score": 48,
       "sell_score": null,
-      "prev_buy_score": 49,
+      "prev_buy_score": 48,
       "theme": "Super Mario",
       "year": 2026,
       "msrp": 169.99,
@@ -92768,7 +92768,7 @@
       "score_quality": "full",
       "buy_score": 59,
       "sell_score": null,
-      "prev_buy_score": 61,
+      "prev_buy_score": 59,
       "theme": "Pokémon",
       "year": 2026,
       "msrp": 259.99,
@@ -92953,7 +92953,7 @@
       "score_quality": "full",
       "buy_score": 40,
       "sell_score": null,
-      "prev_buy_score": 39,
+      "prev_buy_score": 40,
       "theme": "Star Wars",
       "year": 2026,
       "msrp": 69.99,
@@ -96209,10 +96209,10 @@
       "name": "Atlassian Williams FW48 F1 Race Car",
       "status": "watchlist",
       "label": "investering",
-      "current_best_price": 23.46,
+      "current_best_price": 23.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-04T05:04:17.614663Z",
-      "last_updated": "2026-12-04T05:04:17.614664Z",
+      "last_brickwatch_alert": "2026-12-20T12:04:40.011895Z",
+      "last_updated": "2026-12-20T12:04:40.011905Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -96223,11 +96223,16 @@
           "date": "2026-12-04",
           "price": 23.46,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 23.99,
+          "shop": "Brickwatch"
         }
       ],
       "msrp": 29.99,
       "prev_buy_score": null,
-      "price_score": 19,
+      "price_score": 18,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
