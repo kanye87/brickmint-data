@@ -6097,8 +6097,8 @@
     "11373": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
-      "buy_score": 40,
-      "current_best_price": 51.66,
+      "buy_score": 49,
+      "current_best_price": 44.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/11373-1.jpg",
       "label": "persoonlijk",
@@ -6108,12 +6108,12 @@
       "name": "The Lord of the Rings: Sauron's Helmet",
       "owned_by": 1410,
       "pieces": 538,
-      "price_score": 27,
+      "price_score": 35,
       "purchase_price": 48.74,
       "rating": 4.3,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
-      "roi_score": 2,
+      "roi_score": 3,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": 21,
@@ -6124,8 +6124,8 @@
       "wanted_by": 1776,
       "year": 2026,
       "subtheme": "The Lord of the Rings",
-      "last_brickwatch_alert": "2026-12-20T05:04:21.419190Z",
-      "last_updated": "2026-12-20T05:04:21.419192Z",
+      "last_brickwatch_alert": "2026-12-20T23:34:23.338651Z",
+      "last_updated": "2026-12-20T23:34:23.338660Z",
       "expected_retirement": "2028-12",
       "date_first_available": "2026-01-27",
       "lego_availability": "Retail",
@@ -6228,7 +6228,7 @@
         },
         {
           "date": "2026-12-20",
-          "price": 51.66,
+          "price": 44.99,
           "shop": "Brickwatch"
         }
       ],
@@ -37016,8 +37016,8 @@
     "72152": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 63,
-      "current_best_price": 119.99,
+      "buy_score": 64,
+      "current_best_price": 107.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72152-1.jpg",
       "label": "investering",
@@ -37030,7 +37030,7 @@
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
-      "roi_score": 5,
+      "roi_score": 6,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -37040,8 +37040,8 @@
       "urgency_score": 8,
       "wanted_by": 660,
       "year": 2026,
-      "last_brickwatch_alert": "2026-12-18T17:04:23.136076Z",
-      "last_updated": "2026-12-18T17:04:23.136088Z",
+      "last_brickwatch_alert": "2026-12-20T23:34:23.338829Z",
+      "last_updated": "2026-12-20T23:34:23.338832Z",
       "subtheme": "Sculptures",
       "price_history": [
         {
@@ -37197,6 +37197,11 @@
         {
           "date": "2026-12-18",
           "price": 119.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-20",
+          "price": 107.99,
           "shop": "Brickwatch"
         }
       ],
@@ -56516,7 +56521,7 @@
           "value": 74.81
         }
       ],
-      "prev_buy_score": 43,
+      "prev_buy_score": 44,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75417": {
