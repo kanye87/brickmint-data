@@ -56548,7 +56548,7 @@
           "value": 74.81
         }
       ],
-      "prev_buy_score": 44,
+      "prev_buy_score": 50,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75417": {
@@ -90627,10 +90627,10 @@
       "brickset_last_enriched": "2026-08-18T06:29:10Z",
       "subtheme": "Licensed",
       "prev_buy_score": null,
-      "current_best_price": 134.89,
-      "current_best_shop": "Amazon.nl",
+      "current_best_price": 130.0,
+      "current_best_shop": "Brickwatch",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-technic-aston-martin-42240-laagste-prijs-ooit-428269",
-      "last_updated": "2026-11-20T14:41:55.319556Z",
+      "last_updated": "2026-12-21T07:10:26.736279Z",
       "price_history": [
         {
           "date": "2026-09-08",
@@ -90641,8 +90641,14 @@
           "date": "2026-11-20",
           "price": 134.89,
           "shop": "Amazon.nl"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 130.0,
+          "shop": "Brickwatch"
         }
-      ]
+      ],
+      "last_brickwatch_alert": "2026-12-21T07:10:26.736268Z"
     },
     "43017": {
       "name": "McLaren Mastercard F1 Team Oscar Piastri Helmet",
