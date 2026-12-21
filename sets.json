@@ -56387,8 +56387,8 @@
     "75416": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 44,
-      "current_best_price": 75.0,
+      "buy_score": 50,
+      "current_best_price": 69.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75416-1.jpg",
       "label": "investering",
@@ -56398,11 +56398,11 @@
       "name": "Chopper (C1-10P)",
       "owned_by": 3878,
       "pieces": 1039,
-      "price_score": 28,
+      "price_score": 32,
       "rating": 4.2,
       "retirement_date": "2027-07-31",
       "retirement_status": "active",
-      "roi_score": 0,
+      "roi_score": 2,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -56506,14 +56506,19 @@
           "date": "2026-12-20",
           "price": 75.0,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 69.99,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2027-07",
       "date_first_available": "2025-04-16",
       "lego_availability": "Retail",
       "ean": "5702017817651",
-      "last_brickwatch_alert": "2026-12-20T21:34:25.318002Z",
-      "last_updated": "2026-12-20T21:34:25.318011Z",
+      "last_brickwatch_alert": "2026-12-21T06:34:20.410206Z",
+      "last_updated": "2026-12-21T06:34:20.410212Z",
       "market_value": 74.81,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T11:50:18.528276+00:00",
@@ -59839,7 +59844,7 @@
           "value": 68.1
         }
       ],
-      "prev_buy_score": 50,
+      "prev_buy_score": 51,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75682": {
