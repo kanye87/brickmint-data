@@ -23649,7 +23649,18 @@
       "minifig_list": [],
       "prev_buy_score": null,
       "expected_retirement_source": "stonewars_eol",
-      "retirement_date_source": "stonewars_eol"
+      "retirement_date_source": "stonewars_eol",
+      "current_best_price": 39.49,
+      "current_best_shop": "Brickwatch",
+      "last_brickwatch_alert": "2026-12-21T05:04:23.548080Z",
+      "last_updated": "2026-12-21T05:04:23.548082Z",
+      "price_history": [
+        {
+          "date": "2026-12-21",
+          "price": 39.49,
+          "shop": "Brickwatch"
+        }
+      ]
     },
     "42209": {
       "brickset_last_enriched": "2026-05-13T11:57:43Z",
@@ -53727,8 +53738,8 @@
       "urgency_score": 20,
       "wanted_by": 2239,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-20T05:04:21.419141Z",
-      "last_updated": "2026-12-20T05:04:21.419143Z",
+      "last_brickwatch_alert": "2026-12-21T05:04:23.548145Z",
+      "last_updated": "2026-12-21T05:04:23.548147Z",
       "subtheme": "Andor",
       "minifig_list": [
         {
@@ -59400,7 +59411,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 53,
+      "prev_buy_score": 28,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-the-mandalorians-n-1-starfighter-75442-431257"
     },
@@ -59631,8 +59642,8 @@
     "75452": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 50,
-      "current_best_price": 49.99,
+      "buy_score": 51,
+      "current_best_price": 44.7,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75452-1.jpg",
       "label": "investering",
@@ -59646,7 +59657,7 @@
       "rating": 0.0,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
-      "roi_score": 4,
+      "roi_score": 5,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -59777,6 +59788,11 @@
           "date": "2026-12-11",
           "price": 49.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 44.7,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -59792,8 +59808,8 @@
       "date_first_available": "2025-12-02",
       "lego_availability": "Retail",
       "ean": "5702018063095",
-      "last_brickwatch_alert": "2026-12-11T05:04:24.338629Z",
-      "last_updated": "2026-12-11T05:04:24.338633Z",
+      "last_brickwatch_alert": "2026-12-21T05:04:23.548010Z",
+      "last_updated": "2026-12-21T05:04:23.548017Z",
       "market_value": 68.1,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T21:28:36.363413+00:00",
@@ -71065,11 +71081,11 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-06-15T11:49:58Z",
       "buy_score": 68,
-      "current_best_price": 208.0,
+      "current_best_price": 199.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76354-1.jpg",
       "label": "investering",
-      "lowest_price_ever": 207.99,
+      "lowest_price_ever": 199.99,
       "msrp": 369.99,
       "name": "S.H.I.E.L.D. Helicarrier",
       "owned_by": 111,
@@ -71091,8 +71107,8 @@
       "lego_availability": "LEGO exclusive",
       "ean": "5702018063354",
       "subtheme": "Avengers",
-      "last_brickwatch_alert": "2026-11-23T11:04:21.931062Z",
-      "last_updated": "2026-11-23T13:38:01Z",
+      "last_brickwatch_alert": "2026-12-21T05:04:23.385632Z",
+      "last_updated": "2026-12-21T05:04:23.385641Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -71257,6 +71273,11 @@
         {
           "date": "2026-11-23",
           "price": 208.0,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 199.99,
           "shop": "Brickwatch"
         }
       ],
@@ -79707,7 +79728,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:27Z",
       "buy_score": 71,
-      "current_best_price": 15.69,
+      "current_best_price": 15.1,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/77244-1.jpg",
       "label": "persoonlijk",
@@ -79832,6 +79853,11 @@
           "date": "2026-12-10",
           "price": 15.69,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 15.1,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -79847,8 +79873,8 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017816111",
-      "last_brickwatch_alert": "2026-12-10T05:04:15.056672Z",
-      "last_updated": "2026-12-10T05:04:15.056676Z",
+      "last_brickwatch_alert": "2026-12-21T05:04:23.548187Z",
+      "last_updated": "2026-12-21T05:04:23.548189Z",
       "market_value": 35.5,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-19T16:20:49.663420+00:00",
@@ -93192,7 +93218,7 @@
       "score_quality": "full",
       "buy_score": 50,
       "sell_score": null,
-      "prev_buy_score": 54,
+      "prev_buy_score": 50,
       "theme": "Star Wars",
       "year": 2026,
       "msrp": 99.99,
