@@ -52403,8 +52403,8 @@
     "75389": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 62,
-      "current_best_price": 120.99,
+      "buy_score": 46,
+      "current_best_price": 148.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75389-1.jpg",
       "label": "persoonlijk",
@@ -52414,11 +52414,11 @@
       "name": "The Dark Falcon",
       "owned_by": 8173,
       "pieces": 1579,
-      "price_score": 29,
+      "price_score": 15,
       "rating": 4.3,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 5,
+      "roi_score": 3,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": 25,
@@ -52428,8 +52428,8 @@
       "urgency_score": 20,
       "wanted_by": 3246,
       "year": 2024,
-      "last_brickwatch_alert": "2026-12-12T05:04:16.721048Z",
-      "last_updated": "2026-12-12T05:04:16.721050Z",
+      "last_brickwatch_alert": "2026-12-21T14:05:31.677750Z",
+      "last_updated": "2026-12-21T14:05:31.677762Z",
       "subtheme": "Rebuild the Galaxy",
       "minifig_list": [
         {
@@ -52618,6 +52618,11 @@
         {
           "date": "2026-12-12",
           "price": 120.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 148.95,
           "shop": "Brickwatch"
         }
       ],
@@ -58918,7 +58923,7 @@
           "value": 42.48
         }
       ],
-      "prev_buy_score": 57,
+      "prev_buy_score": 63,
       "price_checked_at": "2026-11-25T13:29:05Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75439-star-wars-darth-vader-buste-433178?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-75439-star-wars-darth-vader-buste-433178"
     },
