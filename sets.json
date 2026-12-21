@@ -4166,18 +4166,24 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017815862",
-      "current_best_price": 45.99,
-      "current_best_shop": "Pepper.com",
+      "current_best_price": 44.99,
+      "current_best_shop": "Brickwatch",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-icons-williams-racing-fw14b-en-nigel-mansell-formule-1-auto-10353-415565",
-      "last_updated": "2026-08-17T06:37:21.374934Z",
+      "last_updated": "2026-12-21T00:34:21.591224Z",
       "price_history": [
         {
           "date": "2026-08-17",
           "price": 45.99,
           "shop": "Pepper.com"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 44.99,
+          "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "last_brickwatch_alert": "2026-12-21T00:34:21.591215Z"
     },
     "10354": {
       "availability_score": 10,
@@ -55599,7 +55605,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75409-star-wars-jango-fetts-firespray-class-ruimteschip-laagste-prijs-ooit-at-bol-415918",
-      "prev_buy_score": 34,
+      "prev_buy_score": 53,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75410": {
@@ -92965,13 +92971,13 @@
       "name": "Imperial Remnant AT-RT Driver Helmet",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 13,
-      "roi_score": 4,
+      "price_score": 21,
+      "roi_score": 5,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 40,
+      "buy_score": 49,
       "sell_score": null,
       "prev_buy_score": 40,
       "theme": "Star Wars",
@@ -93015,10 +93021,10 @@
           "value": 74.87
         }
       ],
-      "current_best_price": 59.81,
+      "current_best_price": 52.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-19T09:34:22.521755Z",
-      "last_updated": "2026-12-19T09:34:22.521765Z",
+      "last_brickwatch_alert": "2026-12-21T00:34:21.591390Z",
+      "last_updated": "2026-12-21T00:34:21.591392Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -93153,6 +93159,11 @@
         {
           "date": "2026-12-19",
           "price": 59.81,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 52.99,
           "shop": "Brickwatch"
         }
       ],
