@@ -59252,7 +59252,7 @@
     "75442": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-18T09:44:51Z",
-      "buy_score": 53,
+      "buy_score": 28,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75442-1.jpg",
       "label": "investering",
@@ -59261,10 +59261,10 @@
       "name": "The Mandalorian's N-1 Starfighter",
       "owned_by": 1538,
       "pieces": 1809,
-      "price_score": 27,
+      "price_score": 7,
       "rating": 0.0,
       "retirement_status": "active",
-      "roi_score": 5,
+      "roi_score": 0,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -59325,9 +59325,9 @@
           "value": 213.91
         }
       ],
-      "current_best_price": 141.99,
-      "last_brickwatch_alert": "2026-12-10T05:34:18.542240Z",
-      "last_updated": "2026-12-10T05:34:18.542247Z",
+      "current_best_price": 219.99,
+      "last_brickwatch_alert": "2026-12-21T04:34:20.954393Z",
+      "last_updated": "2026-12-21T04:34:20.954398Z",
       "price_history": [
         {
           "date": "2026-08-01",
@@ -59392,6 +59392,11 @@
         {
           "date": "2026-12-10",
           "price": 141.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 219.99,
           "shop": "Brickwatch"
         }
       ],
@@ -93179,13 +93184,13 @@
       "name": "Up-Scaled Darth Vader Minifigure",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 26,
+      "price_score": 22,
       "roi_score": 5,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 54,
+      "buy_score": 50,
       "sell_score": null,
       "prev_buy_score": 54,
       "theme": "Star Wars",
@@ -93229,10 +93234,10 @@
           "value": 107.41
         }
       ],
-      "current_best_price": 69.99,
+      "current_best_price": 74.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-15T01:34:17.193549Z",
-      "last_updated": "2026-12-15T01:34:17.193560Z",
+      "last_brickwatch_alert": "2026-12-21T04:34:20.954189Z",
+      "last_updated": "2026-12-21T04:34:20.954197Z",
       "price_history": [
         {
           "date": "2026-08-31",
@@ -93292,6 +93297,11 @@
         {
           "date": "2026-12-15",
           "price": 69.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 74.99,
           "shop": "Brickwatch"
         }
       ],
