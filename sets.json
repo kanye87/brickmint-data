@@ -52659,7 +52659,7 @@
           "value": 170.39
         }
       ],
-      "prev_buy_score": 62,
+      "prev_buy_score": 46,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "status_source": "app",
       "status_changed_by_user_at": "2026-11-26T20:43:59+00:00",
@@ -70463,8 +70463,8 @@
     "76344": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 33,
-      "current_best_price": 104.9,
+      "buy_score": 34,
+      "current_best_price": 103.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76344-1.jpg",
       "label": "investering",
@@ -70474,7 +70474,7 @@
       "name": "Iron Man Mark 3 Collectors' Edition",
       "owned_by": 995,
       "pieces": 1297,
-      "price_score": 17,
+      "price_score": 18,
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -70488,8 +70488,8 @@
       "urgency_score": 8,
       "wanted_by": 1665,
       "year": 2026,
-      "last_brickwatch_alert": "2026-12-19T20:34:20.149718Z",
-      "last_updated": "2026-12-19T20:34:20.149729Z",
+      "last_brickwatch_alert": "2026-12-21T15:06:44.004377Z",
+      "last_updated": "2026-12-21T15:06:44.004385Z",
       "subtheme": "Iron Man",
       "price_history": [
         {
@@ -70720,6 +70720,11 @@
         {
           "date": "2026-12-19",
           "price": 104.9,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-21",
+          "price": 103.99,
           "shop": "Brickwatch"
         }
       ],
@@ -98176,6 +98181,83 @@
       "rating": 0.0,
       "brickset_last_enriched": "2026-12-16T01:47:15Z",
       "sell_score": null
+    },
+    "50028": {
+      "name": "Year of the Goat",
+      "theme": "Seasonal",
+      "date_first_available": "2026-12-23",
+      "image_url": "https://images.brickset.com/sets/images/50028-1.jpg",
+      "prev_buy_score": null
+    },
+    "67003": {
+      "name": "Mech Battle: Doctor Doom vs. Thor",
+      "theme": "Marvel Super Heroes",
+      "date_first_available": "2027-01-01",
+      "image_url": "https://images.brickset.com/sets/images/67003-1.jpg",
+      "prev_buy_score": null
+    },
+    "5007810": {
+      "name": "Elf Key Light",
+      "theme": "Gear",
+      "date_first_available": "2026-12-20",
+      "msrp": 16.99,
+      "image_url": "https://images.brickset.com/sets/images/5007810-1.jpg",
+      "prev_buy_score": null
+    },
+    "5009559": {
+      "name": "Botanicals Stationery Set",
+      "theme": "Gear",
+      "date_first_available": "2026-12-21",
+      "msrp": 25.0,
+      "prev_buy_score": null
+    },
+    "5010350": {
+      "name": "Sunshine Garden 5 Pack",
+      "theme": "Gear",
+      "date_first_available": "2026-12-20",
+      "msrp": 24.99,
+      "prev_buy_score": null
+    },
+    "5010352": {
+      "name": "LEGO® Masterbrand 5 Pack",
+      "theme": "Gear",
+      "date_first_available": "2026-12-20",
+      "msrp": 24.99,
+      "prev_buy_score": null
+    },
+    "ISBN9781615957187": {
+      "name": "LEGO Fantastic Tales of Dragons: Wawel Dragon",
+      "theme": "Books",
+      "date_first_available": "2026-10-27",
+      "image_url": "https://images.brickset.com/sets/images/ISBN9781615957187-1.jpg",
+      "prev_buy_score": null
+    },
+    "ISBN9781615957194": {
+      "name": "LEGO Fantastic Tales of Dragons: Yinglong Dragon",
+      "theme": "Books",
+      "date_first_available": "2026-10-27",
+      "image_url": "https://images.brickset.com/sets/images/ISBN9781615957194-1.jpg",
+      "prev_buy_score": null
+    },
+    "ISBN9781797247335": {
+      "name": "Minifigure a Day 2028 Daily Calendar",
+      "theme": "Gear",
+      "date_first_available": "2027-07-20",
+      "image_url": "https://images.brickset.com/sets/images/ISBN9781797247335-1.jpg",
+      "prev_buy_score": null
+    },
+    "ISBN9781837252855": {
+      "name": "LEGO Star Wars: Celebrate the Galaxy – 50 Years of Star Wars History Reimagined in LEGO Form",
+      "theme": "Books",
+      "date_first_available": "2027-05-06",
+      "prev_buy_score": null
+    },
+    "PARROT": {
+      "name": "Tropical Parrot",
+      "theme": "Promotional",
+      "date_first_available": "2027-01-06",
+      "image_url": "https://images.brickset.com/sets/images/PARROT-1.jpg",
+      "prev_buy_score": null
     }
   }
 }
