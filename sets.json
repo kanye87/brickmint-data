@@ -37059,8 +37059,8 @@
     "72152": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 64,
-      "current_best_price": 107.99,
+      "buy_score": 63,
+      "current_best_price": 119.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/72152-1.jpg",
       "label": "investering",
@@ -37073,7 +37073,7 @@
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
-      "roi_score": 6,
+      "roi_score": 5,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -37083,8 +37083,8 @@
       "urgency_score": 8,
       "wanted_by": 660,
       "year": 2026,
-      "last_brickwatch_alert": "2026-12-20T23:34:23.338829Z",
-      "last_updated": "2026-12-20T23:34:23.338832Z",
+      "last_brickwatch_alert": "2026-12-22T00:04:23.857068Z",
+      "last_updated": "2026-12-22T00:04:23.857077Z",
       "subtheme": "Sculptures",
       "price_history": [
         {
@@ -37245,6 +37245,11 @@
         {
           "date": "2026-12-20",
           "price": 107.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 119.99,
           "shop": "Brickwatch"
         }
       ],
@@ -55657,7 +55662,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-75409-star-wars-jango-fetts-firespray-class-ruimteschip-laagste-prijs-ooit-at-bol-415918",
-      "prev_buy_score": 53,
+      "prev_buy_score": 34,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75410": {
