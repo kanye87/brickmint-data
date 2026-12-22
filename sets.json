@@ -37288,7 +37288,7 @@
           "value": 177.19
         }
       ],
-      "prev_buy_score": 64,
+      "prev_buy_score": 63,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "72153": {
@@ -88920,16 +88920,16 @@
         }
       ],
       "price_score": 35,
-      "roi_score": 5,
+      "roi_score": 10,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 51,
+      "buy_score": 56,
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 52.99,
+      "current_best_price": 6.99,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-27T13:05:32Z",
+      "last_updated": "2026-12-22T00:34:28.065505Z",
       "price_history": [
         {
           "date": "2026-09-30",
@@ -88985,9 +88985,14 @@
           "date": "2026-11-27",
           "price": 52.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 6.99,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-11-20T01:34:20.149610Z",
+      "last_brickwatch_alert": "2026-12-22T00:34:28.065501Z",
       "retirement_date": "2028-12-31",
       "expected_retirement": "2028-12",
       "retirement_date_source": "brickset_exitDate",
@@ -93095,13 +93100,13 @@
       "name": "Imperial Remnant AT-RT Driver Helmet",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 21,
-      "roi_score": 5,
+      "price_score": 13,
+      "roi_score": 4,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 49,
+      "buy_score": 40,
       "sell_score": null,
       "prev_buy_score": 49,
       "theme": "Star Wars",
@@ -93145,10 +93150,10 @@
           "value": 74.87
         }
       ],
-      "current_best_price": 52.99,
+      "current_best_price": 59.81,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-21T00:34:21.591390Z",
-      "last_updated": "2026-12-21T00:34:21.591392Z",
+      "last_brickwatch_alert": "2026-12-22T00:34:28.065315Z",
+      "last_updated": "2026-12-22T00:34:28.065324Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -93288,6 +93293,11 @@
         {
           "date": "2026-12-21",
           "price": 52.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 59.81,
           "shop": "Brickwatch"
         }
       ],
