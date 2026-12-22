@@ -94173,17 +94173,17 @@
           "value": 257.36
         }
       ],
-      "price_score": 0,
+      "price_score": 3,
       "roi_score": 0,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 11,
+      "buy_score": 14,
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 749.0,
+      "current_best_price": 725.0,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-01T18:34:15.857456Z",
+      "last_updated": "2026-12-22T15:34:33.179483Z",
       "price_history": [
         {
           "date": "2026-09-30",
@@ -94199,9 +94199,14 @@
           "date": "2026-11-01",
           "price": 749.0,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 725.0,
+          "shop": "Brickwatch"
         }
       ],
-      "last_brickwatch_alert": "2026-11-01T18:34:15.857446Z",
+      "last_brickwatch_alert": "2026-12-22T15:34:33.179474Z",
       "retirement_date": "2028-12-31",
       "expected_retirement": "2028-12",
       "retirement_date_source": "brickset_exitDate"
