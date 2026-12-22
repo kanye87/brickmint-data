@@ -48512,7 +48512,7 @@
     "75356": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-14T08:30:09Z",
-      "buy_score": 23,
+      "buy_score": 3,
       "image_url": "https://images.brickset.com/sets/images/75356-1.jpg",
       "label": "investering",
       "lowest_price_ever": 48.99,
@@ -48520,11 +48520,11 @@
       "name": "Executor Super Star Destroyer",
       "owned_by": 12898,
       "pieces": 630,
-      "price_score": 18,
+      "price_score": 0,
       "rating": 4.4,
       "retirement_date": "2026-05-01",
       "retirement_status": "retired",
-      "roi_score": 5,
+      "roi_score": 3,
       "scarcity_score": 0,
       "score_quality": "full",
       "sell_score": null,
@@ -48535,10 +48535,10 @@
       "wanted_by": 3238,
       "year": 2023,
       "minifig_list": [],
-      "current_best_price": 59.11,
+      "current_best_price": 69.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-14T10:34:17.187409Z",
-      "last_updated": "2026-12-14T10:34:17.187419Z",
+      "last_brickwatch_alert": "2026-12-22T10:34:26.150806Z",
+      "last_updated": "2026-12-22T10:34:26.150815Z",
       "expected_retirement": "2026-05",
       "date_first_available": "2023-03-03",
       "lego_availability": "Retail",
@@ -48759,6 +48759,11 @@
         {
           "date": "2026-12-14",
           "price": 59.11,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-22",
+          "price": 69.99,
           "shop": "Brickwatch"
         }
       ],
