@@ -53804,8 +53804,8 @@
       "urgency_score": 20,
       "wanted_by": 2239,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-22T05:04:24.653792Z",
-      "last_updated": "2026-12-22T05:04:24.653794Z",
+      "last_brickwatch_alert": "2026-12-23T05:04:21.957658Z",
+      "last_updated": "2026-12-23T05:04:21.957661Z",
       "subtheme": "Andor",
       "minifig_list": [
         {
@@ -57333,7 +57333,7 @@
     },
     "75428": {
       "brickset_last_enriched": "2026-05-07T08:22:26Z",
-      "current_best_price": 100.27,
+      "current_best_price": 109.66,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75428-1.jpg",
       "label": "investering",
@@ -57355,8 +57355,8 @@
       "lego_availability": "Retail",
       "ean": "5702017824598",
       "subtheme": "Episode I",
-      "last_brickwatch_alert": "2026-12-17T05:04:23.795758Z",
-      "last_updated": "2026-12-17T05:04:23.795766Z",
+      "last_brickwatch_alert": "2026-12-23T05:04:21.957515Z",
+      "last_updated": "2026-12-23T05:04:21.957524Z",
       "minifig_list": [
         {
           "id": "fig-003512",
@@ -57365,13 +57365,13 @@
           "value": null
         }
       ],
-      "price_score": 20,
+      "price_score": 14,
       "roi_score": 4,
       "urgency_score": 20,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 59,
+      "buy_score": 53,
       "price_history": [
         {
           "date": "2026-05-14",
@@ -57476,6 +57476,11 @@
         {
           "date": "2026-12-17",
           "price": 100.27,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 109.66,
           "shop": "Brickwatch"
         }
       ],
@@ -89413,17 +89418,17 @@
           "value": 376.03
         }
       ],
-      "price_score": 13,
+      "price_score": 3,
       "roi_score": 0,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 10,
       "score_quality": "full",
-      "buy_score": 34,
-      "current_best_price": 551.99,
+      "buy_score": 24,
+      "current_best_price": 633.55,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-09T05:04:18.687051Z",
-      "last_updated": "2026-12-09T05:04:18.687053Z",
+      "last_brickwatch_alert": "2026-12-23T05:04:21.957739Z",
+      "last_updated": "2026-12-23T05:04:21.957743Z",
       "price_history": [
         {
           "date": "2026-09-02",
@@ -89483,6 +89488,11 @@
         {
           "date": "2026-12-09",
           "price": 551.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 633.55,
           "shop": "Brickwatch"
         }
       ],
@@ -93157,7 +93167,7 @@
       "score_quality": "full",
       "buy_score": 43,
       "sell_score": null,
-      "prev_buy_score": 40,
+      "prev_buy_score": 43,
       "theme": "Star Wars",
       "year": 2026,
       "msrp": 69.99,
