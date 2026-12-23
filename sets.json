@@ -56810,7 +56810,7 @@
           "value": 158.07
         }
       ],
-      "prev_buy_score": 75,
+      "prev_buy_score": 63,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75418": {
@@ -94885,23 +94885,28 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 77.95,
+      "current_best_price": 83.95,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-23T13:38:01Z",
+      "last_updated": "2026-12-23T11:04:23.458632Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 77.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 83.95,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 19,
+      "price_score": 14,
       "roi_score": 3,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": "partial",
-      "buy_score": 40,
+      "buy_score": 31,
       "market_value": 95.88,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-17T23:17:08.116002+00:00",
@@ -94910,7 +94915,8 @@
           "date": "2026-12-17",
           "value": 95.88
         }
-      ]
+      ],
+      "last_brickwatch_alert": "2026-12-23T11:04:23.458623Z"
     },
     "67008": {
       "name": "Batman Returns Batmobile & Duck",
