@@ -6132,8 +6132,8 @@
     "11373": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
-      "buy_score": 49,
-      "current_best_price": 44.99,
+      "buy_score": 38,
+      "current_best_price": 52.61,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/11373-1.jpg",
       "label": "persoonlijk",
@@ -6143,12 +6143,12 @@
       "name": "The Lord of the Rings: Sauron's Helmet",
       "owned_by": 1410,
       "pieces": 538,
-      "price_score": 35,
+      "price_score": 26,
       "purchase_price": 48.74,
       "rating": 4.3,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
-      "roi_score": 3,
+      "roi_score": 1,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": 21,
@@ -6159,8 +6159,8 @@
       "wanted_by": 1776,
       "year": 2026,
       "subtheme": "The Lord of the Rings",
-      "last_brickwatch_alert": "2026-12-20T23:34:23.338651Z",
-      "last_updated": "2026-12-20T23:34:23.338660Z",
+      "last_brickwatch_alert": "2026-12-24T05:04:20.910774Z",
+      "last_updated": "2026-12-24T05:04:20.910781Z",
       "expected_retirement": "2028-12",
       "date_first_available": "2026-01-27",
       "lego_availability": "Retail",
@@ -6264,6 +6264,11 @@
         {
           "date": "2026-12-20",
           "price": 44.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 52.61,
           "shop": "Brickwatch"
         }
       ],
@@ -24042,12 +24047,12 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-04T06:04:51Z",
       "buy_score": 48,
-      "current_best_price": 139.99,
+      "current_best_price": 139.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42228-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-01T05:34:16.324346Z",
-      "last_updated": "2026-12-01T05:34:16.324354Z",
+      "last_brickwatch_alert": "2026-12-24T05:04:20.910898Z",
+      "last_updated": "2026-12-24T05:04:20.910901Z",
       "lowest_price_ever": null,
       "msrp": 229.99,
       "name": "McLaren F1 Team MCL39",
@@ -24211,6 +24216,11 @@
         {
           "date": "2026-12-01",
           "price": 139.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 139.9,
           "shop": "Brickwatch"
         }
       ],
@@ -89528,10 +89538,10 @@
       "availability_score": 10,
       "score_quality": "full",
       "buy_score": 24,
-      "current_best_price": 633.55,
+      "current_best_price": 632.89,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-23T05:04:21.957739Z",
-      "last_updated": "2026-12-23T05:04:21.957743Z",
+      "last_brickwatch_alert": "2026-12-24T05:04:20.910967Z",
+      "last_updated": "2026-12-24T05:04:20.910970Z",
       "price_history": [
         {
           "date": "2026-09-02",
@@ -89596,6 +89606,11 @@
         {
           "date": "2026-12-23",
           "price": 633.55,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 632.89,
           "shop": "Brickwatch"
         }
       ],
