@@ -18912,11 +18912,11 @@
     "40795": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-14T08:30:08Z",
-      "buy_score": 87,
+      "buy_score": 89,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/40795-1.jpg",
       "label": "persoonlijk",
-      "lowest_price_ever": 9.09,
+      "lowest_price_ever": 6.49,
       "msrp": 12.99,
       "name": "Luke Skywalker (Rebel Pilot)",
       "owned_by": 3636,
@@ -18925,7 +18925,7 @@
       "rating": 4.1,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 7,
+      "roi_score": 9,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": 27,
@@ -18935,9 +18935,9 @@
       "urgency_score": 20,
       "wanted_by": 703,
       "year": 2025,
-      "current_best_price": 9.09,
-      "last_brickwatch_alert": "2026-11-27T01:34:14.929898Z",
-      "last_updated": "2026-11-27T01:34:14.929907Z",
+      "current_best_price": 6.49,
+      "last_brickwatch_alert": "2026-12-24T01:04:42.943222Z",
+      "last_updated": "2026-12-24T01:04:42.943224Z",
       "subtheme": "Star Wars",
       "minifig_list": [],
       "expected_retirement": "2026-12",
@@ -18958,6 +18958,11 @@
         {
           "date": "2026-11-27",
           "price": 9.09,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 6.49,
           "shop": "Brickwatch"
         }
       ],
@@ -52469,8 +52474,8 @@
     "75389": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 48,
-      "current_best_price": 144.99,
+      "buy_score": 70,
+      "current_best_price": 89.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75389-1.jpg",
       "label": "persoonlijk",
@@ -52480,11 +52485,11 @@
       "name": "The Dark Falcon",
       "owned_by": 8173,
       "pieces": 1579,
-      "price_score": 17,
+      "price_score": 35,
       "rating": 4.3,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 3,
+      "roi_score": 7,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": 25,
@@ -52494,8 +52499,8 @@
       "urgency_score": 20,
       "wanted_by": 3246,
       "year": 2024,
-      "last_brickwatch_alert": "2026-12-22T23:34:23.461472Z",
-      "last_updated": "2026-12-22T23:34:23.461477Z",
+      "last_brickwatch_alert": "2026-12-24T01:04:42.943108Z",
+      "last_updated": "2026-12-24T01:04:42.943109Z",
       "subtheme": "Rebuild the Galaxy",
       "minifig_list": [
         {
@@ -52694,6 +52699,11 @@
         {
           "date": "2026-12-22",
           "price": 144.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 89.99,
           "shop": "Brickwatch"
         }
       ],
@@ -71250,7 +71260,7 @@
           "value": 87.24
         }
       ],
-      "prev_buy_score": 51,
+      "prev_buy_score": 44,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "76354": {
