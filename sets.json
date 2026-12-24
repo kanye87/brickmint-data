@@ -5349,8 +5349,8 @@
     "10375": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
-      "buy_score": 30,
-      "current_best_price": 57.99,
+      "buy_score": 33,
+      "current_best_price": 55.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/10375-1.jpg",
       "label": "investering",
@@ -5359,7 +5359,7 @@
       "name": "How to Train Your Dragon: Toothless",
       "owned_by": 1230,
       "pieces": 784,
-      "price_score": 15,
+      "price_score": 18,
       "rating": 3.9,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
@@ -5373,8 +5373,8 @@
       "urgency_score": 3,
       "wanted_by": 1249,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-23T16:04:23.424834Z",
-      "last_updated": "2026-12-23T16:04:23.424844Z",
+      "last_brickwatch_alert": "2026-12-24T01:34:23.068236Z",
+      "last_updated": "2026-12-24T01:34:23.068238Z",
       "subtheme": "How to Train Your Dragon",
       "minifig_list": [],
       "expected_retirement": "2028-12",
@@ -5470,6 +5470,11 @@
         {
           "date": "2026-12-23",
           "price": 57.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 55.99,
           "shop": "Brickwatch"
         }
       ],
@@ -18991,7 +18996,7 @@
           "value": 18.2
         }
       ],
-      "prev_buy_score": 87,
+      "prev_buy_score": 89,
       "purchase_price": 12.99,
       "sell_roi_score": 25,
       "sell_trend_score": 2,
@@ -52740,7 +52745,7 @@
           "value": 170.39
         }
       ],
-      "prev_buy_score": 48,
+      "prev_buy_score": 70,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "status_source": "app",
       "status_changed_by_user_at": "2026-11-26T20:43:59+00:00",
@@ -81062,8 +81067,8 @@
     "77259": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:27Z",
-      "buy_score": 84,
-      "current_best_price": 17.49,
+      "buy_score": 87,
+      "current_best_price": 13.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/77259-1.jpg",
       "label": "investering",
@@ -81073,11 +81078,11 @@
       "name": "Audi Revolut F1 Team R26 Race Car",
       "owned_by": 1632,
       "pieces": 215,
-      "price_score": 33,
+      "price_score": 35,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 6,
+      "roi_score": 7,
       "scarcity_score": 25,
       "score_quality": "full",
       "sell_score": null,
@@ -81096,8 +81101,8 @@
           "value": null
         }
       ],
-      "last_brickwatch_alert": "2026-12-17T04:04:18.513339Z",
-      "last_updated": "2026-12-17T04:04:18.513348Z",
+      "last_brickwatch_alert": "2026-12-24T01:34:23.068058Z",
+      "last_updated": "2026-12-24T01:34:23.068068Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -81307,6 +81312,11 @@
         {
           "date": "2026-12-17",
           "price": 17.49,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 13.99,
           "shop": "Brickwatch"
         }
       ],
