@@ -6314,7 +6314,7 @@
       "sell_trend_score": 5,
       "sell_age_score": 0,
       "sell_liquidity_score": 3,
-      "prev_buy_score": 49,
+      "prev_buy_score": 38,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-11373-icons-the-lord-of-the-rings-de-helm-van-sauron-at-amazon-430932"
     },
@@ -44702,8 +44702,8 @@
     "75323": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 31,
-      "current_best_price": 130.9,
+      "buy_score": 27,
+      "current_best_price": 138.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75323-1.jpg",
       "label": "investering",
@@ -44750,7 +44750,7 @@
       "name": "The Justifier ",
       "owned_by": 8336,
       "pieces": 1022,
-      "price_score": 16,
+      "price_score": 12,
       "rating": 3.8,
       "retirement_date": "2024-01-03",
       "retirement_status": "retired",
@@ -44790,6 +44790,11 @@
           "date": "2026-12-07",
           "price": 130.9,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-24",
+          "price": 138.9,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -44827,8 +44832,8 @@
       "lego_availability": "Retail",
       "ean": "5702017155494",
       "prev_buy_score": 31,
-      "last_brickwatch_alert": "2026-12-07T08:34:27.627048Z",
-      "last_updated": "2026-12-07T08:34:27.627050Z",
+      "last_brickwatch_alert": "2026-12-24T07:34:38.948459Z",
+      "last_updated": "2026-12-24T07:34:38.948468Z",
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75324": {
