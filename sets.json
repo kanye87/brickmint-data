@@ -57618,8 +57618,8 @@
     "75429": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 38,
-      "current_best_price": 85.46,
+      "buy_score": 35,
+      "current_best_price": 100.3,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75429-1.jpg",
       "label": "persoonlijk",
@@ -57632,7 +57632,7 @@
       "rating": 4.1,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 3,
+      "roi_score": 0,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -57699,14 +57699,19 @@
           "date": "2026-12-22",
           "price": 85.46,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-25",
+          "price": 100.3,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2026-12",
       "date_first_available": "2025-01-28",
       "lego_availability": "Retail",
       "ean": "5702017824604",
-      "last_brickwatch_alert": "2026-12-22T10:04:20.135007Z",
-      "last_updated": "2026-12-22T10:04:20.135018Z",
+      "last_brickwatch_alert": "2026-12-25T22:34:19.995479Z",
+      "last_updated": "2026-12-25T22:34:19.995487Z",
       "market_value": 97.21,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T17:12:28.573185+00:00",
