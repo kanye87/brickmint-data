@@ -26624,9 +26624,9 @@
       "minifig_list": [],
       "prev_buy_score": null,
       "current_best_price": 28.99,
-      "current_best_shop": "Bol.com",
+      "current_best_shop": "Brickwatch",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/bolcom-dagdeal-op-heel-veel-speelgoed-oa-lego-433773?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=bolcom-dagdeal-op-heel-veel-speelgoed-oa-lego-433773",
-      "last_updated": "2026-12-25T23:39:07.516216Z",
+      "last_updated": "2026-12-26T00:34:22.375938Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -26647,8 +26647,14 @@
           "date": "2026-12-25",
           "price": 28.99,
           "shop": "Bol.com"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 28.99,
+          "shop": "Brickwatch"
         }
-      ]
+      ],
+      "last_brickwatch_alert": "2026-12-26T00:34:22.375930Z"
     },
     "43256": {
       "brickset_last_enriched": "2026-05-10T07:59:54Z",
