@@ -53906,8 +53906,8 @@
       "urgency_score": 20,
       "wanted_by": 2239,
       "year": 2025,
-      "last_brickwatch_alert": "2026-12-25T05:04:19.769246Z",
-      "last_updated": "2026-12-25T05:04:19.769257Z",
+      "last_brickwatch_alert": "2026-12-26T05:04:24.605740Z",
+      "last_updated": "2026-12-26T05:04:24.605743Z",
       "subtheme": "Andor",
       "minifig_list": [
         {
@@ -89604,17 +89604,17 @@
           "value": 340.41
         }
       ],
-      "price_score": 3,
+      "price_score": 10,
       "roi_score": 0,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 10,
       "score_quality": "full",
-      "buy_score": 24,
-      "current_best_price": 632.89,
+      "buy_score": 31,
+      "current_best_price": 569.6,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-24T05:04:20.910967Z",
-      "last_updated": "2026-12-24T05:04:20.910970Z",
+      "last_brickwatch_alert": "2026-12-26T05:04:24.605616Z",
+      "last_updated": "2026-12-26T05:04:24.605624Z",
       "price_history": [
         {
           "date": "2026-09-02",
@@ -89684,6 +89684,11 @@
         {
           "date": "2026-12-24",
           "price": 632.89,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-26",
+          "price": 569.6,
           "shop": "Brickwatch"
         }
       ],
