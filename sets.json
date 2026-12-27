@@ -93192,13 +93192,13 @@
       "name": "Iconic Trainer Moments Poké Ball",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 33,
-      "roi_score": 3,
+      "price_score": 31,
+      "roi_score": 2,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 59,
+      "buy_score": 56,
       "sell_score": null,
       "prev_buy_score": 59,
       "theme": "Pokémon",
@@ -93240,10 +93240,10 @@
           "value": 185.13
         }
       ],
-      "current_best_price": 160.99,
+      "current_best_price": 169.99,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-11T05:04:24.338501Z",
-      "last_updated": "2026-12-11T05:04:24.338508Z",
+      "last_brickwatch_alert": "2026-12-27T05:04:23.985126Z",
+      "last_updated": "2026-12-27T05:04:23.985133Z",
       "price_history": [
         {
           "date": "2026-09-23",
@@ -93363,6 +93363,11 @@
         {
           "date": "2026-12-11",
           "price": 160.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-27",
+          "price": 169.99,
           "shop": "Brickwatch"
         }
       ],
