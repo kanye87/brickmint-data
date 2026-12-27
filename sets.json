@@ -18927,7 +18927,7 @@
     "40795": {
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-14T08:30:08Z",
-      "buy_score": 89,
+      "buy_score": 48,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/40795-1.jpg",
       "label": "persoonlijk",
@@ -18936,11 +18936,11 @@
       "name": "Luke Skywalker (Rebel Pilot)",
       "owned_by": 3636,
       "pieces": 138,
-      "price_score": 35,
+      "price_score": 0,
       "rating": 4.1,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 9,
+      "roi_score": 3,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": 27,
@@ -18950,9 +18950,9 @@
       "urgency_score": 20,
       "wanted_by": 703,
       "year": 2025,
-      "current_best_price": 6.49,
-      "last_brickwatch_alert": "2026-12-24T01:04:42.943222Z",
-      "last_updated": "2026-12-24T01:04:42.943224Z",
+      "current_best_price": 14.99,
+      "last_brickwatch_alert": "2026-12-27T12:04:23.072160Z",
+      "last_updated": "2026-12-27T12:04:23.072168Z",
       "subtheme": "Star Wars",
       "minifig_list": [],
       "expected_retirement": "2026-12",
@@ -18978,6 +18978,11 @@
         {
           "date": "2026-12-24",
           "price": 6.49,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-27",
+          "price": 14.99,
           "shop": "Brickwatch"
         }
       ],
@@ -93200,7 +93205,7 @@
       "score_quality": "full",
       "buy_score": 56,
       "sell_score": null,
-      "prev_buy_score": 59,
+      "prev_buy_score": 56,
       "theme": "Pokémon",
       "year": 2026,
       "msrp": 259.99,
