@@ -89610,7 +89610,7 @@
       "rating": 4.5,
       "brickset_last_enriched": "2026-08-18T06:29:08Z",
       "subtheme": "The Lord of the Rings",
-      "prev_buy_score": 31,
+      "prev_buy_score": 37,
       "status": "watchlist",
       "label": "investering",
       "market_value": 340.41,
@@ -93408,13 +93408,13 @@
       "name": "Imperial Remnant AT-RT Driver Helmet",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 13,
+      "price_score": 19,
       "roi_score": 4,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 40,
+      "buy_score": 46,
       "sell_score": null,
       "prev_buy_score": 40,
       "theme": "Star Wars",
@@ -93458,10 +93458,10 @@
           "value": 74.87
         }
       ],
-      "current_best_price": 59.81,
+      "current_best_price": 54.83,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-26T10:04:21.181357Z",
-      "last_updated": "2026-12-26T10:04:21.181367Z",
+      "last_brickwatch_alert": "2026-12-27T21:34:23.949810Z",
+      "last_updated": "2026-12-27T21:34:23.949817Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -93621,6 +93621,11 @@
         {
           "date": "2026-12-26",
           "price": 59.81,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-27",
+          "price": 54.83,
           "shop": "Brickwatch"
         }
       ],
