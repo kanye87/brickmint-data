@@ -56594,8 +56594,8 @@
     "75416": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 50,
-      "current_best_price": 69.99,
+      "buy_score": 47,
+      "current_best_price": 73.0,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75416-1.jpg",
       "label": "investering",
@@ -56605,11 +56605,11 @@
       "name": "Chopper (C1-10P)",
       "owned_by": 3878,
       "pieces": 1039,
-      "price_score": 32,
+      "price_score": 30,
       "rating": 4.2,
       "retirement_date": "2027-07-31",
       "retirement_status": "active",
-      "roi_score": 2,
+      "roi_score": 1,
       "scarcity_score": 8,
       "score_quality": "full",
       "sell_score": null,
@@ -56718,14 +56718,19 @@
           "date": "2026-12-21",
           "price": 69.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-28",
+          "price": 73.0,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2027-07",
       "date_first_available": "2025-04-16",
       "lego_availability": "Retail",
       "ean": "5702017817651",
-      "last_brickwatch_alert": "2026-12-21T06:34:20.410206Z",
-      "last_updated": "2026-12-21T06:34:20.410212Z",
+      "last_brickwatch_alert": "2026-12-28T05:04:20.201182Z",
+      "last_updated": "2026-12-28T05:04:20.201186Z",
       "market_value": 74.81,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T11:50:18.528276+00:00",
@@ -89638,17 +89643,17 @@
           "value": 340.41
         }
       ],
-      "price_score": 16,
+      "price_score": 17,
       "roi_score": 0,
       "urgency_score": 3,
       "scarcity_score": 8,
       "availability_score": 10,
       "score_quality": "full",
-      "buy_score": 37,
-      "current_best_price": 532.99,
-      "current_best_shop": "Pepper.com",
-      "last_brickwatch_alert": "2026-12-26T05:04:24.605616Z",
-      "last_updated": "2026-12-27T18:40:38.010147Z",
+      "buy_score": 38,
+      "current_best_price": 529.7,
+      "current_best_shop": "Brickwatch",
+      "last_brickwatch_alert": "2026-12-28T05:04:20.200991Z",
+      "last_updated": "2026-12-28T05:04:20.200998Z",
       "price_history": [
         {
           "date": "2026-09-02",
@@ -89729,6 +89734,11 @@
           "date": "2026-12-27",
           "price": 532.99,
           "shop": "Pepper.com"
+        },
+        {
+          "date": "2026-12-28",
+          "price": 529.7,
+          "shop": "Brickwatch"
         }
       ],
       "price_checked_at": "2026-12-04T13:48:51Z",
