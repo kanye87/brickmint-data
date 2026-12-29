@@ -46460,7 +46460,7 @@
     },
     "75337": {
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "current_best_price": 139.99,
+      "current_best_price": 139.95,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75337-1.jpg",
       "label": "persoonlijk",
@@ -46488,8 +46488,8 @@
       ],
       "wanted_by": 3832,
       "year": 2022,
-      "last_brickwatch_alert": "2026-11-24T15:04:22.254147Z",
-      "last_updated": "2026-11-24T15:04:22.254151Z",
+      "last_brickwatch_alert": "2026-12-29T20:34:27.211883Z",
+      "last_updated": "2026-12-29T20:34:27.211891Z",
       "subtheme": "Episode III",
       "price_score": 0,
       "roi_score": 0,
@@ -46582,6 +46582,11 @@
         {
           "date": "2026-11-24",
           "price": 139.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-29",
+          "price": 139.95,
           "shop": "Brickwatch"
         }
       ],
@@ -96514,7 +96519,7 @@
       "date_first_available": "2027-01-01",
       "msrp": 99.99,
       "image_url": "https://images.brickset.com/sets/images/75482-1.jpg",
-      "prev_buy_score": 35,
+      "prev_buy_score": 47,
       "year": 2027,
       "pieces": 981,
       "retirement_status": "active",
