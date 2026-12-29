@@ -59732,7 +59732,7 @@
           "shop": "Brickwatch"
         }
       ],
-      "prev_buy_score": 28,
+      "prev_buy_score": 35,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-the-mandalorians-n-1-starfighter-75442-431257"
     },
@@ -93546,10 +93546,10 @@
           "value": 74.87
         }
       ],
-      "current_best_price": 54.83,
+      "current_best_price": 54.68,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2026-12-27T21:34:23.949810Z",
-      "last_updated": "2026-12-27T21:34:23.949817Z",
+      "last_brickwatch_alert": "2026-12-29T19:34:27.837514Z",
+      "last_updated": "2026-12-29T19:34:27.837525Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -93714,6 +93714,11 @@
         {
           "date": "2026-12-27",
           "price": 54.83,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-29",
+          "price": 54.68,
           "shop": "Brickwatch"
         }
       ],
@@ -96524,23 +96529,28 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 82.95,
+      "current_best_price": 75.96,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-23T13:38:01Z",
+      "last_updated": "2026-12-29T19:34:27.837701Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 82.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-29",
+          "price": 75.96,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 15,
-      "roi_score": 4,
+      "price_score": 21,
+      "roi_score": 5,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": "partial",
-      "buy_score": 35,
+      "buy_score": 47,
       "market_value": 108.72,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-12T21:22:33.420049+00:00",
@@ -96549,7 +96559,8 @@
           "date": "2026-12-12",
           "value": 108.72
         }
-      ]
+      ],
+      "last_brickwatch_alert": "2026-12-29T19:34:27.837699Z"
     },
     "75495": {
       "name": "Stormtrooper (Concept Art) Helmet",
