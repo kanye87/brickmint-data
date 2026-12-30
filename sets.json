@@ -47541,7 +47541,7 @@
     },
     "75345": {
       "brickset_last_enriched": "2026-05-03T07:39:40Z",
-      "current_best_price": 19.99,
+      "current_best_price": 24.99,
       "current_best_shop": "Brickwatch",
       "date_first_available": "2023-01-04",
       "ean": "5702017421292",
@@ -47616,14 +47616,14 @@
       "year": 2023,
       "subtheme": "The Clone Wars",
       "price_score": 0,
-      "roi_score": 1,
+      "roi_score": 0,
       "urgency_score": 0,
       "scarcity_score": 0,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 1,
-      "last_brickwatch_alert": "2026-12-07T12:04:14.759236Z",
-      "last_updated": "2026-12-07T12:04:14.759246Z",
+      "buy_score": 0,
+      "last_brickwatch_alert": "2026-12-30T01:04:22.925086Z",
+      "last_updated": "2026-12-30T01:04:22.925097Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -47708,6 +47708,11 @@
         {
           "date": "2026-12-07",
           "price": 19.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 24.99,
           "shop": "Brickwatch"
         }
       ],
@@ -88836,7 +88841,7 @@
         }
       ],
       "minifigs": 1,
-      "prev_buy_score": 24,
+      "prev_buy_score": 21,
       "status": "watchlist",
       "label": "investering",
       "market_value": 27.36,
