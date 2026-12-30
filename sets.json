@@ -58072,7 +58072,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-star-wars-wicket-the-ewok-75430-412962",
-      "prev_buy_score": 61,
+      "prev_buy_score": 58,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75431": {
@@ -93337,7 +93337,7 @@
       "score_quality": "full",
       "buy_score": 54,
       "sell_score": null,
-      "prev_buy_score": 56,
+      "prev_buy_score": 54,
       "theme": "Pokémon",
       "year": 2026,
       "msrp": 259.99,
@@ -95697,9 +95697,9 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 83.95,
+      "current_best_price": 78.96,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-12-19T00:34:18.799112Z",
+      "last_updated": "2026-12-30T10:34:21.642059Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -95720,16 +95720,21 @@
           "date": "2026-12-19",
           "price": 83.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-30",
+          "price": 78.96,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 14,
+      "price_score": 18,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "last_brickwatch_alert": "2026-12-19T00:34:18.799109Z"
+      "last_brickwatch_alert": "2026-12-30T10:34:21.642050Z"
     },
     "42701": {
       "name": "Koala Habitat & Care Centre",
