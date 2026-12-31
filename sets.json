@@ -6417,7 +6417,7 @@
       "sell_trend_score": 5,
       "sell_age_score": 0,
       "sell_liquidity_score": 3,
-      "prev_buy_score": 39,
+      "prev_buy_score": 42,
       "price_checked_at": "2026-12-04T13:48:51Z",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-11373-icons-the-lord-of-the-rings-de-helm-van-sauron-at-amazon-430932"
     },
@@ -59937,9 +59937,9 @@
       "date_first_available": "2026-02-15",
       "lego_availability": "Retail",
       "ean": "5702018063040",
-      "current_best_price": 74.99,
-      "last_brickwatch_alert": "2026-11-23T06:04:18.746229Z",
-      "last_updated": "2026-12-03T03:05:21Z",
+      "current_best_price": 73.99,
+      "last_brickwatch_alert": "2026-12-31T09:04:23.090241Z",
+      "last_updated": "2026-12-31T09:04:23.090244Z",
       "subtheme": "The Mandalorian and Grogu",
       "price_history": [
         {
@@ -60085,6 +60085,11 @@
         {
           "date": "2026-12-03",
           "price": 74.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-31",
+          "price": 73.99,
           "shop": "Brickwatch"
         }
       ],
@@ -68714,7 +68719,7 @@
       "availability_score": 10,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
       "buy_score": 45,
-      "current_best_price": 299.99,
+      "current_best_price": 302.86,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76300-1.jpg",
       "label": "investering",
@@ -69024,6 +69029,11 @@
           "date": "2026-12-15",
           "price": 299.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-31",
+          "price": 302.86,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -69152,8 +69162,8 @@
       "lego_availability": "LEGO exclusive",
       "ean": "5702017824192",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-batman-76300-arkham-asylum-428723",
-      "last_updated": "2026-12-15T15:34:21.362698Z",
-      "last_brickwatch_alert": "2026-12-15T15:34:21.362689Z",
+      "last_updated": "2026-12-31T09:04:23.090057Z",
+      "last_brickwatch_alert": "2026-12-31T09:04:23.090049Z",
       "market_value": 282.49,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T21:28:36.363413+00:00",
