@@ -52523,7 +52523,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
       "buy_score": 15,
-      "current_best_price": 59.95,
+      "current_best_price": 54.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75387-1.jpg",
       "label": "persoonlijk",
@@ -52658,14 +52658,19 @@
           "date": "2026-12-26",
           "price": 59.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-31",
+          "price": 54.99,
+          "shop": "Brickwatch"
         }
       ],
       "expected_retirement": "2025-11",
       "date_first_available": "2024-01-31",
       "lego_availability": "Retail",
       "ean": "5702017584430",
-      "last_brickwatch_alert": "2026-12-26T23:34:29.660362Z",
-      "last_updated": "2026-12-26T23:34:29.660368Z",
+      "last_brickwatch_alert": "2026-12-31T06:04:22.902466Z",
+      "last_updated": "2026-12-31T06:04:22.902475Z",
       "prev_buy_score": 15,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
