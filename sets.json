@@ -93774,7 +93774,7 @@
       "score_quality": "full",
       "buy_score": 32,
       "sell_score": null,
-      "prev_buy_score": 46,
+      "prev_buy_score": 32,
       "theme": "Star Wars",
       "year": 2026,
       "msrp": 69.99,
@@ -95947,9 +95947,9 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 78.96,
+      "current_best_price": 78.95,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-12-30T10:34:21.642059Z",
+      "last_updated": "2026-12-31T18:34:23.467558Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -95975,6 +95975,11 @@
           "date": "2026-12-30",
           "price": 78.96,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-31",
+          "price": 78.95,
+          "shop": "Brickwatch"
         }
       ],
       "price_score": 18,
@@ -95984,7 +95989,7 @@
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "last_brickwatch_alert": "2026-12-30T10:34:21.642050Z"
+      "last_brickwatch_alert": "2026-12-31T18:34:23.467550Z"
     },
     "42701": {
       "name": "Koala Habitat & Care Centre",
