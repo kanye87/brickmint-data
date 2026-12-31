@@ -24203,12 +24203,12 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-04T06:04:51Z",
       "buy_score": 48,
-      "current_best_price": 139.9,
+      "current_best_price": 139.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/42228-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-24T05:04:20.910898Z",
-      "last_updated": "2026-12-24T05:04:20.910901Z",
+      "last_brickwatch_alert": "2026-12-31T00:34:23.516714Z",
+      "last_updated": "2026-12-31T00:34:23.516723Z",
       "lowest_price_ever": null,
       "msrp": 229.99,
       "name": "McLaren F1 Team MCL39",
@@ -24377,6 +24377,11 @@
         {
           "date": "2026-12-24",
           "price": 139.9,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-31",
+          "price": 139.99,
           "shop": "Brickwatch"
         }
       ],
