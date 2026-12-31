@@ -96765,23 +96765,28 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 66.95,
+      "current_best_price": 63.2,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-11-23T13:38:01Z",
+      "last_updated": "2026-12-31T20:04:21.673278Z",
       "price_history": [
         {
           "date": "2026-11-23",
           "price": 66.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2026-12-31",
+          "price": 63.2,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 14,
-      "roi_score": 5,
+      "price_score": 18,
+      "roi_score": 6,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": "partial",
-      "buy_score": 35,
+      "buy_score": 44,
       "market_value": 105.7,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-23T23:55:10.907806+00:00",
@@ -96794,7 +96799,8 @@
           "date": "2026-12-23",
           "value": 105.7
         }
-      ]
+      ],
+      "last_brickwatch_alert": "2026-12-31T20:04:21.673268Z"
     },
     "75482": {
       "name": "Up-Scaled Luke Skywalker Minifigure",
