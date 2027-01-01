@@ -56316,8 +56316,8 @@
     "75413": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 31,
-      "current_best_price": 114.99,
+      "buy_score": 30,
+      "current_best_price": 117.67,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75413-1.jpg",
       "label": "investering",
@@ -56327,7 +56327,7 @@
       "name": "Republic Juggernaut",
       "owned_by": 2236,
       "pieces": 813,
-      "price_score": 12,
+      "price_score": 11,
       "rating": 2.8,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
@@ -56576,7 +56576,7 @@
         },
         {
           "date": "2027-01-01",
-          "price": 114.99,
+          "price": 117.67,
           "shop": "Brickwatch"
         }
       ],
@@ -56585,8 +56585,8 @@
       "lego_availability": "Retail",
       "ean": "5702017817637",
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-public-juggernaut-75413-laagste-ooit-404532",
-      "last_updated": "2027-01-01T02:34:31.800699Z",
-      "last_brickwatch_alert": "2027-01-01T02:34:31.800692Z",
+      "last_updated": "2027-01-01T20:34:15.336745Z",
+      "last_brickwatch_alert": "2027-01-01T20:34:15.336734Z",
       "market_value": 146.75,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-18T11:50:18.528276+00:00",
@@ -59081,7 +59081,7 @@
           "value": 177.9
         }
       ],
-      "prev_buy_score": 41,
+      "prev_buy_score": 35,
       "expected_retirement_source": "stonewars_eol",
       "retirement_date_source": "stonewars_eol",
       "price_checked_at": "2026-12-04T13:48:51Z",
@@ -96218,9 +96218,9 @@
       "status": "watchlist",
       "label": "investering",
       "price_checked_at": "2026-12-04T13:48:51Z",
-      "current_best_price": 78.95,
+      "current_best_price": 75.98,
       "current_best_shop": "Brickwatch",
-      "last_updated": "2026-12-31T18:34:23.467558Z",
+      "last_updated": "2027-01-01T20:34:15.336962Z",
       "price_history": [
         {
           "date": "2026-11-23",
@@ -96251,16 +96251,21 @@
           "date": "2026-12-31",
           "price": 78.95,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 75.98,
+          "shop": "Brickwatch"
         }
       ],
-      "price_score": 18,
+      "price_score": 21,
       "roi_score": null,
       "urgency_score": null,
       "scarcity_score": null,
       "availability_score": 0,
       "score_quality": null,
       "buy_score": null,
-      "last_brickwatch_alert": "2026-12-31T18:34:23.467550Z"
+      "last_brickwatch_alert": "2027-01-01T20:34:15.336959Z"
     },
     "42701": {
       "name": "Koala Habitat & Care Centre",
@@ -96848,7 +96853,7 @@
       "date_first_available": "2027-01-01",
       "msrp": 69.99,
       "image_url": "https://images.brickset.com/sets/images/75466-1.jpg",
-      "prev_buy_score": 31,
+      "prev_buy_score": 40,
       "year": 2027,
       "pieces": 628,
       "retirement_status": "active",
