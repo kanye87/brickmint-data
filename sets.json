@@ -8932,9 +8932,9 @@
         }
       ],
       "prev_buy_score": 18,
-      "current_best_price": 399.99,
+      "current_best_price": 399.95,
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/lego-ideas-21353-de-botanisch-tuin-met-15-korting-en-3-gwp-cadeaus-lees-beschrijving-420016",
-      "last_updated": "2026-11-24T11:34:18.473953Z",
+      "last_updated": "2027-01-01T16:04:34.378931Z",
       "price_history": [
         {
           "date": "2026-09-25",
@@ -8965,10 +8965,15 @@
           "date": "2026-11-24",
           "price": 399.99,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 399.95,
+          "shop": "Brickwatch"
         }
       ],
       "price_checked_at": "2026-12-03T03:05:21Z",
-      "last_brickwatch_alert": "2026-11-24T11:34:18.473952Z"
+      "last_brickwatch_alert": "2027-01-01T16:04:34.378922Z"
     },
     "21354": {
       "brickset_last_enriched": "2026-05-13T11:57:41Z",
