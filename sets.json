@@ -56573,7 +56573,7 @@
           "value": 146.75
         }
       ],
-      "prev_buy_score": 33,
+      "prev_buy_score": 31,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75414": {
@@ -90662,7 +90662,18 @@
       "rating": 0.0,
       "brickset_last_enriched": "2026-08-18T06:29:08Z",
       "subtheme": "Iconic Landmarks",
-      "prev_buy_score": null
+      "prev_buy_score": null,
+      "current_best_price": 62.99,
+      "current_best_shop": "Brickwatch",
+      "last_brickwatch_alert": "2027-01-01T04:34:18.777559Z",
+      "last_updated": "2027-01-01T04:34:18.777567Z",
+      "price_history": [
+        {
+          "date": "2027-01-01",
+          "price": 62.99,
+          "shop": "Brickwatch"
+        }
+      ]
     },
     "21367": {
       "name": "Tintin Moon Rocket",
