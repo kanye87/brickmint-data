@@ -7004,7 +7004,7 @@
       "availability_score": null,
       "brickset_last_enriched": "2026-05-13T08:36:21Z",
       "buy_score": null,
-      "current_best_price": 182.98,
+      "current_best_price": 179.98,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/21063-1.jpg",
       "label": "investering",
@@ -7028,8 +7028,8 @@
       "wanted_by": 2314,
       "year": 2025,
       "subtheme": "Landmark Series",
-      "last_brickwatch_alert": "2026-12-23T14:34:26.819335Z",
-      "last_updated": "2026-12-23T14:34:26.819343Z",
+      "last_brickwatch_alert": "2027-01-01T05:04:15.269803Z",
+      "last_updated": "2027-01-01T05:04:15.269807Z",
       "expected_retirement": "2028-12",
       "date_first_available": "2025-07-01",
       "lego_availability": "Retail",
@@ -7208,6 +7208,11 @@
         {
           "date": "2026-12-23",
           "price": 182.98,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 179.98,
           "shop": "Brickwatch"
         }
       ],
@@ -25708,7 +25713,7 @@
     "43019": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:22Z",
-      "buy_score": 52,
+      "buy_score": 49,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/43019-1.jpg",
       "label": "investering",
@@ -25717,7 +25722,7 @@
       "name": "Football",
       "owned_by": 254,
       "pieces": 1498,
-      "price_score": 35,
+      "price_score": 32,
       "rating": 0.0,
       "retirement_date": "2028-12-31",
       "retirement_status": "active",
@@ -25732,9 +25737,9 @@
       "wanted_by": 340,
       "year": 2026,
       "subtheme": "Football",
-      "current_best_price": 65.0,
-      "last_brickwatch_alert": "2026-12-15T07:04:16.589361Z",
-      "last_updated": "2026-12-15T07:04:16.589373Z",
+      "current_best_price": 69.98,
+      "last_brickwatch_alert": "2027-01-01T05:04:15.269316Z",
+      "last_updated": "2027-01-01T05:04:15.269325Z",
       "price_history": [
         {
           "date": "2026-05-14",
@@ -25859,6 +25864,11 @@
         {
           "date": "2026-12-15",
           "price": 65.0,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 69.98,
           "shop": "Brickwatch"
         }
       ],
@@ -58713,24 +58723,24 @@
     "75435": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 41,
-      "current_best_price": 109.95,
+      "buy_score": 35,
+      "current_best_price": 119.9,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75435-1.jpg",
       "label": "investering",
-      "last_brickwatch_alert": "2026-12-24T10:04:25.149475Z",
-      "last_updated": "2026-12-24T10:04:25.149483Z",
+      "last_brickwatch_alert": "2027-01-01T05:04:15.269945Z",
+      "last_updated": "2027-01-01T05:04:15.269949Z",
       "lowest_price_ever": 79.99,
       "minifigs": 12,
       "msrp": 149.99,
       "name": "Battle of Felucia Separatist MTT",
       "owned_by": 3092,
       "pieces": 976,
-      "price_score": 20,
+      "price_score": 15,
       "rating": 4.0,
       "retirement_date": "2026-12-31",
       "retirement_status": "active",
-      "roi_score": 6,
+      "roi_score": 5,
       "scarcity_score": 15,
       "score_quality": "full",
       "sell_score": null,
@@ -58997,6 +59007,11 @@
         {
           "date": "2026-12-24",
           "price": 109.95,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 119.9,
           "shop": "Brickwatch"
         }
       ],
@@ -71066,8 +71081,8 @@
     "76344": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:25Z",
-      "buy_score": 16,
-      "current_best_price": 129.99,
+      "buy_score": 26,
+      "current_best_price": 114.99,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/76344-1.jpg",
       "label": "investering",
@@ -71077,7 +71092,7 @@
       "name": "Iron Man Mark 3 Collectors' Edition",
       "owned_by": 995,
       "pieces": 1297,
-      "price_score": 0,
+      "price_score": 10,
       "rating": 0.0,
       "retirement_date": "2027-12-31",
       "retirement_status": "active",
@@ -71091,8 +71106,8 @@
       "urgency_score": 8,
       "wanted_by": 1665,
       "year": 2026,
-      "last_brickwatch_alert": "2026-12-30T15:34:22.393434Z",
-      "last_updated": "2026-12-30T15:34:22.393444Z",
+      "last_brickwatch_alert": "2027-01-01T05:04:15.269496Z",
+      "last_updated": "2027-01-01T05:04:15.269501Z",
       "subtheme": "Iron Man",
       "price_history": [
         {
@@ -71343,6 +71358,11 @@
         {
           "date": "2026-12-29",
           "price": 129.99,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 114.99,
           "shop": "Brickwatch"
         }
       ],
@@ -80406,7 +80426,7 @@
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:27Z",
       "buy_score": 50,
-      "current_best_price": 16.48,
+      "current_best_price": 16.49,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/77244-1.jpg",
       "label": "persoonlijk",
@@ -80541,6 +80561,11 @@
           "date": "2026-12-27",
           "price": 16.48,
           "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-01",
+          "price": 16.49,
+          "shop": "Brickwatch"
         }
       ],
       "minifig_list": [
@@ -80556,8 +80581,8 @@
       "date_first_available": "2024-11-22",
       "lego_availability": "Retail",
       "ean": "5702017816111",
-      "last_brickwatch_alert": "2026-12-27T13:34:21.766064Z",
-      "last_updated": "2026-12-27T13:34:21.766075Z",
+      "last_brickwatch_alert": "2027-01-01T05:04:15.269661Z",
+      "last_updated": "2027-01-01T05:04:15.269665Z",
       "market_value": 35.5,
       "market_value_source": "ebay",
       "market_value_last_updated": "2026-12-19T16:20:49.663420+00:00",
