@@ -14498,7 +14498,7 @@
       "current_best_shop": "Brickwatch",
       "last_brickwatch_alert": "2026-10-19T04:04:18.131787Z",
       "last_updated": "2026-11-25T13:29:05Z",
-      "prev_buy_score": 18,
+      "prev_buy_score": 19,
       "price_checked_at": "2026-11-25T13:29:05Z"
     },
     "40547": {
@@ -14598,7 +14598,7 @@
         }
       ],
       "minifig_list": [],
-      "prev_buy_score": 2,
+      "prev_buy_score": 0,
       "price_checked_at": "2026-11-25T13:29:05Z",
       "current_best_shop": "Brickwatch",
       "last_updated": "2026-09-30T21:00:37Z"
@@ -51557,8 +51557,8 @@
     "75378": {
       "availability_score": 0,
       "brickset_last_enriched": "2026-05-16T07:53:24Z",
-      "buy_score": 15,
-      "current_best_price": 29.95,
+      "buy_score": 17,
+      "current_best_price": 29.24,
       "current_best_shop": "Brickwatch",
       "image_url": "https://images.brickset.com/sets/images/75378-1.jpg",
       "label": "investering",
@@ -51605,7 +51605,7 @@
       "name": "BARC Speeder Escape ",
       "owned_by": 9532,
       "pieces": 221,
-      "price_score": 0,
+      "price_score": 2,
       "rating": 3.5,
       "retirement_date": "2025-10-19",
       "retirement_status": "retired",
@@ -51619,8 +51619,8 @@
       "urgency_score": 0,
       "wanted_by": 1826,
       "year": 2024,
-      "last_brickwatch_alert": "2026-12-21T11:39:27.073545Z",
-      "last_updated": "2026-12-21T11:39:27.073556Z",
+      "last_brickwatch_alert": "2027-01-02T05:04:16.098918Z",
+      "last_updated": "2027-01-02T05:04:16.098924Z",
       "subtheme": "The Mandalorian",
       "minifig_list": [
         {
@@ -51771,6 +51771,11 @@
         {
           "date": "2026-12-21",
           "price": 29.95,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-02",
+          "price": 29.24,
           "shop": "Brickwatch"
         }
       ],
