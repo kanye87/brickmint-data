@@ -60399,7 +60399,7 @@
         }
       ],
       "pepper_deal_url": "https://nl.pepper.com/aanbiedingen/bolcom-lego-star-wars-grogu-mandalorian-apprentice-75446-eur5999-laagste-prijs-ooit-415525",
-      "prev_buy_score": 51,
+      "prev_buy_score": 52,
       "price_checked_at": "2026-12-04T13:48:51Z"
     },
     "75452": {
@@ -94077,13 +94077,13 @@
       "name": "Imperial Remnant AT-RT Driver Helmet",
       "status": "watchlist",
       "label": "investering",
-      "price_score": 19,
+      "price_score": 13,
       "roi_score": 4,
       "urgency_score": 8,
       "scarcity_score": 15,
       "availability_score": 0,
       "score_quality": "full",
-      "buy_score": 46,
+      "buy_score": 40,
       "sell_score": null,
       "prev_buy_score": 46,
       "theme": "Star Wars",
@@ -94127,10 +94127,10 @@
           "value": 74.87
         }
       ],
-      "current_best_price": 54.68,
+      "current_best_price": 59.81,
       "current_best_shop": "Brickwatch",
-      "last_brickwatch_alert": "2027-01-01T10:04:14.651911Z",
-      "last_updated": "2027-01-01T10:04:14.651919Z",
+      "last_brickwatch_alert": "2027-01-02T10:34:13.157062Z",
+      "last_updated": "2027-01-02T10:34:13.157068Z",
       "price_history": [
         {
           "date": "2026-08-24",
@@ -94310,6 +94310,11 @@
         {
           "date": "2027-01-01",
           "price": 54.68,
+          "shop": "Brickwatch"
+        },
+        {
+          "date": "2027-01-02",
+          "price": 59.81,
           "shop": "Brickwatch"
         }
       ],
